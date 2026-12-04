@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "item": "industreon:blast_tiles"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "industreon:blast_tile_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "$": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    " $ ",
+    "$ $",
+    " $ "
+  ],
+  "result": {
+    "id": "industreon:heat_duct"
+  }
+}

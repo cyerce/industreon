@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "item": "industreon:coal_coke"
+    },
+    "$": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "#",
+    "$"
+  ],
+  "result": {
+    "id": "minecraft:torch",
+    "count": 8
+  }
+}

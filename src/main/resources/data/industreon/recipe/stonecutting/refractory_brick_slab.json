@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "industreon:refractory_bricks"
+  },
+  "result": {
+    "id": "industreon:refractory_brick_slab",
+    "count": 2
+  }
+}

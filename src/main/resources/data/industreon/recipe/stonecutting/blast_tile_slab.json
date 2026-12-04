@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "industreon:blast_tiles"
+  },
+  "result": {
+    "id": "industreon:blast_tile_slab",
+    "count": 2
+  }
+}

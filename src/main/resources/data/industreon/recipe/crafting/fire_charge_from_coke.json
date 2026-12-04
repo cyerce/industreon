@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    [
+      {
+        "item": "industreon:coal_coke"
+      }
+    ]
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:fire_charge"
+  }
+}

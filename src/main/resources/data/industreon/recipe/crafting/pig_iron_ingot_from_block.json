@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/pig_iron"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "industreon:pig_iron_ingot"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "industreon:block/blast_tiles",
+    "side": "industreon:block/blast_tiles",
+    "top": "industreon:block/blast_tiles"
+  }
+}

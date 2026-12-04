@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "industreon:block/iron_plating_slab"
+    },
+    "type=double": {
+      "model": "industreon:block/iron_plating"
+    },
+    "type=top": {
+      "model": "industreon:block/iron_plating_slab_top"
+    }
+  }
+}

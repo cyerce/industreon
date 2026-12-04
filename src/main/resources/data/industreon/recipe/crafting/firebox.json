@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "tag": "c:ingots/iron"
+    },
+    "#": {
+      "item": "minecraft:smooth_stone"
+    },
+    "$": {
+      "item": "industreon:burner"
+    }
+  },
+  "pattern": [
+    "@@@",
+    "@$@",
+    "###"
+  ],
+  "result": {
+    "id": "industreon:firebox"
+  }
+}

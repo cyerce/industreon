@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "industreon:block/fluid_tank_controller_front",
+    "side": "industreon:block/iron_plating",
+    "top": "industreon:block/iron_plating"
+  }
+}

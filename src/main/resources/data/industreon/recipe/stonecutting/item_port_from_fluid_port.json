@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "industreon:fluid_port"
+  },
+  "result": {
+    "id": "industreon:item_port"
+  }
+}

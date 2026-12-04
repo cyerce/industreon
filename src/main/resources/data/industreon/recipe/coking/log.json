@@ -1,0 +1,14 @@
+{
+  "type": "industreon:coking",
+  "ingredient": {
+    "tag": "minecraft:logs_that_burn"
+  },
+  "result": {
+    "id": "minecraft:charcoal"
+  },
+  "cookTime": 400,
+  "fluid_result": {
+    "id": "industreon:creosote_oil",
+    "amount": 50
+  }
+}

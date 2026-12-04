@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "industreon:block/burner_front",
+    "side": "industreon:block/burner_side",
+    "top": "industreon:block/burner_top"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "minecraft:smooth_stone_slab"
+    },
+    "#": {
+      "item": "minecraft:smooth_stone"
+    }
+  },
+  "pattern": [
+    "#@#",
+    "# #",
+    "#@#"
+  ],
+  "result": {
+    "id": "industreon:chimney"
+  }
+}

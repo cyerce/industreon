@@ -1,0 +1,17 @@
+{
+  "type": "industreon:alloying",
+  "ingredients": [
+    {
+      "item": "industreon:coal_coke"
+    },
+    {
+      "tag": "c:ingots/iron",
+      "count": 2
+    }
+  ],
+  "cookTime": 200,
+  "result": {
+    "id": "industreon:steel_ingot",
+    "count": 2
+  }
+}

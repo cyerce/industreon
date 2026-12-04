@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "item": "industreon:coal_coke"
+    },
+    "$": {
+      "item": "minecraft:stick"
+    },
+    "@": {
+      "tag": "minecraft:soul_fire_base_blocks"
+    }
+  },
+  "pattern": [
+    "#",
+    "$",
+    "@"
+  ],
+  "result": {
+    "id": "minecraft:soul_torch",
+    "count": 8
+  }
+}

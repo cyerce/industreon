@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:refractory_clay_ball"
+    },
+    "#": {
+      "item": "minecraft:netherrack"
+    },
+    "$": {
+      "item": "minecraft:soul_sand"
+    }
+  },
+  "pattern": [
+    "$@$",
+    "@#@",
+    "$@$"
+  ],
+  "result": {
+    "id": "industreon:blast_clay_ball",
+    "count": 4
+  }
+}

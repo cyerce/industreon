@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:refractory_brick"
+    },
+    "#": {
+      "item": "minecraft:smooth_stone"
+    },
+    "$": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "industreon:alloyer"
+  }
+}

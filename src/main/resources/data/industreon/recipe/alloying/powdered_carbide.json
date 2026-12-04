@@ -1,0 +1,18 @@
+{
+  "type": "industreon:alloying",
+  "ingredients": [
+    {
+      "tag": "c:ingots/tungsten"
+    },
+    {
+      "tag": "c:ingots/chromium"
+    },
+    {
+      "tag": "c:ingots/nickel"
+    }
+  ],
+  "result": {
+    "id": "industreon:stainless_steel_ingot",
+    "count": 3
+  }
+}

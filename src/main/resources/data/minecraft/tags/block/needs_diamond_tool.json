@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:tungsten_block",
+    "industreon:raw_tungsten_block",
+    "industreon:nether_tungsten_ore"
+  ]
+}

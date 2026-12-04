@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/lithium"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "industreon:lithium_ingot"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:blast_brick"
+    }
+  },
+  "pattern": [
+    "@@@",
+    "@ @",
+    "@@@"
+  ],
+  "result": {
+    "id": "industreon:blast_furnace_vent"
+  }
+}

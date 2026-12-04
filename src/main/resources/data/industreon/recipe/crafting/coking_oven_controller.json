@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "item": "industreon:basic_coking_oven"
+    },
+    "@": {
+      "item": "industreon:refractory_bricks"
+    },
+    "$": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "pattern": [
+    "@$@",
+    "$#$",
+    "@$@"
+  ],
+  "result": {
+    "id": "industreon:coking_oven_controller"
+  }
+}

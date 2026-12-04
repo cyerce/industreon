@@ -1,0 +1,11 @@
+{
+  "type": "industreon:basic_coking",
+  "ingredient": {
+    "tag": "minecraft:logs_that_burn"
+  },
+  "cookTime": 800,
+  "result": {
+    "id": "minecraft:charcoal",
+    "count": 2
+  }
+}

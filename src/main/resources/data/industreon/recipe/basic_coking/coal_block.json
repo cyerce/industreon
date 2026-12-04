@@ -1,0 +1,10 @@
+{
+  "type": "industreon:basic_coking",
+  "ingredient": {
+    "item": "minecraft:coal_block"
+  },
+  "cookTime": 9600,
+  "result": {
+    "id": "industreon:coal_coke_block"
+  }
+}

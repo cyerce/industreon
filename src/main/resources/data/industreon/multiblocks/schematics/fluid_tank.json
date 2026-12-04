@@ -1,0 +1,76 @@
+{
+  "key": {
+    "A": {
+      "block": "minecraft:light_gray_concrete"
+    },
+    "B": {
+      "block": "industreon:iron_plating"
+    },
+    "C": {
+      "block": "industreon:iron_plating_stairs",
+      "properties": {
+        "facing": "north"
+      }
+    },
+    "D": {
+      "block": "industreon:iron_plating_stairs",
+      "properties": {
+        "facing": "east"
+      }
+    },
+    "E": {
+      "block": "industreon:iron_plating_stairs",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    "F": {
+      "block": "industreon:iron_plating_stairs",
+      "properties": {
+        "facing": "west"
+      }
+    },
+    "G": {
+      "block": "industreon:fluid_tank_controller"
+    },
+    "H": {
+      "block": "industreon:fluid_port",
+      "tank": "tank",
+      "state": "provider"
+    },
+    "I": {
+      "block": "industreon:fluid_port",
+      "tank": "tank",
+      "state": "acceptor"
+    },
+    "J": {
+      "block": "minecraft:air"
+    },
+    "K": {
+      "block": "industreon:iron_plating_slab"
+    }
+  },
+  "patterns": [
+    ["AAA",
+      "AAA",
+      "AAA"],
+    ["BHB",
+      "BJB",
+      "BBB"],
+    ["BGB",
+      "BJB",
+      "BBB"],
+    ["BIB",
+      "BJB",
+      "BBB"],
+    ["KEK",
+      "DBF",
+      "KCK"]
+  ],
+  "size": [3, 5, 3],
+  "origin": [1, 2, 0],
+  "translation_key": "multiblocks.industreon.fluid_tank",
+  "name": "Fluid Tank",
+  "catalyst": "industreon:fluid_tank_controller"
+
+}

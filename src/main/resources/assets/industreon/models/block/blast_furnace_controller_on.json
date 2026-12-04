@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "industreon:block/blast_furnace_controller_front_on",
+    "side": "industreon:block/blast_bricks",
+    "top": "industreon:block/blast_tiles"
+  }
+}

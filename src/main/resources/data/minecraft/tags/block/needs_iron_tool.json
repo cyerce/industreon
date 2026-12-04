@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:nickel_block",
+    "industreon:chromium_block",
+    "industreon:lithium_block",
+    "industreon:steel_block",
+    "industreon:raw_nickel_block",
+    "industreon:raw_chromium_block",
+    "industreon:raw_lithium_block",
+    "industreon:nickel_ore",
+    "industreon:deepslate_nickel_ore",
+    "industreon:chromium_ore",
+    "industreon:deepslate_chromium_ore",
+    "industreon:lithium_ore",
+    "industreon:deepslate_lithium_ore"
+  ]
+}

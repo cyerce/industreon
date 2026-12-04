@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "tag": "c:bricks/refractory"
+    },
+    "$": {
+      "item": "minecraft:smooth_stone"
+    },
+    "@": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "pattern": [
+    "###",
+    "#@#",
+    "$$$"
+  ],
+  "result": {
+    "id": "industreon:basic_coking_oven"
+  }
+}

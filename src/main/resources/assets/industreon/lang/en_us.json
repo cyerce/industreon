@@ -1,0 +1,247 @@
+{
+  "item.industreon.aluminum_ingot": "Aluminum Ingot",
+  "item.industreon.nickel_ingot": "Nickel Ingot",
+  "item.industreon.lithium_ingot": "Lithium Ingot",
+  "item.industreon.chromium_ingot": "Chromium Ingot",
+  "item.industreon.tungsten_ingot": "Nether Tungsten Ingot",
+  "item.industreon.pig_iron_ingot": "Pig Iron Ingot",
+  "item.industreon.slag_ingot": "Slag Ingot Ingot",
+  "item.industreon.steel_ingot": "Steel Ingot",
+  "item.industreon.stainless_steel_ingot": "Stainless Steel Ingot",
+  "item.industreon.sidereal_ingot": "Sidereal Ingot",
+
+  "item.industreon.coal_coke": "Coal Coke",
+  "item.industreon.graphite": "Graphite",
+  "item.industreon.graphite_brick": "Graphite Brick",
+  "item.industreon.refractory_clay_ball": "Refractory Clay Ball",
+  "item.industreon.refractory_brick": "Refractory Brick",
+  "item.industreon.blast_clay_ball": "Blast Clay Ball",
+  "item.industreon.blast_brick": "Blast Brick",
+
+  "item.industreon.raw_aluminum": "Raw Aluminum",
+  "item.industreon.raw_nickel": "Raw Nickel",
+  "item.industreon.raw_chromium": "Raw Chromium",
+  "item.industreon.raw_tungsten": "Raw Nether Tungsten",
+  "item.industreon.raw_lithium": "Raw Lithium",
+
+  "item.industreon.stainless_steel_upgrade_smithing_template": "Smithing Template",
+  "item.industreon.sidereal_upgrade_smithing_template": "Smithing Template",
+
+  "item.industreon.steel_sword": "Steel Sword",
+  "item.industreon.steel_pickaxe": "Steel Pickaxe",
+  "item.industreon.steel_axe": "Steel Axe",
+  "item.industreon.steel_shovel": "Steel Shovel",
+  "item.industreon.steel_hoe": "Steel Hoe",
+
+  "item.industreon.tongs": "Metalworking Tongs",
+  "item.industreon.wooden_hammer": "Wooden Hammer",
+  "item.industreon.stone_hammer": "Stone Hammer",
+  "item.industreon.iron_hammer": "Iron Hammer",
+  "item.industreon.golden_hammer": "Golden Hammer",
+  "item.industreon.diamond_hammer": "Diamond Hammer",
+  "item.industreon.steel_hammer": "Steel Hammer",
+  "item.industreon.netherite_hammer": "Netherite Hammer",
+
+  "item.industreon.creosote_oil_bucket": "Bucket of Creosote Oil",
+  "item.industreon.molten_pig_iron_bucket": "Bucket of Molten Pig Iron",
+  "item.industreon.molten_slag_bucket": "Bucket of Molten Slag",
+
+
+
+  "block.industreon.refractory_clay": "Refractory Clay",
+
+  "block.industreon.refractory_bricks": "Refractory Bricks",
+  "block.industreon.refractory_brick_stairs": "Refractory Brick Stairs",
+  "block.industreon.refractory_brick_slab": "Refractory Brick Slab",
+  "block.industreon.refractory_brick_wall": "Refractory Brick Wall",
+  "block.industreon.refractory_tiles": "Refractory Tiles",
+  "block.industreon.refractory_tile_stairs": "Refractory Tile Stairs",
+  "block.industreon.refractory_tile_slab": "Refractory Tile Slab",
+  "block.industreon.refractory_tile_wall": "Refractory Tile Wall",
+  "block.industreon.blast_bricks": "Blast Bricks",
+  "block.industreon.blast_brick_stairs": "Blast Brick Stairs",
+  "block.industreon.blast_brick_slab": "Blast Brick Slab",
+  "block.industreon.blast_brick_wall": "Blast Brick Wall",
+  "block.industreon.blast_tiles": "Blast Tiles",
+  "block.industreon.blast_tile_stairs": "Blast Tile Stairs",
+  "block.industreon.blast_tile_slab": "Blast Tile Slab",
+  "block.industreon.blast_tile_wall": "Blast Tile Wall",
+
+  "block.industreon.burner": "Burner",
+  "block.industreon.firebox": "Firebox",
+  "block.industreon.burner_furnace": "Burner Furnace",
+  "block.industreon.basic_coking_oven": "Basic Coking Oven",
+  "block.industreon.alloyer": "Alloyer",
+  "block.industreon.refractory_vent": "Refractory Vent",
+  "block.industreon.coking_oven_controller": "Coking Oven Controller",
+  "block.industreon.blast_furnace_vent": "Blast Furnace Vent",
+  "block.industreon.blast_furnace_controller": "Blast Furnace Controller",
+  "block.industreon.fluid_tank_controller": "Fluid Tank Controller",
+  "block.industreon.heat_duct": "Heat Duct",
+  "block.industreon.iron_plating": "Iron Plating",
+  "block.industreon.iron_plating_stairs": "Iron Plating Stairs",
+  "block.industreon.iron_plating_slab": "Iron Plating Slab",
+  "block.industreon.item_port": "Item IO Port",
+  "block.industreon.fluid_port": "Fluid IO Port",
+  "block.industreon.energy_port": "Energy IO Port",
+  "block.industreon.chimney": "Chimney",
+  "block.industreon.fluid_pipe": "Fluid Pipe",
+
+  "block.industreon.raw_aluminum_block": "Block of Raw Aluminum",
+  "block.industreon.raw_nickel_block": "Block of Raw Nickel",
+  "block.industreon.raw_chromium_block": "Block of Raw Chromium",
+  "block.industreon.raw_lithium_block": "Block of Raw Lithium",
+  "block.industreon.raw_tungsten_block": "Block of Raw Tungsten",
+
+  "block.industreon.coal_coke_block": "Block of Coal Coke",
+  "block.industreon.aluminum_block": "Block of Aluminum",
+  "block.industreon.nickel_block": "Block of Nickel",
+  "block.industreon.chromium_block": "Block of Chromium",
+  "block.industreon.lithium_block": "Block of Lithium",
+  "block.industreon.tungsten_block": "Block of Tungsten",
+  "block.industreon.pig_iron_block": "Block of Pig Iron",
+  "block.industreon.slag_block": "Block of Slag",
+  "block.industreon.steel_block": "Block of Steel",
+
+  "block.industreon.aluminum_ore": "Aluminum Ore",
+  "block.industreon.deepslate_aluminum_ore": "Deepslate Aluminum Ore",
+  "block.industreon.graphite_ore": "Graphite Ore",
+  "block.industreon.deepslate_graphite_ore": "Deepslate Graphite Ore",
+  "block.industreon.nickel_ore": "Nickel Ore",
+  "block.industreon.deepslate_nickel_ore": "Deepslate Nickel Ore",
+  "block.industreon.chromium_ore": "Chromium Ore",
+  "block.industreon.deepslate_chromium_ore": "Deepslate Chromium Ore",
+  "block.industreon.lithium_ore": "Lithium Ore",
+  "block.industreon.deepslate_lithium_ore": "Deepslate Lithium Ore",
+  "block.industreon.aphelite_ore": "Aphelite Ore",
+  "block.industreon.nether_tungsten_ore": "Nether Tungsten Ore",
+
+  "block.industreon.creosote_oil": "Creosote Oil",
+  "block.industreon.molten_pig_iron": "Molten Pig Iron",
+  "block.industreon.molten_slag": "Molten Slag",
+
+
+
+  "fluid_type.industreon.creosote_oil_fluid": "Creosote Oil",
+  "fluid_type.industreon.molten_pig_iron_fluid": "Molten Pig Iron",
+  "fluid_type.industreon.molten_slag_fluid": "Molten Slag",
+
+
+
+  "creativetab.industreon.industreon": "Industreon",
+
+
+
+  "tooltip.industreon.hold_shift": "Hold [SHIFT] for details",
+  "tooltip.industreon.requires_external_heat_source": "This block requires an external heat source",
+  "tooltip.industreon.hammer": "Has a chance to stun enemies on hit\nUsed for forging tools in a Forge Anvil",
+  "tooltip.industreon.stainless_steel_upgrade": "Stainless Steel Upgrade",
+  "tooltip.industreon.sidereal_upgrade": "Sidereal Upgrade",
+  "tooltip.industreon.applies_to": "Applies to:",
+  "tooltip.industreon.netherite_equipment": " Netherite Equipment",
+  "tooltip.industreon.stainless_steel_equipment": " Stainless Steel Equipment",
+  "tooltip.industreon.stainless_steel_ingot": " Stainless Steel Ingot",
+  "tooltip.industreon.sidereal_ingot": " Sidereal Ingot",
+  "tooltip.industreon.ingredients": "Ingredients:",
+  "tooltip.industreon.empty": "Empty",
+
+
+
+  "tag.item.industreon.hammers": "Industreon: Hammers",
+
+  "tag.item.c.raw_materials.aluminum": "Raw Aluminum",
+  "tag.item.c.raw_materials.nickel": "Raw Nickel",
+  "tag.item.c.raw_materials.chromium": "Raw Chromium",
+  "tag.item.c.raw_materials.lithium": "Raw Lithium",
+  "tag.item.c.raw_materials.tungsten": "Raw Tungsten",
+
+  "tag.item.c.gems.graphite": "Graphites",
+
+  "tag.item.c.bricks.refractory": "Refractory Bricks",
+  "tag.item.c.bricks.graphite": "Graphite Bricks",
+
+  "tag.item.c.ores.aluminum": "Aluminum Ores",
+  "tag.item.c.ores.nickel": "Nickel Ores",
+  "tag.item.c.ores.chromium": "Chromium Ores",
+  "tag.item.c.ores.lithium": "Lithium Ores",
+  "tag.item.c.ores.tungsten": "Tungsten Ores",
+
+  "tag.block.c.ores.aluminum": "Aluminum Ores",
+  "tag.block.c.ores.nickel": "Nickel Ores",
+  "tag.block.c.ores.chromium": "Chromium Ores",
+  "tag.block.c.ores.lithium": "Lithium Ores",
+  "tag.block.c.ores.tungsten": "Tungsten Ores",
+
+  "tag.item.c.ingots.aluminum": "Tungsten Ingots",
+  "tag.item.c.ingots.nickel": "Nickel Ingots",
+  "tag.item.c.ingots.chromium": "Chromium Ingots",
+  "tag.item.c.ingots.lithium": "Lithium Ingots",
+  "tag.item.c.ingots.tungsten": "Tungsten Ingots",
+  "tag.item.c.ingots.pig_iron": "Pig Iron Ingots",
+  "tag.item.c.ingots.slag": "Slag Ingots",
+  "tag.item.c.ingots.steel": "Steel Ingots",
+
+  "tag.item.c.storage_blocks.aluminum": "Aluminum Blocks",
+  "tag.item.c.storage_blocks.nickel": "Nickel Blocks",
+  "tag.item.c.storage_blocks.chromium": "Chromium Blocks",
+  "tag.item.c.storage_blocks.lithium": "Lithium Blocks",
+  "tag.item.c.storage_blocks.tungsten": "Tungsten Blocks",
+  "tag.item.c.storage_blocks.pig_iron": "Pig Iron Blocks",
+  "tag.item.c.storage_blocks.slag": "Slag Blocks",
+  "tag.item.c.storage_blocks.steel": "Steel Blocks",
+  "tag.item.c.storage_blocks.raw_aluminum": "Raw Aluminum Blocks",
+  "tag.item.c.storage_blocks.raw_nickel": "Raw Nickel Blocks",
+  "tag.item.c.storage_blocks.raw_chromium": "Raw Chromium Blocks",
+  "tag.item.c.storage_blocks.raw_lithium": "Raw Lithium Blocks",
+  "tag.item.c.storage_blocks.raw_tungsten": "Raw Tungsten Blocks",
+
+  "tag.block.c.storage_blocks.aluminum": "Aluminum Blocks",
+  "tag.block.c.storage_blocks.nickel": "Nickel Blocks",
+  "tag.block.c.storage_blocks.chromium": "Chromium Blocks",
+  "tag.block.c.storage_blocks.lithium": "Lithium Blocks",
+  "tag.block.c.storage_blocks.tungsten": "Tungsten Blocks",
+  "tag.block.c.storage_blocks.pig_iron": "Pig Iron Blocks",
+  "tag.block.c.storage_blocks.slag": "Slag Blocks",
+  "tag.block.c.storage_blocks.steel": "Steel Blocks",
+  "tag.block.c.storage_blocks.raw_aluminum": "Raw Aluminum Blocks",
+  "tag.block.c.storage_blocks.raw_nickel": "Raw Nickel Blocks",
+  "tag.block.c.storage_blocks.raw_chromium": "Raw Chromium Blocks",
+  "tag.block.c.storage_blocks.raw_lithium": "Raw Lithium Blocks",
+  "tag.block.c.storage_blocks.raw_tungsten": "Raw Tungsten Blocks",
+
+
+
+  "effect.industreon.tarred": "Tarred",
+
+
+
+  "multiblock.industreon.coking_oven": "Coking Oven",
+  "multiblock.industreon.blast_furnace": "Blast Furnace",
+  "multiblock.industreon.fluid_tank": "Fluid Tank",
+
+
+
+  "config.jade.plugin_industreon.heat_level": "Heat Level",
+
+
+
+  "recipe.industreon.basic_coking": "Basic Coking",
+  "recipe.industreon.coking": "Coking",
+  "recipe.industreon.steelmaking": "Steelmaking",
+  "jei.industreon.multiblock_construction": "Multiblock Construction",
+
+  "block.jei.industreon.burner": "Takes solid fuel and supplies low heat to the block above it",
+  "block.jei.industreon.firebox": "Takes solid fuel and supplies medium heat to the block above it",
+  "block.jei.industreon.basic_coking_oven": "Pyrolyzes Coal into Coal Coke and Logs into Charcoal. Heat Sources beneath it increase efficiency",
+  "block.jei.industreon.alloyer": "Takes solid fuel and alloys metals together",
+  "block.jei.industreon.coking_oven_controller": "Used to assemble a Coking Oven Multiblock \n The Coking Oven Multiblock pyrolyzes Coal into Coal Coke and Logs into Charcoal. Fills with Creosote Oil as a byproduct. \n The Coking Oven will speed up if it receives heat on both Refractory Vents",
+  "block.jei.industreon.refractory_vent": "Supplies the Coking Oven multiblock structure with heat when there is a Heat Duct adjacent to it",
+  "block.jei.industreon.blast_furnace_controller": "Used to assemble a Blast Furnace Multiblock \n The Blast Furnace Multiblock consumes Coal Coke, Raw Iron, and Dripstone and produces Molten Pig Iron. Fills with Molten Slag as a byproduct. \n The Blast Furnace will speed up if it receives heat on both Blast Furnace Vents",
+  "block.jei.industreon.blast_furnace_vent": "Supplies the Blast Furnace multiblock structure with heat when there is a Heat Duct adjacent to it",
+  "block.jei.industreon.heat_duct": "Supplies Refractory Vents and Blast Furnace Vents with heat when there is a Heat Source beneath it",
+  "block.jei.industreon.item_port": "Automation interface for moving items in and out of a Multiblock Machine",
+  "block.jei.industreon.fluid_port": "Automation interface for moving fluids in and out of a Multiblock Machine",
+  "block.jei.industreon.energy_port": "Automation interface for moving energy in and out of a Multiblock Machine",
+
+  "item.jei.industreon.coal_coke": "Coal Coke is coal with most of its volatile matter removed. Great for making steel in a blast furnace"
+}

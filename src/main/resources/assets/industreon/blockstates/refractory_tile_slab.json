@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "industreon:block/refractory_tile_slab"
+    },
+    "type=double": {
+      "model": "industreon:block/refractory_tiles"
+    },
+    "type=top": {
+      "model": "industreon:block/refractory_tile_slab_top"
+    }
+  }
+}

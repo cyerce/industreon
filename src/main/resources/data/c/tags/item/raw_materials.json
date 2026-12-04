@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:raw_aluminum",
+    "industreon:raw_nickel",
+    "industreon:raw_chromium",
+    "industreon:raw_lithium",
+    "industreon:raw_tungsten"
+  ]
+}

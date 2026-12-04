@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "industreon:iron_plating"
+  },
+  "result": {
+    "id": "industreon:iron_plating_stairs"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.4,
+  "ingredient": {
+    "tag": "c:ores/chromium"
+  },
+  "result": {
+    "id": "industreon:chromium_ingot"
+  }
+}

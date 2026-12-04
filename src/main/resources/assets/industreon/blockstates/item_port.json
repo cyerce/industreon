@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "industreon:block/item_port"
+    }
+  }
+}

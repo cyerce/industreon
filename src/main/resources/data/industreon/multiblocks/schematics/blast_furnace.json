@@ -1,0 +1,93 @@
+{
+  "key": {
+    "B": {
+      "block": "industreon:blast_bricks"
+    },
+    "V": {
+      "block": "industreon:blast_furnace_vent"
+    },
+    "F": {
+      "block": "industreon:blast_furnace_controller"
+    },
+    "I": {
+      "block": "industreon:item_port"
+    },
+    "P": {
+      "block": "industreon:fluid_port",
+      "tank": "molten_pig_iron",
+      "state": "provider"
+    },
+    "M": {
+      "block": "industreon:fluid_port",
+      "tank": "molten_slag",
+      "state": "provider"
+    },
+    "W": {
+      "block": "industreon:blast_brick_stairs",
+      "properties": {
+        "facing": "west",
+        "half": "bottom"
+      }
+    },
+    "E": {
+      "block": "industreon:blast_brick_stairs",
+      "properties": {
+        "facing": "east",
+        "half": "bottom"
+      }
+    },
+    "X": {
+      "block": "industreon:blast_brick_wall",
+      "properties": {
+        "north": "tall",
+        "east": "none",
+        "south": "tall",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      }
+    },
+    "Y": {
+      "block": "industreon:blast_brick_wall",
+      "properties": {
+        "north": "none",
+        "east": "tall",
+        "south": "none",
+        "west": "tall",
+        "up": "false",
+        "waterlogged": "false"
+      }
+    },
+    "C": {
+      "block": "industreon:chimney"
+    },
+    "A": {
+      "block": "minecraft:air"
+    }
+  },
+  "patterns": [
+    ["BBB",
+      "BBB",
+      "BBB"],
+    ["BFB",
+      "VAV",
+      "BPB"],
+    ["BBB",
+      "BAB",
+      "BBB"],
+    ["BYB",
+      "XAX",
+      "BMB"],
+    ["EBW",
+      "IBI",
+      "EIW"],
+    ["AAA",
+      "ACA",
+      "AAA"]
+  ],
+  "size": [3, 6, 3],
+  "origin": [1, 1, 0],
+  "translation_key": "multiblocks.industreon.blast_furnace",
+  "name": "Blast Furnace",
+  "catalyst": "industreon:blast_furnace_controller"
+}

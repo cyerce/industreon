@@ -1,0 +1,26 @@
+{
+  "type": "industreon:steelmaking",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/raw_iron"
+    },
+    {
+      "item": "minecraft:dripstone_block",
+      "count": 9
+    },
+    {
+      "tag": "c:storage_blocks/coal_coke"
+    }
+  ],
+  "results": [
+    {
+      "id": "industreon:molten_pig_iron",
+      "amount": 810
+    },
+    {
+      "id": "industreon:molten_slag",
+      "amount": 810
+    }
+  ],
+  "cookTime": 4800
+}

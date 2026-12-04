@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "item": "industreon:refractory_tiles"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "industreon:refractory_tile_slab",
+    "count": 6
+  }
+}

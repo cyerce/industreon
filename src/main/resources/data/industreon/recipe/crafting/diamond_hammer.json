@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "tag": "c:gems/diamond"
+    },
+    "$": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "###",
+    "#$#",
+    " $ "
+  ],
+  "result": {
+    "id": "industreon:diamond_hammer"
+  }
+}

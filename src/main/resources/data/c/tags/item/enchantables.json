@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:wooden_hammer",
+    "industreon:stone_hammer",
+    "industreon:iron_hammer",
+    "industreon:golden_hammer",
+    "industreon:diamond_hammer",
+    "industreon:steel_hammer",
+    "industreon:netherite_hammer"
+  ]
+}

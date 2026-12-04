@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:deepslate_aluminum_ore",
+    "industreon:deepslate_nickel_ore",
+    "industreon:deepslate_chromium_ore",
+    "industreon:deepslate_lithium_ore"
+  ]
+}

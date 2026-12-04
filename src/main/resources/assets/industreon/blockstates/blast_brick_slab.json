@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "industreon:block/blast_brick_slab"
+    },
+    "type=double": {
+      "model": "industreon:block/blast_bricks"
+    },
+    "type=top": {
+      "model": "industreon:block/blast_brick_slab_top"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "industreon:block/fluid_tank_controller",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "industreon:block/fluid_tank_controller"
+    },
+    "facing=south": {
+      "model": "industreon:block/fluid_tank_controller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industreon:block/fluid_tank_controller",
+      "y": 270
+    }
+  }
+}

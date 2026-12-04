@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "industreon:block/pig_iron_block"
+    }
+  }
+}

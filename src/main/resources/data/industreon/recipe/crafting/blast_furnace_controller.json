@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:blast_bricks"
+    },
+    "#": {
+      "item": "minecraft:smooth_stone"
+    },
+    "$": {
+      "item": "minecraft:blast_furnace"
+    }
+  },
+  "pattern": [
+    "@@@",
+    "@$@",
+    "###"
+  ],
+  "result": {
+    "id": "industreon:blast_furnace_controller"
+  }
+}

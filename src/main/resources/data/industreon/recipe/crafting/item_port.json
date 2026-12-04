@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "tag": "c:ingots/aluminum"
+    },
+    "$": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    "$#$",
+    "# #",
+    "$#$"
+  ],
+  "result": {
+    "id": "industreon:item_port"
+  }
+}

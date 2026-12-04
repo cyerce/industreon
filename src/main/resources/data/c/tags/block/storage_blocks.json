@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:lignite_coal_block",
+    "industreon:bituminous_coal_block",
+    "industreon:anthracite_coal_block",
+    "industreon:coal_coke_block",
+    "industreon:aluminum_block",
+    "industreon:nickel_block",
+    "industreon:chromium_block",
+    "industreon:lithium_block",
+    "industreon:tungsten_block",
+    "industreon:pig_iron_block",
+    "industreon:slag_block",
+    "industreon:steel_block",
+    "industreon:raw_aluminum_block",
+    "industreon:raw_nickel_block",
+    "industreon:raw_chromium_block",
+    "industreon:raw_lithium_block",
+    "industreon:raw_tungsten_block"
+  ]
+}

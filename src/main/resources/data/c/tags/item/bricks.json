@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:refractory_brick",
+    "industreon:blast_brick",
+    "industreon:graphite_brick"
+  ]
+}

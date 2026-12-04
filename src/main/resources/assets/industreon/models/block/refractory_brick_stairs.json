@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "industreon:block/refractory_bricks",
+    "side": "industreon:block/refractory_bricks",
+    "top": "industreon:block/refractory_bricks"
+  }
+}

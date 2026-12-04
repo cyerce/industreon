@@ -1,0 +1,60 @@
+{
+  "key": {
+    "R": {
+      "block": "industreon:refractory_bricks"
+    },
+    "V": {
+      "block": "industreon:refractory_vent"
+    },
+    "C": {
+      "block": "industreon:coking_oven_controller"
+    },
+    "I": {
+      "block": "industreon:item_port"
+    },
+    "F": {
+      "block": "industreon:fluid_port",
+      "tank": "creosote_oil",
+      "state": "provider"
+    },
+    "W": {
+      "block": "industreon:refractory_brick_stairs",
+      "properties": {
+        "facing": "west",
+        "half": "bottom"
+      }
+    },
+    "E": {
+      "block": "industreon:refractory_brick_stairs",
+      "properties": {
+        "facing": "east",
+        "half": "bottom"
+      }
+    },
+    "S": {
+      "block": "industreon:chimney"
+    },
+    "A": {
+      "block": "minecraft:air"
+    }
+  },
+  "patterns": [
+    ["RRR",
+      "RIR",
+      "RRR"],
+    ["RCR",
+      "VAV",
+      "RFR"],
+    ["ERW",
+      "ERW",
+      "EIW"],
+    ["AAA",
+      "ASA",
+      "AAA"]
+  ],
+  "size": [3, 4, 3],
+  "origin": [1, 1, 0],
+  "translation_key": "multiblocks.industreon.coking_oven",
+  "name": "Coking Oven",
+  "catalyst": "industreon:coking_oven_controller"
+}

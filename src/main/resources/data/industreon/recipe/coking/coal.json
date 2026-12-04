@@ -1,0 +1,14 @@
+{
+  "type": "industreon:coking",
+  "ingredient": {
+    "item": "minecraft:coal"
+  },
+  "result": {
+    "id": "industreon:coal_coke"
+  },
+  "cookTime": 800,
+  "fluid_result": {
+    "id": "industreon:creosote_oil",
+    "amount": 100
+  }
+}
