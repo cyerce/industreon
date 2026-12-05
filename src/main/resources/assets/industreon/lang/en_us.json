@@ -11,7 +11,6 @@
   "item.industreon.sidereal_ingot": "Sidereal Ingot",
 
   "item.industreon.coal_coke": "Coal Coke",
-  "item.industreon.graphite": "Graphite",
   "item.industreon.graphite_brick": "Graphite Brick",
   "item.industreon.refractory_clay_ball": "Refractory Clay Ball",
   "item.industreon.refractory_brick": "Refractory Brick",
@@ -105,8 +104,6 @@
 
   "block.industreon.aluminum_ore": "Aluminum Ore",
   "block.industreon.deepslate_aluminum_ore": "Deepslate Aluminum Ore",
-  "block.industreon.graphite_ore": "Graphite Ore",
-  "block.industreon.deepslate_graphite_ore": "Deepslate Graphite Ore",
   "block.industreon.nickel_ore": "Nickel Ore",
   "block.industreon.deepslate_nickel_ore": "Deepslate Nickel Ore",
   "block.industreon.chromium_ore": "Chromium Ore",
@@ -154,8 +151,6 @@
   "tag.item.c.raw_materials.chromium": "Raw Chromium",
   "tag.item.c.raw_materials.lithium": "Raw Lithium",
   "tag.item.c.raw_materials.tungsten": "Raw Tungsten",
-
-  "tag.item.c.gems.graphite": "Graphites",
 
   "tag.item.c.bricks.refractory": "Refractory Bricks",
   "tag.item.c.bricks.graphite": "Graphite Bricks",

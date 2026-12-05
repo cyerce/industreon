@@ -23,12 +23,6 @@ public class IndustreonBlocks {
     public static final DeferredRegister.Blocks BLOCKS =
             DeferredRegister.createBlocks(Industreon.MOD_ID);
 
-    public static final DeferredBlock<Block> LIGNITE_COAL_ORE = registerBlock("lignite_coal_ore",
-            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.of().strength(3.0f, 3.0f).requiresCorrectToolForDrops()));
-    public static final DeferredBlock<Block> BITUMINOUS_COAL_ORE = registerBlock("bituminous_coal_ore",
-            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.of().strength(3.0f,3.0f).requiresCorrectToolForDrops()));
-    public static final DeferredBlock<Block> ANTHRACITE_COAL_ORE = registerBlock("anthracite_coal_ore",
-            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.of().strength(3.0f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> ALUMINUM_ORE = registerBlock("aluminum_ore",
             () -> new Block(BlockBehaviour.Properties.of().strength(3.0f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> NICKEL_ORE = registerBlock("nickel_ore",
@@ -41,12 +35,6 @@ public class IndustreonBlocks {
             () -> new Block(BlockBehaviour.Properties.of().strength(3.0f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> APHELITE_0RE = registerBlock("aphelite_ore",
             () -> new Block(BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
-    public static final DeferredBlock<Block> DEEPSLATE_LIGNITE_COAL_ORE = registerBlock("deepslate_lignite_coal_ore",
-            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
-    public static final DeferredBlock<Block> DEEPSLATE_BITUMINOUS_COAL_ORE = registerBlock("deepslate_bituminous_coal_ore",
-            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
-    public static final DeferredBlock<Block> DEEPSLATE_ANTHRACITE_COAL_ORE = registerBlock("deepslate_anthracite_coal_ore",
-            () -> new DropExperienceBlock(UniformInt.of(0, 2), BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> DEEPSLATE_ALUMINUM_ORE = registerBlock("deepslate_aluminum_ore",
             () -> new Block(BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> DEEPSLATE_NICKEL_ORE = registerBlock("deepslate_nickel_ore",
@@ -56,12 +44,6 @@ public class IndustreonBlocks {
     public static final DeferredBlock<Block> DEEPSLATE_LITHIUM_ORE = registerBlock("deepslate_lithium_ore",
             () -> new Block(BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
 
-    public static final DeferredBlock<Block> LIGNITE_COAL_BLOCK = registerBurnableBlock("lignite_coal_block",
-            () -> new Block(BlockBehaviour.Properties.of().strength(1.5f, 3.0f).requiresCorrectToolForDrops()), 8000);
-    public static final DeferredBlock<Block> BITUMINOUS_COAL_BLOCK = registerBurnableBlock("bituminous_coal_block",
-            () -> new Block(BlockBehaviour.Properties.of().strength(1.5f, 3.0f).requiresCorrectToolForDrops()), 16000);
-    public static final DeferredBlock<Block> ANTHRACITE_COAL_BLOCK = registerBurnableBlock("anthracite_coal_block",
-            () -> new Block(BlockBehaviour.Properties.of().strength(1.5f, 3.0f).requiresCorrectToolForDrops()), 32000);
     public static final DeferredBlock<Block> COAL_COKE_BLOCK = registerBurnableBlock("coal_coke_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(1f, 1.0f).requiresCorrectToolForDrops()), 32000);
     public static final DeferredBlock<Block> ALUMINUM_BLOCK = registerBlock("aluminum_block",

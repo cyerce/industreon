@@ -11,15 +11,10 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class IndustreonItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Industreon.MOD_ID);
 
-    public static final DeferredItem<Item> LIGNITE_COAL = ITEMS.register("lignite_coal", () -> new BurnableItem(new Item.Properties(), 800));
-    public static final DeferredItem<Item> BITUMINOUS_COAL = ITEMS.register("bituminous_coal", () -> new BurnableItem(new Item.Properties(), 1600));
-    public static final DeferredItem<Item> ANTHRACITE_COAL = ITEMS.register("anthracite_coal", () -> new BurnableItem(new Item.Properties(), 3200));
-
     public static final DeferredItem<Item> REFRACTORY_CLAY_BALL = ITEMS.register("refractory_clay_ball", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> REFRACTORY_BRICK = ITEMS.register("refractory_brick", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> BLAST_CLAY_BALL = ITEMS.register("blast_clay_ball", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> BLAST_BRICK = ITEMS.register("blast_brick", () -> new Item(new Item.Properties()));
-    public static final DeferredItem<Item> GRAPHITE = ITEMS.register("graphite", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> GRAPHITE_BRICK = ITEMS.register("graphite_brick", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> COAL_COKE = ITEMS.register("coal_coke", () -> new BurnableItem(new Item.Properties(), 3200));
 

@@ -107,12 +107,6 @@ public class IndustreonJEIPlugin implements IModPlugin {
         registration.addIngredientInfo(List.of(IndustreonBlocks.ENERGY_PORT.asItem().getDefaultInstance()), VanillaTypes.ITEM_STACK,
                 Component.translatable("block.jei.industreon.energy_port"));
 
-        registration.addIngredientInfo(List.of(IndustreonItems.LIGNITE_COAL.asItem().getDefaultInstance()), VanillaTypes.ITEM_STACK,
-                Component.translatable("item.jei.industreon.lignite_coal"));
-        registration.addIngredientInfo(List.of(IndustreonItems.BITUMINOUS_COAL.asItem().getDefaultInstance()), VanillaTypes.ITEM_STACK,
-                Component.translatable("item.jei.industreon.bituminous_coal"));
-        registration.addIngredientInfo(List.of(IndustreonItems.ANTHRACITE_COAL.asItem().getDefaultInstance()), VanillaTypes.ITEM_STACK,
-                Component.translatable("item.jei.industreon.anthracite_coal"));
         registration.addIngredientInfo(List.of(IndustreonItems.COAL_COKE.asItem().getDefaultInstance()), VanillaTypes.ITEM_STACK,
                 Component.translatable("item.jei.industreon.coal_coke"));
     }

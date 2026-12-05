@@ -39,11 +39,7 @@ public class IndustreonCreativeModeTabs {
                         output.accept(IndustreonBlocks.CHIMNEY.get());
                         output.accept(IndustreonBlocks.FLUID_PIPE.get());
 
-                        output.accept(IndustreonItems.LIGNITE_COAL.get());
-                        output.accept(IndustreonItems.BITUMINOUS_COAL.get());
-                        output.accept(IndustreonItems.ANTHRACITE_COAL.get());
                         output.accept(IndustreonItems.COAL_COKE.get());
-                        output.accept(IndustreonItems.GRAPHITE.get());
                         output.accept(IndustreonItems.GRAPHITE_BRICK.get());
                         output.accept(IndustreonItems.REFRACTORY_CLAY_BALL.get());
                         output.accept(IndustreonItems.REFRACTORY_BRICK.get());
@@ -76,9 +72,6 @@ public class IndustreonCreativeModeTabs {
                         output.accept(IndustreonItems.SLAG_INGOT.get());
                         output.accept(IndustreonItems.STEEL_INGOT.get());
 
-                        output.accept(IndustreonBlocks.LIGNITE_COAL_BLOCK.get());
-                        output.accept(IndustreonBlocks.BITUMINOUS_COAL_BLOCK.get());
-                        output.accept(IndustreonBlocks.ANTHRACITE_COAL_BLOCK.get());
                         output.accept(IndustreonBlocks.COAL_COKE_BLOCK.get());
                         output.accept(IndustreonBlocks.ALUMINUM_BLOCK.get());
                         output.accept(IndustreonBlocks.NICKEL_BLOCK.get());
@@ -101,12 +94,6 @@ public class IndustreonCreativeModeTabs {
                         output.accept(IndustreonBlocks.RAW_TUNGSTEN_BLOCK.get());
                         output.accept(IndustreonBlocks.RAW_LITHIUM_BLOCK.get());
 
-                        output.accept(IndustreonBlocks.LIGNITE_COAL_ORE.get());
-                        output.accept(IndustreonBlocks.DEEPSLATE_LIGNITE_COAL_ORE.get());
-                        output.accept(IndustreonBlocks.BITUMINOUS_COAL_ORE.get());
-                        output.accept(IndustreonBlocks.DEEPSLATE_BITUMINOUS_COAL_ORE.get());
-                        output.accept(IndustreonBlocks.ANTHRACITE_COAL_ORE.get());
-                        output.accept(IndustreonBlocks.DEEPSLATE_ANTHRACITE_COAL_ORE.get());
                         output.accept(IndustreonBlocks.ALUMINUM_ORE.get());
                         output.accept(IndustreonBlocks.DEEPSLATE_ALUMINUM_ORE.get());
                         output.accept(IndustreonBlocks.NICKEL_ORE.get());
