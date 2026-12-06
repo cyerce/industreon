@@ -1,14 +1,8 @@
 package net.aepherastudios.industreon.recipe;
 
 import net.aepherastudios.industreon.Industreon;
-import net.aepherastudios.industreon.recipe.serializer.AlloyingRecipeSerializer;
-import net.aepherastudios.industreon.recipe.serializer.BasicCokingRecipeSerializer;
-import net.aepherastudios.industreon.recipe.serializer.CokingRecipeSerializer;
-import net.aepherastudios.industreon.recipe.serializer.SteelmakingRecipeSerializer;
-import net.aepherastudios.industreon.recipe.type.AlloyingRecipe;
-import net.aepherastudios.industreon.recipe.type.BasicCokingRecipe;
-import net.aepherastudios.industreon.recipe.type.CokingRecipe;
-import net.aepherastudios.industreon.recipe.type.SteelmakingRecipe;
+import net.aepherastudios.industreon.recipe.serializer.*;
+import net.aepherastudios.industreon.recipe.type.*;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.RecipeType;
@@ -48,6 +42,12 @@ public class IndustreonRecipeTypes {
 
     public static final Supplier<RecipeSerializer<SteelmakingRecipe>> STEELMAKING_SERIALIZER =
             RECIPE_SERIALIZERS.register("steelmaking", SteelmakingRecipeSerializer::new);
+
+    public static final Supplier<RecipeType<BilletForgingRecipe>> BILLET_FORGING_TYPE =
+            RECIPE_TYPES.register("billet_forging", () -> RecipeType.simple(Industreon.asResource("billet_forging")));
+
+    public static final Supplier<RecipeSerializer<BilletForgingRecipe>> BILLET_FORGING_SERIALIZER =
+            RECIPE_SERIALIZERS.register("billet_forging", BilletForgingRecipeSerializer::new);
 
     public static void register(IEventBus modEventBus){
         RECIPE_SERIALIZERS.register(modEventBus);
