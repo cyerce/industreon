@@ -1,0 +1,10 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:large_copper_billet"
+  },
+  "result": {
+    "id": "industreon:heated_copper_pickaxe_head"
+  },
+  "bonks": 15
+}

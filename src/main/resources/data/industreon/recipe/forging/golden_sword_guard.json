@@ -1,0 +1,10 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:small_gold_billet"
+  },
+  "result": {
+    "id": "industreon:heated_golden_sword_guard"
+  },
+  "bonks": 15
+}

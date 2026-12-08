@@ -25,6 +25,8 @@ public class IndustreonBlocks {
 
     public static final DeferredBlock<Block> ALUMINUM_ORE = registerBlock("aluminum_ore",
             () -> new Block(BlockBehaviour.Properties.of().strength(3.0f, 3.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> TIN_ORE = registerBlock("tin_ore",
+            () -> new Block(BlockBehaviour.Properties.of().strength(3.0f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> NICKEL_ORE = registerBlock("nickel_ore",
             () -> new Block(BlockBehaviour.Properties.of().strength(3.0f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> CHROMIUM_ORE = registerBlock("chromium_ore",
@@ -37,6 +39,8 @@ public class IndustreonBlocks {
             () -> new Block(BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> DEEPSLATE_ALUMINUM_ORE = registerBlock("deepslate_aluminum_ore",
             () -> new Block(BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> DEEPSLATE_TIN_ORE = registerBlock("deepslate_tin_ore",
+            () -> new Block(BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> DEEPSLATE_NICKEL_ORE = registerBlock("deepslate_nickel_ore",
             () -> new Block(BlockBehaviour.Properties.of().strength(4.5f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> DEEPSLATE_CHROMIUM_ORE = registerBlock("deepslate_chromium_ore",
@@ -47,6 +51,8 @@ public class IndustreonBlocks {
     public static final DeferredBlock<Block> COAL_COKE_BLOCK = registerBurnableBlock("coal_coke_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(1f, 1.0f).requiresCorrectToolForDrops()), 32000);
     public static final DeferredBlock<Block> ALUMINUM_BLOCK = registerBlock("aluminum_block",
+            () -> new Block(BlockBehaviour.Properties.of().strength(3.0f, 6.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> TIN_BLOCK = registerBlock("tin_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(3.0f, 6.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> NICKEL_BLOCK = registerBlock("nickel_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 6.0f).requiresCorrectToolForDrops()));
@@ -60,10 +66,14 @@ public class IndustreonBlocks {
             () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 3.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> SLAG_BLOCK = registerBlock("slag_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(3.0f, 3.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> BRONZE_BLOCK = registerBlock("bronze_block",
+            () -> new Block(BlockBehaviour.Properties.of().strength(4.0f, 6.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> STEEL_BLOCK = registerBlock("steel_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(6.0f, 6.0f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> RAW_ALUMINUM_BLOCK = registerBlock("raw_aluminum_block",
+            () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 6.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> RAW_TIN_BLOCK = registerBlock("raw_tin_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 6.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> RAW_NICKEL_BLOCK = registerBlock("raw_nickel_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 6.0f).requiresCorrectToolForDrops()));
@@ -72,6 +82,8 @@ public class IndustreonBlocks {
     public static final DeferredBlock<Block> RAW_LITHIUM_BLOCK = registerBlock("raw_lithium_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 6.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> RAW_TUNGSTEN_BLOCK = registerBlock("raw_tungsten_block",
+            () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 6.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> RAW_BRONZE_BLOCK = registerBlock("raw_bronze_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 6.0f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> BURNER = registerBlock("burner",
@@ -84,6 +96,10 @@ public class IndustreonBlocks {
             () -> new BasicCokingOvenBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> ALLOYER = registerBlock("alloyer",
             () -> new AlloyerBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> BILLET_FORGE = registerBlock("billet_forge",
+            () -> new BilletForgeBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> FORGE_ANVIL = registerBlock("forge_anvil",
+            () -> new ForgeAnvilBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> HEAT_DUCT = registerBlock("heat_duct",
             () -> new HeatDuctBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> IRON_PLATING = registerBlock("iron_plating",

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:refractory_brick"
+    },
+    "#": {
+      "tag": "minecraft:stone_crafting_materials"
+    }
+  },
+  "pattern": [
+    "###",
+    "# #",
+    "@@@"
+  ],
+  "result": {
+    "id": "industreon:billet_forge"
+  }
+}

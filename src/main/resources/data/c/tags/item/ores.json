@@ -3,6 +3,8 @@
   "values": [
     "industreon:aluminum_ore",
     "industreon:deepslate_aluminum_ore",
+    "industreon:tin_ore",
+    "industreon:deepslate_tin_ore",
     "industreon:nickel_ore",
     "industreon:deepslate_nickel_ore",
     "industreon:chromium_ore",

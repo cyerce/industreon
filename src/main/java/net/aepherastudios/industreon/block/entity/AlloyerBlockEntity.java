@@ -229,6 +229,7 @@ public class AlloyerBlockEntity extends BlockEntity implements MenuProvider {
         tag.put("inventory", itemHandler.serializeNBT(registries));
         tag.putInt("progress", progress);
         tag.putInt("lit_time", litTime);
+        tag.putInt("lit_duration", litDuration);
     }
 
     @Override
@@ -237,6 +238,7 @@ public class AlloyerBlockEntity extends BlockEntity implements MenuProvider {
         itemHandler.deserializeNBT(registries, tag.getCompound("inventory"));
         progress = tag.getInt("progress");
         litTime = tag.getInt("lit_time");
+        litDuration = tag.getInt("lit_duration");
     }
 
     public void drops() {

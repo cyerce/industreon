@@ -1,0 +1,12 @@
+{
+  "type": "industreon:billet_forging",
+  "ingredient": {
+    "tag": "c:ingots/steel",
+    "count": 3
+  },
+  "result": {
+    "id": "industreon:large_steel_billet"
+  },
+  "cookTime": 300,
+  "size": "large"
+}

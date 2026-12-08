@@ -49,6 +49,12 @@ public class IndustreonRecipeTypes {
     public static final Supplier<RecipeSerializer<BilletForgingRecipe>> BILLET_FORGING_SERIALIZER =
             RECIPE_SERIALIZERS.register("billet_forging", BilletForgingRecipeSerializer::new);
 
+    public static final Supplier<RecipeType<ForgingRecipe>> FORGING_TYPE =
+            RECIPE_TYPES.register("forging", () -> RecipeType.simple(Industreon.asResource("forging")));
+
+    public static final Supplier<RecipeSerializer<ForgingRecipe>> FORGING_SERIALIZER =
+            RECIPE_SERIALIZERS.register("forging", ForgingRecipeSerializer::new);
+
     public static void register(IEventBus modEventBus){
         RECIPE_SERIALIZERS.register(modEventBus);
         RECIPE_TYPES.register(modEventBus);

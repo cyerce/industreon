@@ -1,0 +1,17 @@
+{
+  "type": "industreon:alloying",
+  "ingredients": [
+    {
+      "tag": "c:ingots/tin"
+    },
+    {
+      "tag": "c:ingots/copper",
+      "count": 3
+    }
+  ],
+  "cookTime": 200,
+  "result": {
+    "id": "industreon:bronze_ingot",
+    "count": 4
+  }
+}

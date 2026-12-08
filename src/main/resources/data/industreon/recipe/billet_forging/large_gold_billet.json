@@ -1,0 +1,12 @@
+{
+  "type": "industreon:billet_forging",
+  "ingredient": {
+    "tag": "c:ingots/gold",
+    "count": 3
+  },
+  "result": {
+    "id": "industreon:large_gold_billet"
+  },
+  "cookTime": 300,
+  "size": "large"
+}

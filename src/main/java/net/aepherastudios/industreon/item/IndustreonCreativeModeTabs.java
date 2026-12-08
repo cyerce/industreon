@@ -39,6 +39,55 @@ public class IndustreonCreativeModeTabs {
                         output.accept(IndustreonBlocks.CHIMNEY.get());
                         output.accept(IndustreonBlocks.FLUID_PIPE.get());
 
+                        output.accept(IndustreonItems.SMALL_COPPER_BILLET.get());
+                        output.accept(IndustreonItems.MEDIUM_COPPER_BILLET.get());
+                        output.accept(IndustreonItems.LARGE_COPPER_BILLET.get());
+                        output.accept(IndustreonItems.SMALL_IRON_BILLET.get());
+                        output.accept(IndustreonItems.MEDIUM_IRON_BILLET.get());
+                        output.accept(IndustreonItems.LARGE_IRON_BILLET.get());
+                        output.accept(IndustreonItems.SMALL_GOLD_BILLET.get());
+                        output.accept(IndustreonItems.MEDIUM_GOLD_BILLET.get());
+                        output.accept(IndustreonItems.LARGE_GOLD_BILLET.get());
+                        output.accept(IndustreonItems.SMALL_STEEL_BILLET.get());
+                        output.accept(IndustreonItems.MEDIUM_STEEL_BILLET.get());
+                        output.accept(IndustreonItems.LARGE_STEEL_BILLET.get());
+
+                        output.accept(IndustreonItems.HEATED_COPPER_SWORD_BLADE.get());
+                        output.accept(IndustreonItems.HEATED_COPPER_SWORD_GUARD.get());
+                        output.accept(IndustreonItems.HEATED_COPPER_PICKAXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_COPPER_AXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_COPPER_SHOVEL_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_COPPER_HOE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_COPPER_HAMMER_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_IRON_SWORD_BLADE.get());
+                        output.accept(IndustreonItems.HEATED_IRON_SWORD_GUARD.get());
+                        output.accept(IndustreonItems.HEATED_IRON_PICKAXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_IRON_AXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_IRON_SHOVEL_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_IRON_HOE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_IRON_HAMMER_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_GOLDEN_SWORD_BLADE.get());
+                        output.accept(IndustreonItems.HEATED_GOLDEN_SWORD_GUARD.get());
+                        output.accept(IndustreonItems.HEATED_GOLDEN_PICKAXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_GOLDEN_AXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_GOLDEN_SHOVEL_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_GOLDEN_HOE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_GOLDEN_HAMMER_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_BRONZE_SWORD_BLADE.get());
+                        output.accept(IndustreonItems.HEATED_BRONZE_SWORD_GUARD.get());
+                        output.accept(IndustreonItems.HEATED_BRONZE_PICKAXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_BRONZE_AXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_BRONZE_SHOVEL_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_BRONZE_HOE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_BRONZE_HAMMER_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_STEEL_SWORD_BLADE.get());
+                        output.accept(IndustreonItems.HEATED_STEEL_SWORD_GUARD.get());
+                        output.accept(IndustreonItems.HEATED_STEEL_PICKAXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_STEEL_AXE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_STEEL_SHOVEL_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_STEEL_HOE_HEAD.get());
+                        output.accept(IndustreonItems.HEATED_STEEL_HAMMER_HEAD.get());
+
                         output.accept(IndustreonItems.COAL_COKE.get());
                         output.accept(IndustreonItems.GRAPHITE_BRICK.get());
                         output.accept(IndustreonItems.REFRACTORY_CLAY_BALL.get());
@@ -64,38 +113,49 @@ public class IndustreonCreativeModeTabs {
                         output.accept(IndustreonBlocks.BLAST_TILE_WALL.get());
 
                         output.accept(IndustreonItems.ALUMINUM_INGOT.get());
+                        output.accept(IndustreonItems.TIN_INGOT.get());
                         output.accept(IndustreonItems.NICKEL_INGOT.get());
                         output.accept(IndustreonItems.CHROMIUM_INGOT.get());
                         output.accept(IndustreonItems.TUNGSTEN_INGOT.get());
                         output.accept(IndustreonItems.LITHIUM_INGOT.get());
                         output.accept(IndustreonItems.PIG_IRON_INGOT.get());
                         output.accept(IndustreonItems.SLAG_INGOT.get());
+                        output.accept(IndustreonItems.BRONZE_INGOT.get());
                         output.accept(IndustreonItems.STEEL_INGOT.get());
 
                         output.accept(IndustreonBlocks.COAL_COKE_BLOCK.get());
                         output.accept(IndustreonBlocks.ALUMINUM_BLOCK.get());
+                        output.accept(IndustreonBlocks.TIN_BLOCK.get());
                         output.accept(IndustreonBlocks.NICKEL_BLOCK.get());
                         output.accept(IndustreonBlocks.CHROMIUM_BLOCK.get());
                         output.accept(IndustreonBlocks.LITHIUM_BLOCK.get());
                         output.accept(IndustreonBlocks.TUNGSTEN_BLOCK.get());
                         output.accept(IndustreonBlocks.PIG_IRON_BLOCK.get());
                         output.accept(IndustreonBlocks.SLAG_BLOCK.get());
+                        output.accept(IndustreonBlocks.BRONZE_BLOCK.get());
                         output.accept(IndustreonBlocks.STEEL_BLOCK.get());
 
                         output.accept(IndustreonItems.RAW_ALUMINUM.get());
+                        output.accept(IndustreonItems.RAW_TIN.get());
+                        output.accept(IndustreonItems.RAW_TUNGSTEN.get());
                         output.accept(IndustreonItems.RAW_NICKEL.get());
                         output.accept(IndustreonItems.RAW_CHROMIUM.get());
                         output.accept(IndustreonItems.RAW_TUNGSTEN.get());
                         output.accept(IndustreonItems.RAW_LITHIUM.get());
+                        output.accept(IndustreonItems.RAW_BRONZE.get());
 
                         output.accept(IndustreonBlocks.RAW_ALUMINUM_BLOCK.get());
+                        output.accept(IndustreonBlocks.RAW_TIN_BLOCK.get());
                         output.accept(IndustreonBlocks.RAW_NICKEL_BLOCK.get());
                         output.accept(IndustreonBlocks.RAW_CHROMIUM_BLOCK.get());
                         output.accept(IndustreonBlocks.RAW_TUNGSTEN_BLOCK.get());
                         output.accept(IndustreonBlocks.RAW_LITHIUM_BLOCK.get());
+                        output.accept(IndustreonBlocks.RAW_BRONZE_BLOCK.get());
 
                         output.accept(IndustreonBlocks.ALUMINUM_ORE.get());
                         output.accept(IndustreonBlocks.DEEPSLATE_ALUMINUM_ORE.get());
+                        output.accept(IndustreonBlocks.TIN_ORE.get());
+                        output.accept(IndustreonBlocks.DEEPSLATE_TIN_ORE.get());
                         output.accept(IndustreonBlocks.NICKEL_ORE.get());
                         output.accept(IndustreonBlocks.DEEPSLATE_NICKEL_ORE.get());
                         output.accept(IndustreonBlocks.CHROMIUM_ORE.get());

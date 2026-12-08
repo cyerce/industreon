@@ -2,9 +2,11 @@
   "replace": false,
   "values": [
     "industreon:raw_aluminum",
+    "industreon:raw_tin",
     "industreon:raw_nickel",
     "industreon:raw_chromium",
     "industreon:raw_lithium",
+    "industreon:raw_bronze",
     "industreon:raw_tungsten"
   ]
 }

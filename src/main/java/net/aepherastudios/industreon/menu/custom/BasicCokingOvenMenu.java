@@ -35,7 +35,6 @@ public class BasicCokingOvenMenu extends AbstractContainerMenu {
         this.addSlot(new SlotItemHandler(blockEntity.itemHandler, 0, 56, 35));
         this.addSlot(new SlotItemHandler(blockEntity.itemHandler, 1, 116, 35));
 
-
         addDataSlots(data);
     }
 

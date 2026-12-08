@@ -1,0 +1,217 @@
+package net.aepherastudios.industreon.block.entity;
+
+import net.aepherastudios.industreon.block.IndustreonBlockEntities;
+import net.aepherastudios.industreon.item.custom.TongsInteractableItem;
+import net.aepherastudios.industreon.item.custom.TongsItem;
+import net.aepherastudios.industreon.menu.custom.ForgeAnvilMenu;
+import net.aepherastudios.industreon.recipe.type.ForgingRecipe;
+import net.aepherastudios.industreon.util.TongsInteractable;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.Connection;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.protocol.Packet;
+import net.minecraft.network.protocol.game.ClientGamePacketListener;
+import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.MenuProvider;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import net.neoforged.neoforge.items.ItemStackHandler;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.Random;
+
+public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, TongsInteractable {
+
+    private final int INPUT_SLOT = 0;
+    private final int OUTPUT_SLOT = 1;
+    private int bonks;
+    private int bonkTotal;
+    private boolean forging;
+
+    @Nullable
+    private ForgingRecipe currentRecipe;
+
+    private final ItemStackHandler itemStackHandler = new ItemStackHandler(2) {
+        @Override
+        protected void onContentsChanged(int slot) {
+            if (level != null && !level.isClientSide) {
+                level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
+            }
+            setChanged();
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
+            if (slot == INPUT_SLOT) {
+                currentRecipe = null;
+                bonks = 0;
+            }
+        }
+
+        @Override
+        public boolean isItemValid(int slot, ItemStack stack) {
+            if (slot == OUTPUT_SLOT) return false;
+            return slot == INPUT_SLOT;
+        }
+    };
+
+    public ForgeAnvilBlockEntity(BlockPos pos, BlockState blockState) {
+        super(IndustreonBlockEntities.FORGE_ANVIL_BE.get(), pos, blockState);
+        bonkTotal = 1;
+        bonks = 0;
+        forging = false;
+    }
+
+    public void bonk(BlockPos pos, Level level) {
+
+        if (currentRecipe == null) return;
+        if (itemStackHandler.getStackInSlot(INPUT_SLOT).isEmpty()) return;
+
+        bonkTotal = currentRecipe.getBonks();
+        if (bonks >= bonkTotal) {
+            process(currentRecipe);
+            bonks = 0;
+            forging = false;
+        } else {
+            bonks++;
+        }
+        int rand = level.random.nextInt(4, 10);
+
+        for (int i = 1; i <= rand; i++) {
+            level.addParticle(
+                    ParticleTypes.CRIT,
+                    pos.getX() + 0.5,
+                    pos.getY() + 0.85,
+                    pos.getZ() + 0.5,
+                    (level.random.nextDouble() - 0.5) * 0.2,
+                    level.random.nextDouble() * 0.15,
+                    (level.random.nextDouble() - 0.5) * 0.2
+            );
+        }
+    }
+
+    public void process(ForgingRecipe recipe) {
+        itemStackHandler.extractItem(INPUT_SLOT, 1, false);
+
+        ItemStack outputSlot = itemStackHandler.getStackInSlot(OUTPUT_SLOT);
+        if (outputSlot.isEmpty()) {
+            itemStackHandler.setStackInSlot(OUTPUT_SLOT, recipe.getResult().copy());
+        } else {
+            outputSlot.grow(recipe.getResult().copy().getCount());
+        }
+
+        if (level != null) {
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
+        }
+
+        setChanged();
+    }
+
+    public void setRecipe(ForgingRecipe recipe) {
+        if (recipe != null) {
+            currentRecipe = recipe;
+            bonks = 0;
+            bonkTotal = recipe.getBonks();
+            forging = true;
+        } else {
+            currentRecipe = null;
+            forging = false;
+        }
+    }
+
+    public ItemStackHandler getItemStackHandler() {
+        return itemStackHandler;
+    }
+
+    @Override
+    public Component getDisplayName() {
+        return Component.translatable("block.industreon.forge_anvil");
+    }
+
+    @Override
+    public @Nullable AbstractContainerMenu createMenu(int i, Inventory inventory, Player player) {
+        return new ForgeAnvilMenu(i, inventory, this);
+    }
+
+    @Override
+    public InteractionResult interactWithTongs(TongsItem.TongsState tongsState, ItemStack tongsItem) {
+        if (tongsState != null) {
+            if (tongsState == TongsItem.TongsState.BILLET) {
+                if (itemStackHandler.getStackInSlot(INPUT_SLOT).isEmpty()) {
+                    if (level.isClientSide) return InteractionResult.SUCCESS;
+                    itemStackHandler.setStackInSlot(INPUT_SLOT, TongsItem.getHeldItem(tongsItem));
+                    TongsItem.clearTongs(tongsItem);
+                    return InteractionResult.SUCCESS;
+                } else {
+                    return InteractionResult.FAIL;
+                }
+            } else {
+                return InteractionResult.FAIL;
+            }
+        } else if (tongsState == null && itemStackHandler.getStackInSlot(OUTPUT_SLOT).getItem() instanceof TongsInteractableItem){
+            if (level.isClientSide) return InteractionResult.SUCCESS;
+            TongsItem.setHeldItem(tongsItem, itemStackHandler.getStackInSlot(OUTPUT_SLOT).copyWithCount(1));
+            itemStackHandler.getStackInSlot(OUTPUT_SLOT).shrink(1);
+            return InteractionResult.SUCCESS;
+        } else if (tongsState == null && itemStackHandler.getStackInSlot(INPUT_SLOT).getItem() instanceof TongsInteractableItem){
+            if (level.isClientSide) return InteractionResult.SUCCESS;
+            TongsItem.setHeldItem(tongsItem, itemStackHandler.getStackInSlot(INPUT_SLOT).copyWithCount(1));
+            itemStackHandler.getStackInSlot(INPUT_SLOT).shrink(1);
+            bonkTotal = 0;
+            bonks = 0;
+            currentRecipe = null;
+            return InteractionResult.SUCCESS;
+        } else {
+            return InteractionResult.PASS;
+        }
+    }
+
+    public @Nullable ForgingRecipe getCurrentRecipe() {
+        return currentRecipe;
+    }
+
+    @Override
+    public Packet<ClientGamePacketListener> getUpdatePacket() {
+        return ClientboundBlockEntityDataPacket.create(this);
+    }
+
+    @Override
+    public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+        return saveWithoutMetadata(registries);
+    }
+
+    @Override
+    public void handleUpdateTag(CompoundTag tag, HolderLookup.Provider registries) {
+        loadAdditional(tag, registries);
+    }
+
+    @Override
+    public void onDataPacket(Connection connection, ClientboundBlockEntityDataPacket packet, HolderLookup.Provider registries) {
+        loadAdditional(packet.getTag(), registries);
+    }
+
+    @Override
+    protected void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
+        super.saveAdditional(tag, registries);
+        tag.putBoolean("forging", forging);
+        tag.put("inventory", itemStackHandler.serializeNBT(registries));
+        tag.putInt("bonks", bonks);
+        tag.putInt("bonk_total", bonkTotal);
+    }
+
+    @Override
+    protected void loadAdditional(CompoundTag tag, HolderLookup.Provider registries) {
+        super.loadAdditional(tag, registries);
+        forging = tag.getBoolean("forging");
+        itemStackHandler.deserializeNBT(registries, tag.getCompound("inventory"));
+        bonks = tag.getInt("bonks");
+        bonkTotal = tag.getInt("bonk_total");
+        setChanged();
+    }
+}

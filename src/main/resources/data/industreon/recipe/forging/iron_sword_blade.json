@@ -1,0 +1,10 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:medium_iron_billet"
+  },
+  "result": {
+    "id": "industreon:heated_iron_sword_blade"
+  },
+  "bonks": 15
+}

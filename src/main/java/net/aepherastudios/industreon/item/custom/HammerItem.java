@@ -1,5 +1,6 @@
 package net.aepherastudios.industreon.item.custom;
 
+import net.aepherastudios.industreon.block.entity.ForgeAnvilBlockEntity;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.core.BlockPos;
@@ -7,6 +8,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EquipmentSlotGroup;
@@ -18,7 +20,10 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
+import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 
@@ -27,12 +32,35 @@ import java.util.List;
 
 public class HammerItem extends DiggerItem {
 
-    public HammerItem(Tier pTier, Properties pProperties) {
+    private int bonkCooldown;
+
+    public HammerItem(Tier pTier, Properties pProperties, int bonkCooldown) {
         super(pTier, BlockTags.MINEABLE_WITH_PICKAXE, pProperties);
+        this.bonkCooldown = bonkCooldown;
     }
 
     public static ItemAttributeModifiers createAttributes(Tier pTier, float pAttackDamageModifier, float pAttackSpeedModifier) {
         return ItemAttributeModifiers.builder().add(Attributes.ATTACK_DAMAGE, new AttributeModifier(BASE_ATTACK_DAMAGE_ID, (double)(pAttackDamageModifier + pTier.getAttackDamageBonus()), AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND).add(Attributes.ATTACK_SPEED, new AttributeModifier(BASE_ATTACK_SPEED_ID, (double)pAttackSpeedModifier, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND).build();
+    }
+
+    @Override
+    public InteractionResult useOn(UseOnContext context) {
+        BlockPos pos = context.getClickedPos();
+        Level level = context.getLevel();
+        BlockEntity blockEntity = level.getBlockEntity(pos);
+        ItemStack heldItem = context.getItemInHand();
+
+        if (blockEntity instanceof ForgeAnvilBlockEntity forgeAnvilBlockEntity) {
+            if (forgeAnvilBlockEntity.getCurrentRecipe() != null) {
+                forgeAnvilBlockEntity.bonk(pos, level);
+                context.getPlayer().getCooldowns().addCooldown(heldItem.getItem(), bonkCooldown);
+                return InteractionResult.SUCCESS;
+            } else {
+                return InteractionResult.PASS;
+            }
+        } else {
+            return InteractionResult.PASS;
+        }
     }
 
     public static List<BlockPos> getBlocksToBeDestroyed(int range, BlockPos initalBlockPos, ServerPlayer player) {

@@ -3,13 +3,53 @@ package net.aepherastudios.industreon.item;
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.fluid.IndustreonFluids;
 import net.aepherastudios.industreon.item.custom.*;
+import net.aepherastudios.industreon.item.custom.TongsItem;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.*;
+import net.minecraft.world.item.component.ItemContainerContents;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import org.joml.Vector3f;
 
 public class IndustreonItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Industreon.MOD_ID);
+
+    public static final DeferredItem<Item> HEATED_COPPER_SWORD_BLADE = ITEMS.register("heated_copper_sword_blade", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_COPPER_SWORD_GUARD = ITEMS.register("heated_copper_sword_guard", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_COPPER_AXE_HEAD = ITEMS.register("heated_copper_axe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_COPPER_PICKAXE_HEAD = ITEMS.register("heated_copper_pickaxe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_COPPER_SHOVEL_HEAD = ITEMS.register("heated_copper_shovel_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_COPPER_HOE_HEAD = ITEMS.register("heated_copper_hoe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_COPPER_HAMMER_HEAD = ITEMS.register("heated_copper_hammer_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_IRON_SWORD_BLADE = ITEMS.register("heated_iron_sword_blade", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_IRON_SWORD_GUARD = ITEMS.register("heated_iron_sword_guard", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_IRON_AXE_HEAD = ITEMS.register("heated_iron_axe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_IRON_PICKAXE_HEAD = ITEMS.register("heated_iron_pickaxe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_IRON_SHOVEL_HEAD = ITEMS.register("heated_iron_shovel_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_IRON_HOE_HEAD = ITEMS.register("heated_iron_hoe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_IRON_HAMMER_HEAD = ITEMS.register("heated_iron_hammer_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_GOLDEN_SWORD_BLADE = ITEMS.register("heated_golden_sword_blade", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_GOLDEN_SWORD_GUARD = ITEMS.register("heated_golden_sword_guard", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_GOLDEN_AXE_HEAD = ITEMS.register("heated_golden_axe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_GOLDEN_PICKAXE_HEAD = ITEMS.register("heated_golden_pickaxe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_GOLDEN_SHOVEL_HEAD = ITEMS.register("heated_golden_shovel_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_GOLDEN_HOE_HEAD = ITEMS.register("heated_golden_hoe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_GOLDEN_HAMMER_HEAD = ITEMS.register("heated_golden_hammer_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_STEEL_SWORD_BLADE = ITEMS.register("heated_steel_sword_blade", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_STEEL_SWORD_GUARD = ITEMS.register("heated_steel_sword_guard", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_STEEL_AXE_HEAD = ITEMS.register("heated_steel_axe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_STEEL_PICKAXE_HEAD = ITEMS.register("heated_steel_pickaxe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_STEEL_SHOVEL_HEAD = ITEMS.register("heated_steel_shovel_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_STEEL_HOE_HEAD = ITEMS.register("heated_steel_hoe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_STEEL_HAMMER_HEAD = ITEMS.register("heated_steel_hammer_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_BRONZE_SWORD_BLADE = ITEMS.register("heated_bronze_sword_blade", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_BRONZE_SWORD_GUARD = ITEMS.register("heated_bronze_sword_guard", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_BRONZE_AXE_HEAD = ITEMS.register("heated_bronze_axe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_BRONZE_PICKAXE_HEAD = ITEMS.register("heated_bronze_pickaxe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_BRONZE_SHOVEL_HEAD = ITEMS.register("heated_bronze_shovel_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_BRONZE_HOE_HEAD = ITEMS.register("heated_bronze_hoe_head", () -> new HotToolPartItem(new Item.Properties()));
+    public static final DeferredItem<Item> HEATED_BRONZE_HAMMER_HEAD = ITEMS.register("heated_bronze_hammer_head", () -> new HotToolPartItem(new Item.Properties()));
 
     public static final DeferredItem<Item> REFRACTORY_CLAY_BALL = ITEMS.register("refractory_clay_ball", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> REFRACTORY_BRICK = ITEMS.register("refractory_brick", () -> new Item(new Item.Properties()));
@@ -18,21 +58,41 @@ public class IndustreonItems {
     public static final DeferredItem<Item> GRAPHITE_BRICK = ITEMS.register("graphite_brick", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> COAL_COKE = ITEMS.register("coal_coke", () -> new BurnableItem(new Item.Properties(), 3200));
 
+    public static final DeferredItem<Item> SMALL_COPPER_BILLET = ITEMS.register("small_copper_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> MEDIUM_COPPER_BILLET = ITEMS.register("medium_copper_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> LARGE_COPPER_BILLET = ITEMS.register("large_copper_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> SMALL_IRON_BILLET = ITEMS.register("small_iron_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> MEDIUM_IRON_BILLET = ITEMS.register("medium_iron_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> LARGE_IRON_BILLET = ITEMS.register("large_iron_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> SMALL_GOLD_BILLET = ITEMS.register("small_gold_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> MEDIUM_GOLD_BILLET = ITEMS.register("medium_gold_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> LARGE_GOLD_BILLET = ITEMS.register("large_gold_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> SMALL_STEEL_BILLET = ITEMS.register("small_steel_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> MEDIUM_STEEL_BILLET = ITEMS.register("medium_steel_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> LARGE_STEEL_BILLET = ITEMS.register("large_steel_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> SMALL_BRONZE_BILLET = ITEMS.register("small_bronze_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> MEDIUM_BRONZE_BILLET = ITEMS.register("medium_bronze_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> LARGE_BRONZE_BILLET = ITEMS.register("large_bronze_billet", () -> new HotBilletItem(new Item.Properties()));
+
     public static final DeferredItem<Item> ALUMINUM_INGOT = ITEMS.register("aluminum_ingot", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> TIN_INGOT = ITEMS.register("tin_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> NICKEL_INGOT = ITEMS.register("nickel_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> LITHIUM_INGOT = ITEMS.register("lithium_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> CHROMIUM_INGOT = ITEMS.register("chromium_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> TUNGSTEN_INGOT = ITEMS.register("tungsten_ingot", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> BRONZE_INGOT = ITEMS.register("bronze_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> STEEL_INGOT = ITEMS.register("steel_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> PIG_IRON_INGOT = ITEMS.register("pig_iron_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> SLAG_INGOT = ITEMS.register("slag_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> STAINLESS_STEEL_INGOT = ITEMS.register("stainless_steel_ingot", () -> new Item(new Item.Properties()));
 
     public static final DeferredItem<Item> RAW_ALUMINUM = ITEMS.register("raw_aluminum", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> RAW_TIN = ITEMS.register("raw_tin", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> RAW_NICKEL = ITEMS.register("raw_nickel", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> RAW_CHROMIUM = ITEMS.register("raw_chromium", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> RAW_TUNGSTEN = ITEMS.register("raw_tungsten", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> RAW_LITHIUM = ITEMS.register("raw_lithium", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> RAW_BRONZE = ITEMS.register("raw_bronze", () -> new Item(new Item.Properties()));
 
     public static final DeferredItem<Item> CREOSOTE_OIL_BUCKET = ITEMS.register("creosote_oil_bucket", () -> new BucketItem(IndustreonFluids.SOURCE_CREOSOTE_OIL.get(), new Item.Properties()));
     public static final DeferredItem<Item> MOLTEN_PIG_IRON_BUCKET = ITEMS.register("molten_pig_iron_bucket", () -> new BucketItem(IndustreonFluids.SOURCE_MOLTEN_PIG_IRON.get(), new Item.Properties()));
@@ -41,22 +101,22 @@ public class IndustreonItems {
     public static final DeferredItem<Item> STAINLESS_STEEL_UPGRADE_SMITHING_TEMPLATE = ITEMS.register("stainless_steel_upgrade_smithing_template", () -> new StainlessSteelUpgradeItem(new Item.Properties()));
     public static final DeferredItem<Item> SIDEREAL_UPGRADE_SMITHING_TEMPLATE = ITEMS.register("sidereal_upgrade_smithing_template", () -> new SiderealUpgradeItem(new Item.Properties()));
 
-    public static final DeferredItem<Item> TONGS = ITEMS.register("tongs", () -> new TongsItem(new Item.Properties()));
+    public static final DeferredItem<Item> TONGS = ITEMS.register("tongs", () -> new TongsItem(new Item.Properties().component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)));
 
     public static final DeferredItem<Item> WOODEN_HAMMER = ITEMS.register("wooden_hammer",
-            () -> new HammerItem(Tiers.STONE, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.WOOD, 6, -3.2f))));
+            () -> new HammerItem(Tiers.STONE, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.WOOD, 6, -3.2f)), 40));
     public static final DeferredItem<Item> STONE_HAMMER = ITEMS.register("stone_hammer",
-            () -> new HammerItem(Tiers.STONE, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.STONE, 6, -3.2f))));
+            () -> new HammerItem(Tiers.STONE, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.STONE, 6, -3.2f)), 30));
     public static final DeferredItem<Item> IRON_HAMMER = ITEMS.register("iron_hammer",
-            () -> new HammerItem(Tiers.IRON, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.IRON, 6, -3.2f))));
+            () -> new HammerItem(Tiers.IRON, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.IRON, 6, -3.2f)), 20));
     public static final DeferredItem<Item> GOLDEN_HAMMER = ITEMS.register("golden_hammer",
-            () -> new HammerItem(Tiers.GOLD, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.GOLD, 6, -3.2f))));
+            () -> new HammerItem(Tiers.GOLD, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.GOLD, 6, -3.2f)), 16));
     public static final DeferredItem<Item> DIAMOND_HAMMER = ITEMS.register("diamond_hammer",
-            () -> new HammerItem(Tiers.DIAMOND, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.DIAMOND, 6, -3.2f))));
+            () -> new HammerItem(Tiers.DIAMOND, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.DIAMOND, 6, -3.2f)), 12));
     public static final DeferredItem<Item> STEEL_HAMMER = ITEMS.register("steel_hammer",
-            () -> new HammerItem(IndustreonToolTiers.STEEL, new Item.Properties().attributes(HammerItem.createAttributes(IndustreonToolTiers.STEEL, 6, -3.2f))));
+            () -> new HammerItem(IndustreonToolTiers.STEEL, new Item.Properties().attributes(HammerItem.createAttributes(IndustreonToolTiers.STEEL, 6, -3.2f)), 12));
     public static final DeferredItem<Item> NETHERITE_HAMMER = ITEMS.register("netherite_hammer",
-            () -> new HammerItem(Tiers.NETHERITE, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.NETHERITE, 6, -3.2f))));
+            () -> new HammerItem(Tiers.NETHERITE, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.NETHERITE, 6, -3.2f)), 8));
 
     public static final DeferredItem<Item> STEEL_SWORD = ITEMS.register("steel_sword",
             () -> new SwordItem(IndustreonToolTiers.STEEL, new Item.Properties().attributes(HammerItem.createAttributes(IndustreonToolTiers.STEEL, 3, -2.4f))));

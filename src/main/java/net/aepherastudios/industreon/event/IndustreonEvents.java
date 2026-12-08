@@ -5,6 +5,7 @@ import net.aepherastudios.industreon.block.IndustreonBlockEntities;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkManager;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkTransfer;
 import net.aepherastudios.industreon.item.custom.HammerItem;
+import net.aepherastudios.industreon.util.HotItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -16,6 +17,7 @@ import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.event.level.BlockEvent;
 import net.neoforged.neoforge.event.tick.LevelTickEvent;
+import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
 import java.util.HashSet;
 import java.util.Set;
@@ -90,5 +92,23 @@ public class IndustreonEvents {
                 FluidPipeNetworkManager.get(level);
 
         FluidPipeNetworkTransfer.tick(level, manager);
+    }
+
+    @SubscribeEvent
+    public static void holdHotItem(PlayerTickEvent.Post event) {
+        Player player = event.getEntity();
+
+        if (!player.isCreative() && !player.isSpectator()) {
+            for (ItemStack stack : player.getInventory().items) {
+                if (stack.getItem() instanceof HotItem) {
+                    player.hurt(
+                            player.damageSources().hotFloor(),
+                            1.0F
+                    );
+                    break;
+                }
+            }
+        }
+
     }
 }

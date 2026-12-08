@@ -6,6 +6,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 
 public class CountedIngredient {
@@ -24,6 +25,10 @@ public class CountedIngredient {
 
     public int getCount() {
         return count;
+    }
+
+    public boolean matches(ItemStack stack) {
+        return stack.getCount() >= count && ingredient.test(stack);
     }
 
     public static final MapCodec<CountedIngredient> CODEC =

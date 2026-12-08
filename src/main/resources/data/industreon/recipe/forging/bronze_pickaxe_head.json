@@ -1,0 +1,10 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:large_bronze_billet"
+  },
+  "result": {
+    "id": "industreon:heated_bronze_pickaxe_head"
+  },
+  "bonks": 15
+}

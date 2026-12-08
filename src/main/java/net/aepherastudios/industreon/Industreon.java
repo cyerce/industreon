@@ -3,10 +3,8 @@ package net.aepherastudios.industreon;
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
 import net.aepherastudios.industreon.block.IndustreonBlocks;
 import net.aepherastudios.industreon.effect.IndustreonEffects;
+import net.aepherastudios.industreon.event.HotItemRenderer;
 import net.aepherastudios.industreon.fluid.IndustreonFluids;
-import net.aepherastudios.industreon.fluid.fluid_types.CreosoteOilFluidType;
-import net.aepherastudios.industreon.fluid.fluid_types.MoltenPigIronFluidType;
-import net.aepherastudios.industreon.fluid.fluid_types.MoltenSlagFluidType;
 import net.aepherastudios.industreon.item.IndustreonCreativeModeTabs;
 import net.aepherastudios.industreon.item.IndustreonItems;
 import net.aepherastudios.industreon.menu.IndustreonMenuTypes;
@@ -55,6 +53,7 @@ public class Industreon {
 
         IndustreonFluidTypeRegisters.register(modEventBus);
 
+        modEventBus.addListener(HotItemRenderer::registerItemColors);
         modEventBus.addListener(this::addCreative);
         NeoForge.EVENT_BUS.addListener(this::addReloadListeners);
     }
@@ -86,6 +85,8 @@ public class Industreon {
             event.register(IndustreonMenuTypes.BURNER_FURNACE_MENU.get(), BurnerFurnaceScreen::new);
             event.register(IndustreonMenuTypes.BASIC_COKING_OVEN_MENU.get(), BasicCokingOvenScreen::new);
             event.register(IndustreonMenuTypes.ALLOYER_MENU.get(), AlloyerScreen::new);
+            event.register(IndustreonMenuTypes.BILLET_FORGE_MENU.get(), BilletForgeScreen::new);
+            event.register(IndustreonMenuTypes.FORGE_ANVIL_MENU.get(), ForgeAnvilScreen::new);
             event.register(IndustreonMenuTypes.COKING_OVEN_CONTROLLER_MENU.get(), CokingOvenControllerScreen::new);
             event.register(IndustreonMenuTypes.BLAST_FURNACE_CONTROLLER_MENU.get(), BlastFurnaceControllerScreen::new);
             event.register(IndustreonMenuTypes.FLUID_TANK_CONTROLLER_MENU.get(), FluidTankControllerScreen::new);

@@ -1,0 +1,12 @@
+{
+  "type": "industreon:billet_forging",
+  "ingredient": {
+    "tag": "c:ingots/iron",
+    "count": 1
+  },
+  "result": {
+    "id": "industreon:small_iron_billet"
+  },
+  "cookTime": 100,
+  "size": "small"
+}

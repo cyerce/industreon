@@ -1,6 +1,7 @@
 package net.aepherastudios.industreon.menu;
 
 import net.aepherastudios.industreon.Industreon;
+import net.aepherastudios.industreon.menu.custom.ForgeAnvilMenu;
 import net.aepherastudios.industreon.menu.custom.*;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.inventory.MenuType;
@@ -28,6 +29,12 @@ public class IndustreonMenuTypes {
 
     public static final Supplier<MenuType<AlloyerMenu>> ALLOYER_MENU =
             MENU_TYPES.register("alloyer_menu", () -> IMenuTypeExtension.create(AlloyerMenu::new));
+
+    public static final Supplier<MenuType<BilletForgeMenu>> BILLET_FORGE_MENU =
+            MENU_TYPES.register("billet_forge_menu", () -> IMenuTypeExtension.create(BilletForgeMenu::new));
+
+    public static final Supplier<MenuType<ForgeAnvilMenu>> FORGE_ANVIL_MENU =
+            MENU_TYPES.register("forge_anvil_menu", () -> IMenuTypeExtension.create(ForgeAnvilMenu::new));
 
     public static final Supplier<MenuType<CokingOvenControllerMenu>> COKING_OVEN_CONTROLLER_MENU =
             MENU_TYPES.register("coking_oven_controller_menu", () -> IMenuTypeExtension.create(CokingOvenControllerMenu::new));

@@ -1,0 +1,10 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:small_copper_billet"
+  },
+  "result": {
+    "id": "industreon:heated_copper_sword_guard"
+  },
+  "bonks": 15
+}

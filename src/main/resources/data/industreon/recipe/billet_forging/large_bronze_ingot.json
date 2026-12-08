@@ -1,0 +1,12 @@
+{
+  "type": "industreon:billet_forging",
+  "ingredient": {
+    "tag": "c:ingots/bronze",
+    "count": 3
+  },
+  "result": {
+    "id": "industreon:large_bronze_billet"
+  },
+  "cookTime": 300,
+  "size": "large"
+}

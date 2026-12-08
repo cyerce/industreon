@@ -1,0 +1,12 @@
+{
+  "type": "industreon:billet_forging",
+  "ingredient": {
+    "tag": "c:ingots/copper",
+    "count": 1
+  },
+  "result": {
+    "id": "industreon:small_copper_billet"
+  },
+  "cookTime": 100,
+  "size": "small"
+}

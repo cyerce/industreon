@@ -1,0 +1,10 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:medium_copper_billet"
+  },
+  "result": {
+    "id": "industreon:heated_copper_hoe_head"
+  },
+  "bonks": 15
+}
