@@ -1,17 +1,16 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "#": {
-      "tag": "c:ingots/gold"
+    "@": {
+      "item": "industreon:golden_hammer_head"
     },
-    "$": {
-      "item": "minecraft:stick"
+    "#": {
+      "tag": "c:rods/wooden"
     }
   },
   "pattern": [
-    "###",
-    "#$#",
-    " $ "
+    " @",
+    "# "
   ],
   "result": {
     "id": "industreon:golden_hammer"

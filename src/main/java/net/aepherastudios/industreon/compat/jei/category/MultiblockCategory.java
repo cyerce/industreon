@@ -4,17 +4,12 @@ import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.vertex.PoseStack;
 import mezz.jei.api.constants.VanillaTypes;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
-import mezz.jei.api.gui.builder.IRecipeSlotBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
 import mezz.jei.api.gui.ingredient.IRecipeSlotDrawable;
-import mezz.jei.api.gui.ingredient.IRecipeSlotDrawablesView;
 import mezz.jei.api.gui.ingredient.IRecipeSlotsView;
 import mezz.jei.api.gui.inputs.IJeiInputHandler;
 import mezz.jei.api.gui.inputs.IJeiUserInput;
-import mezz.jei.api.gui.inputs.RecipeSlotUnderMouse;
 import mezz.jei.api.gui.widgets.IRecipeExtrasBuilder;
-import mezz.jei.api.gui.widgets.IRecipeWidget;
-import mezz.jei.api.gui.widgets.ISlottedRecipeWidget;
 import mezz.jei.api.helpers.IGuiHelper;
 import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.RecipeIngredientRole;
@@ -22,7 +17,7 @@ import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlocks;
-import net.aepherastudios.industreon.compat.jei.util.GUITextures;
+import net.aepherastudios.industreon.compat.jei.util.JEITextures;
 import net.aepherastudios.industreon.compat.jei.util.MultiblockMaterialWidget;
 import net.aepherastudios.industreon.multiblock.*;
 import net.minecraft.client.Minecraft;
@@ -130,7 +125,7 @@ public class MultiblockCategory implements IRecipeCategory<MultiblockRecipe> {
 
             builder.addSlot(RecipeIngredientRole.INPUT, x, y)
                     .addItemStack(material.itemStack())
-                    .setBackground(GUITextures.SLOT.getDrawable(guiHelper), -4, -4);
+                    .setBackground(JEITextures.SLOT.getDrawable(guiHelper), -4, -4);
         }
     }
 
@@ -238,12 +233,12 @@ public class MultiblockCategory implements IRecipeCategory<MultiblockRecipe> {
         BlockRenderDispatcher dispatcher = Minecraft.getInstance().getBlockRenderer();
         PoseStack poseStack = graphics.pose();
         MultiBufferSource.BufferSource bufferSource = graphics.bufferSource();
-        GUITextures.UP.render(graphics, CONTROL_X, LAYER_UP_Y);
-        GUITextures.ICON_SMALL.render(graphics, CONTROL_X, LAYER_ICON_Y);
-        GUITextures.DOWN.render(graphics, CONTROL_X, LAYER_DOWN_Y);
-        GUITextures.UP.render(graphics, CONTROL_X, MATERIALS_UP_Y);
-        GUITextures.ICON_SMALL.render(graphics, CONTROL_X, MATERIALS_ICON_Y);
-        GUITextures.DOWN.render(graphics, CONTROL_X, MATERIALS_DOWN_Y);
+        JEITextures.UP.render(graphics, CONTROL_X, LAYER_UP_Y);
+        JEITextures.ICON_SMALL.render(graphics, CONTROL_X, LAYER_ICON_Y);
+        JEITextures.DOWN.render(graphics, CONTROL_X, LAYER_DOWN_Y);
+        JEITextures.UP.render(graphics, CONTROL_X, MATERIALS_UP_Y);
+        JEITextures.ICON_SMALL.render(graphics, CONTROL_X, MATERIALS_ICON_Y);
+        JEITextures.DOWN.render(graphics, CONTROL_X, MATERIALS_DOWN_Y);
         MultiblockProjectionResult projection = MultiblockProjection.project(recipe.definition(), VIEWER_WIDTH, VIEWER_HEIGHT, getSelectedLayer(recipe));
         RenderType previewRenderType = MultiblockRenderTypes.multiblockPreview(TextureAtlas.LOCATION_BLOCKS);
         List<MultiblockRenderBlock> blocks = new ArrayList<>(projection.blocks());

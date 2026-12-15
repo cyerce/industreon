@@ -1,8 +1,8 @@
 package net.aepherastudios.industreon.block.entity;
 
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
-import net.aepherastudios.industreon.util.IHaveBattery;
-import net.aepherastudios.industreon.util.IHaveController;
+import net.aepherastudios.industreon.multiblock.IHaveBattery;
+import net.aepherastudios.industreon.multiblock.IHaveController;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;

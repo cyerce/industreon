@@ -2,6 +2,8 @@ package net.aepherastudios.industreon.event;
 
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
+import net.aepherastudios.industreon.block.client.ForgeAnvilRenderer;
+import net.aepherastudios.industreon.block.client.QuenchingBarrelRenderer;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkManager;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkTransfer;
 import net.aepherastudios.industreon.item.custom.HammerItem;
@@ -15,6 +17,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
+import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.event.level.BlockEvent;
 import net.neoforged.neoforge.event.tick.LevelTickEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
@@ -80,6 +83,12 @@ public class IndustreonEvents {
                 IndustreonBlockEntities.ENERGY_PORT_BE.get(),
                 (be, side) -> be.getBattery()
         );
+
+        event.registerBlockEntity(
+                Capabilities.FluidHandler.BLOCK,
+                IndustreonBlockEntities.QUENCHING_BARREL_BE.get(),
+                (be, side) -> be.getFluidTank()
+        );
     }
 
     @SubscribeEvent
@@ -110,5 +119,18 @@ public class IndustreonEvents {
             }
         }
 
+    }
+
+    @SubscribeEvent
+    public static void registerBlockEntityRenderers(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerBlockEntityRenderer(
+                IndustreonBlockEntities.FORGE_ANVIL_BE.get(),
+                ForgeAnvilRenderer::new
+        );
+
+        event.registerBlockEntityRenderer(
+                IndustreonBlockEntities.QUENCHING_BARREL_BE.get(),
+                QuenchingBarrelRenderer::new
+        );
     }
 }

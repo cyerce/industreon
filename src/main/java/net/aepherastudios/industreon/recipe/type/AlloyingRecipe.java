@@ -12,6 +12,7 @@ import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.Level;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
@@ -21,7 +22,13 @@ public class AlloyingRecipe implements Recipe<TripleInput> {
     private final int cookTime;
 
     public AlloyingRecipe(List<CountedIngredient> ingredients, ItemStack result, int cookTime) {
-        this.ingredients = List.copyOf(ingredients);
+        List<CountedIngredient> paddedIngredients = new ArrayList<>(ingredients);
+
+        while (paddedIngredients.size() < 3) {
+            paddedIngredients.add(CountedIngredient.EMPTY);
+        }
+
+        this.ingredients = List.copyOf(paddedIngredients);
         this.result = result;
         this.cookTime = cookTime;
     }

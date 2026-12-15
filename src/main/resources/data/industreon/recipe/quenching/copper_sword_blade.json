@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_copper_sword_blade"
+  },
+  "result": {
+    "id": "industreon:unsharpened_copper_sword_blade"
+  }
+}

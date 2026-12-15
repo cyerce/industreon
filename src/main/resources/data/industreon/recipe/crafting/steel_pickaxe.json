@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:steel_pickaxe_head"
+    },
+    "#": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    " @",
+    "# "
+  ],
+  "result": {
+    "id": "industreon:steel_pickaxe"
+  }
+}

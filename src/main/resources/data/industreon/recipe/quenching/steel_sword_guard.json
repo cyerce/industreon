@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_steel_sword_guard"
+  },
+  "result": {
+    "id": "industreon:steel_sword_guard"
+  }
+}

@@ -55,6 +55,13 @@ public class IndustreonRecipeTypes {
     public static final Supplier<RecipeSerializer<ForgingRecipe>> FORGING_SERIALIZER =
             RECIPE_SERIALIZERS.register("forging", ForgingRecipeSerializer::new);
 
+    public static final Supplier<RecipeType<QuenchingRecipe>> QUENCHING_TYPE =
+            RECIPE_TYPES.register("quenching_type", () -> RecipeType.simple(Industreon.asResource("quenching")));
+
+    public static final Supplier<RecipeSerializer<QuenchingRecipe>> QUENCHING_SERIALIZER =
+            RECIPE_SERIALIZERS.register("quenching", QuenchingRecipeSerializer::new);
+
+
     public static void register(IEventBus modEventBus){
         RECIPE_SERIALIZERS.register(modEventBus);
         RECIPE_TYPES.register(modEventBus);

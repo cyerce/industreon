@@ -41,6 +41,10 @@ public class IndustreonBlockEntities {
             BLOCK_ENTITIES.register("forge_anvil_be", () -> BlockEntityType.Builder.of(
                     ForgeAnvilBlockEntity::new, IndustreonBlocks.FORGE_ANVIL.get()).build(null));
 
+    public static final Supplier<BlockEntityType<QuenchingBarrelBlockEntity>> QUENCHING_BARREL_BE =
+            BLOCK_ENTITIES.register("quenching_barrel_be", () -> BlockEntityType.Builder.of(
+                    QuenchingBarrelBlockEntity::new, IndustreonBlocks.QUENCHING_BARREL.get()).build(null));
+
     public static final Supplier<BlockEntityType<CokingOvenControllerBlockEntity>> COKING_OVEN_CONTROLLER_BE =
             BLOCK_ENTITIES.register("coking_oven_controller_be", () -> BlockEntityType.Builder.of(
                     CokingOvenControllerBlockEntity::new, IndustreonBlocks.COKING_OVEN_CONTROLLER.get()).build(null));

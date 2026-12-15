@@ -15,8 +15,12 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.Containers;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.MenuProvider;
+import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
@@ -31,8 +35,8 @@ import java.util.Random;
 
 public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, TongsInteractable {
 
-    private final int INPUT_SLOT = 0;
-    private final int OUTPUT_SLOT = 1;
+    public final int INPUT_SLOT = 0;
+    public final int OUTPUT_SLOT = 1;
     private int bonks;
     private int bonkTotal;
     private boolean forging;
@@ -43,11 +47,12 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
     private final ItemStackHandler itemStackHandler = new ItemStackHandler(2) {
         @Override
         protected void onContentsChanged(int slot) {
+            setChanged();
+
             if (level != null && !level.isClientSide) {
                 level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
             }
-            setChanged();
-            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
+
             if (slot == INPUT_SLOT) {
                 currentRecipe = null;
                 bonks = 0;
@@ -72,12 +77,17 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
 
         if (currentRecipe == null) return;
         if (itemStackHandler.getStackInSlot(INPUT_SLOT).isEmpty()) return;
+        if (!itemStackHandler.getStackInSlot(OUTPUT_SLOT).isEmpty()) return;
 
         bonkTotal = currentRecipe.getBonks();
+        float pitch = currentRecipe.getPitch();
+        level.playSound(null, pos, SoundEvents.ANVIL_LAND, SoundSource.BLOCKS, 1.0f, pitch);
+
         if (bonks >= bonkTotal) {
             process(currentRecipe);
             bonks = 0;
             forging = false;
+            level.playSound(null, pos, SoundEvents.BELL_RESONATE, SoundSource.BLOCKS);
         } else {
             bonks++;
         }
@@ -87,11 +97,11 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
             level.addParticle(
                     ParticleTypes.CRIT,
                     pos.getX() + 0.5,
-                    pos.getY() + 0.85,
+                    pos.getY() + 1.05,
                     pos.getZ() + 0.5,
-                    (level.random.nextDouble() - 0.5) * 0.2,
-                    level.random.nextDouble() * 0.15,
-                    (level.random.nextDouble() - 0.5) * 0.2
+                    (level.random.nextDouble() - 0.5) * 0.6,
+                    level.random.nextDouble() * 0.25,
+                    (level.random.nextDouble() - 0.5) * 0.6
             );
         }
     }
@@ -105,6 +115,8 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
         } else {
             outputSlot.grow(recipe.getResult().copy().getCount());
         }
+
+        currentRecipe = null;
 
         if (level != null) {
             level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
@@ -147,6 +159,7 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
                     if (level.isClientSide) return InteractionResult.SUCCESS;
                     itemStackHandler.setStackInSlot(INPUT_SLOT, TongsItem.getHeldItem(tongsItem));
                     TongsItem.clearTongs(tongsItem);
+                    setChanged();
                     return InteractionResult.SUCCESS;
                 } else {
                     return InteractionResult.FAIL;
@@ -156,13 +169,14 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
             }
         } else if (tongsState == null && itemStackHandler.getStackInSlot(OUTPUT_SLOT).getItem() instanceof TongsInteractableItem){
             if (level.isClientSide) return InteractionResult.SUCCESS;
-            TongsItem.setHeldItem(tongsItem, itemStackHandler.getStackInSlot(OUTPUT_SLOT).copyWithCount(1));
+            ItemStack extracted = itemStackHandler.extractItem(OUTPUT_SLOT, 1, false);
+            TongsItem.setHeldItem(tongsItem, extracted);
             itemStackHandler.getStackInSlot(OUTPUT_SLOT).shrink(1);
             return InteractionResult.SUCCESS;
         } else if (tongsState == null && itemStackHandler.getStackInSlot(INPUT_SLOT).getItem() instanceof TongsInteractableItem){
             if (level.isClientSide) return InteractionResult.SUCCESS;
-            TongsItem.setHeldItem(tongsItem, itemStackHandler.getStackInSlot(INPUT_SLOT).copyWithCount(1));
-            itemStackHandler.getStackInSlot(INPUT_SLOT).shrink(1);
+            ItemStack extracted = itemStackHandler.extractItem(INPUT_SLOT, 1, false);
+            TongsItem.setHeldItem(tongsItem, extracted);
             bonkTotal = 0;
             bonks = 0;
             currentRecipe = null;
@@ -170,6 +184,14 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
         } else {
             return InteractionResult.PASS;
         }
+    }
+
+    public void drops() {
+        SimpleContainer inventory = new SimpleContainer(itemStackHandler.getSlots());
+        for (int i = 0; i < itemStackHandler.getSlots(); i++) {
+            inventory.setItem(i, itemStackHandler.getStackInSlot(i));
+        }
+        Containers.dropContents(this.level, this.worldPosition, inventory);
     }
 
     public @Nullable ForgingRecipe getCurrentRecipe() {

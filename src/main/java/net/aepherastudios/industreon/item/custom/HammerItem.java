@@ -52,9 +52,13 @@ public class HammerItem extends DiggerItem {
 
         if (blockEntity instanceof ForgeAnvilBlockEntity forgeAnvilBlockEntity) {
             if (forgeAnvilBlockEntity.getCurrentRecipe() != null) {
-                forgeAnvilBlockEntity.bonk(pos, level);
-                context.getPlayer().getCooldowns().addCooldown(heldItem.getItem(), bonkCooldown);
-                return InteractionResult.SUCCESS;
+                if (forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).isEmpty()) {
+                    forgeAnvilBlockEntity.bonk(pos, level);
+                    context.getPlayer().getCooldowns().addCooldown(heldItem.getItem(), bonkCooldown);
+                    return InteractionResult.SUCCESS;
+                } else {
+                    return InteractionResult.PASS;
+                }
             } else {
                 return InteractionResult.PASS;
             }

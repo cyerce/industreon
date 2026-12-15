@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_steel_pickaxe_head"
+  },
+  "result": {
+    "id": "industreon:steel_pickaxe_head"
+  }
+}

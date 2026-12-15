@@ -1,19 +1,8 @@
 {
-  "variants": {
-    "facing=east": {
-      "model": "minecraft:block/anvil",
-      "y": 270
-    },
-    "facing=north": {
-      "model": "minecraft:block/anvil",
-      "y": 180
-    },
-    "facing=south": {
-      "model": "minecraft:block/anvil"
-    },
-    "facing=west": {
-      "model": "minecraft:block/anvil",
-      "y": 90
-    }
+  "parent": "minecraft:block/template_anvil",
+  "textures": {
+    "top": "industreon:block/forge_anvil_top",
+    "body": "industreon:block/forge_anvil",
+    "particle": "industreon:block/forge_anvil"
   }
 }

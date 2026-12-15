@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:diamond_shovel_head"
+    },
+    "#": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    " @",
+    "# "
+  ],
+  "result": {
+    "id": "minecraft:diamond_shovel"
+  }
+}

@@ -87,19 +87,21 @@ public class IndustreonBlocks {
             () -> new Block(BlockBehaviour.Properties.of().strength(5.0f, 6.0f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> BURNER = registerBlock("burner",
-            () -> new BurnerBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops().lightLevel(state -> state.getValue(BurnerBlock.LIT) ? 14 : 0)));
+            () -> new BurnerBlock(BlockBehaviour.Properties.of().strength(1.0f).requiresCorrectToolForDrops().lightLevel(state -> state.getValue(BurnerBlock.LIT) ? 14 : 0)));
     public static final DeferredBlock<Block> FIREBOX = registerBlock("firebox",
-            () -> new FireboxBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops().lightLevel(state -> state.getValue(FireboxBlock.LIT) ? 14 : 0)));
+            () -> new FireboxBlock(BlockBehaviour.Properties.of().strength(1.0f).requiresCorrectToolForDrops().lightLevel(state -> state.getValue(FireboxBlock.LIT) ? 14 : 0)));
     public static final DeferredBlock<Block> BURNER_FURNACE = registerBlock("burner_furnace",
-            () -> new BurnerFurnaceBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
+            () -> new BurnerFurnaceBlock(BlockBehaviour.Properties.of().strength(1.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> BASIC_COKING_OVEN = registerBlock("basic_coking_oven",
-            () -> new BasicCokingOvenBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
+            () -> new BasicCokingOvenBlock(BlockBehaviour.Properties.of().strength(1.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> ALLOYER = registerBlock("alloyer",
-            () -> new AlloyerBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
+            () -> new AlloyerBlock(BlockBehaviour.Properties.of().strength(1.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> BILLET_FORGE = registerBlock("billet_forge",
-            () -> new BilletForgeBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
+            () -> new BilletForgeBlock(BlockBehaviour.Properties.of().strength(1.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> FORGE_ANVIL = registerBlock("forge_anvil",
             () -> new ForgeAnvilBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> QUENCHING_BARREL = registerBlock("quenching_barrel",
+            () -> new QuenchingBarrelBlock(BlockBehaviour.Properties.of().strength(1.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> HEAT_DUCT = registerBlock("heat_duct",
             () -> new HeatDuctBlock(BlockBehaviour.Properties.of().strength(2.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> IRON_PLATING = registerBlock("iron_plating",

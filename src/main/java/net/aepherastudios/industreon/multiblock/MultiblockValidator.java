@@ -1,7 +1,6 @@
 package net.aepherastudios.industreon.multiblock;
 
 import net.aepherastudios.industreon.block.entity.FluidPortBlockEntity;
-import net.aepherastudios.industreon.util.IHaveController;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Vec3i;

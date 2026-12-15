@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:golden_hoe_head"
+    },
+    "#": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    " @",
+    "# "
+  ],
+  "result": {
+    "id": "minecraft:golden_hoe"
+  }
+}

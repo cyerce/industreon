@@ -11,7 +11,7 @@ import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlocks;
-import net.aepherastudios.industreon.compat.jei.util.GUITextures;
+import net.aepherastudios.industreon.compat.jei.util.JEITextures;
 import net.aepherastudios.industreon.recipe.type.CokingRecipe;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
@@ -65,22 +65,21 @@ public class CokingCategory implements IRecipeCategory<RecipeHolder<CokingRecipe
 
         builder.addSlot(RecipeIngredientRole.INPUT, 26, 22)
                 .addIngredients(recipe.getIngredient())
-                .setBackground(GUITextures.SLOT.getDrawable(guiHelper), -4, -4);
+                .setBackground(JEITextures.SLOT.getDrawable(guiHelper), -4, -4);
 
         builder.addSlot(RecipeIngredientRole.OUTPUT, 126, 10)
                 .addItemStack(recipe.getResult())
-                .setBackground(GUITextures.SLOT.getDrawable(guiHelper), -4, -4);
+                .setBackground(JEITextures.SLOT.getDrawable(guiHelper), -4, -4);
 
         builder.addSlot(RecipeIngredientRole.OUTPUT, 126, 34)
                 .setFluidRenderer(1000, false, 16, 16)
-                .setBackground(GUITextures.SLOT.getDrawable(guiHelper), -4, -4)
+                .setBackground(JEITextures.SLOT.getDrawable(guiHelper), -4, -4)
                 .addFluidStack(recipe.getFluidResult().getFluid(), recipe.getFluidResult().getAmount());
     }
 
     @Override
-    public void draw(RecipeHolder<CokingRecipe> holder, IRecipeSlotsView recipeSlotsView,
-                     GuiGraphics graphics, double mouseX, double mouseY) {
-        GUITextures.PROCESSING_ARROW.render(graphics, 69, 22);
+    public void draw(RecipeHolder<CokingRecipe> holder, IRecipeSlotsView recipeSlotsView, GuiGraphics graphics, double mouseX, double mouseY) {
+        JEITextures.PROCESSING_ARROW.render(graphics, 69, 22);
     }
 
 }

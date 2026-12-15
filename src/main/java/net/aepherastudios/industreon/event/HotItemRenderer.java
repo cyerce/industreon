@@ -7,6 +7,9 @@ import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
 
+/**
+  uhhhh i forgor 💀
+ **/
 public class HotItemRenderer {
     @SubscribeEvent
     public static void registerItemColors(RegisterColorHandlersEvent.Item event) {
@@ -20,9 +23,13 @@ public class HotItemRenderer {
                 IndustreonItems.SMALL_GOLD_BILLET.get(),
                 IndustreonItems.MEDIUM_GOLD_BILLET.get(),
                 IndustreonItems.LARGE_GOLD_BILLET.get(),
+                IndustreonItems.SMALL_BRONZE_BILLET.get(),
+                IndustreonItems.MEDIUM_BRONZE_BILLET.get(),
+                IndustreonItems.LARGE_BRONZE_BILLET.get(),
                 IndustreonItems.SMALL_STEEL_BILLET.get(),
                 IndustreonItems.MEDIUM_STEEL_BILLET.get(),
                 IndustreonItems.LARGE_STEEL_BILLET.get(),
+
                 IndustreonItems.HEATED_COPPER_SWORD_BLADE.get(),
                 IndustreonItems.HEATED_COPPER_SWORD_GUARD.get(),
                 IndustreonItems.HEATED_COPPER_PICKAXE_HEAD.get(),

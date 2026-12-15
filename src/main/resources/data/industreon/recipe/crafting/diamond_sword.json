@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:diamond_sword_blade"
+    },
+    "#": {
+      "item": "industreon:diamond_sword_guard"
+    },
+    "$": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "  @",
+    " # ",
+    "$  "
+  ],
+  "result": {
+    "id": "minecraft:diamond_sword"
+  }
+}

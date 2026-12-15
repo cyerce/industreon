@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_bronze_hammer_head"
+  },
+  "result": {
+    "id": "industreon:bronze_hammer_head"
+  }
+}

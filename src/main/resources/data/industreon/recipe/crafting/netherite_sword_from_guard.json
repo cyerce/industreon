@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "industreon:diamond_sword_blade"
+    },
+    "#": {
+      "item": "industreon:netherite_sword_guard"
+    },
+    "$": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "  @",
+    " # ",
+    "$  "
+  ],
+  "result": {
+    "id": "minecraft:netherite_sword"
+  }
+}

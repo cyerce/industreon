@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_iron_sword_blade"
+  },
+  "result": {
+    "id": "industreon:unsharpened_iron_sword_blade"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_golden_shovel_head"
+  },
+  "result": {
+    "id": "industreon:golden_shovel_head"
+  }
+}

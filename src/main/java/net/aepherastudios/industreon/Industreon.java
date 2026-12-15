@@ -2,6 +2,7 @@ package net.aepherastudios.industreon;
 
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
 import net.aepherastudios.industreon.block.IndustreonBlocks;
+import net.aepherastudios.industreon.data.IndustreonDataComponents;
 import net.aepherastudios.industreon.effect.IndustreonEffects;
 import net.aepherastudios.industreon.event.HotItemRenderer;
 import net.aepherastudios.industreon.fluid.IndustreonFluids;
@@ -12,6 +13,7 @@ import net.aepherastudios.industreon.menu.client.*;
 import net.aepherastudios.industreon.multiblock.MultiblockLoader;
 import net.aepherastudios.industreon.particle.IndustreonParticles;
 import net.aepherastudios.industreon.recipe.IndustreonRecipeTypes;
+import net.aepherastudios.industreon.util.IndustreonClientConfig;
 import net.aepherastudios.industreon.util.IndustreonFluidTypeRegisters;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
@@ -50,8 +52,11 @@ public class Industreon {
         IndustreonEffects.register(modEventBus);
         IndustreonFluids.register(modEventBus);
         IndustreonParticles.register(modEventBus);
+        IndustreonDataComponents.register(modEventBus);
 
         IndustreonFluidTypeRegisters.register(modEventBus);
+
+        IndustreonClientConfig.register(modContainer);
 
         modEventBus.addListener(HotItemRenderer::registerItemColors);
         modEventBus.addListener(this::addCreative);

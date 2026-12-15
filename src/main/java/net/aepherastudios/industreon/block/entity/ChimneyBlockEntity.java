@@ -1,14 +1,11 @@
 package net.aepherastudios.industreon.block.entity;
 
-import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
-import net.aepherastudios.industreon.block.custom.ChimneyBlock;
 import net.aepherastudios.industreon.particle.IndustreonParticles;
-import net.aepherastudios.industreon.util.IHaveChimney;
-import net.aepherastudios.industreon.util.IHaveController;
+import net.aepherastudios.industreon.multiblock.IHaveChimney;
+import net.aepherastudios.industreon.multiblock.IHaveController;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
-import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;

@@ -10,16 +10,11 @@ import mezz.jei.api.registration.IRecipeCategoryRegistration;
 import mezz.jei.api.registration.IRecipeRegistration;
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlocks;
-import net.aepherastudios.industreon.compat.jei.category.BasicCokingCategory;
-import net.aepherastudios.industreon.compat.jei.category.CokingCategory;
-import net.aepherastudios.industreon.compat.jei.category.MultiblockCategory;
-import net.aepherastudios.industreon.compat.jei.category.SteelmakingCategory;
+import net.aepherastudios.industreon.compat.jei.category.*;
 import net.aepherastudios.industreon.item.IndustreonItems;
 import net.aepherastudios.industreon.multiblock.*;
 import net.aepherastudios.industreon.recipe.IndustreonRecipeTypes;
-import net.aepherastudios.industreon.recipe.type.BasicCokingRecipe;
-import net.aepherastudios.industreon.recipe.type.CokingRecipe;
-import net.aepherastudios.industreon.recipe.type.SteelmakingRecipe;
+import net.aepherastudios.industreon.recipe.type.*;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.recipes.packs.VanillaRecipeProvider;
@@ -44,6 +39,8 @@ public class IndustreonJEIPlugin implements IModPlugin {
     private CokingCategory cokingCategory;
     private SteelmakingCategory steelmakingCategory;
     private MultiblockCategory multiblockCategory;
+    private BilletForgingCategory billetForgingCategory;
+    private AlloyingCategory alloyingCategory;
 
     @Override
     public ResourceLocation getPluginUid() {
@@ -57,12 +54,16 @@ public class IndustreonJEIPlugin implements IModPlugin {
         cokingCategory = new CokingCategory(guiHelper);
         multiblockCategory = new MultiblockCategory(guiHelper);
         steelmakingCategory = new SteelmakingCategory(guiHelper);
+        billetForgingCategory = new BilletForgingCategory(guiHelper);
+        alloyingCategory = new AlloyingCategory(guiHelper);
 
         registration.addRecipeCategories(
                 basicCokingCategory,
                 cokingCategory,
                 steelmakingCategory,
-                multiblockCategory
+                multiblockCategory,
+                billetForgingCategory,
+                alloyingCategory
         );
     }
 
@@ -75,10 +76,14 @@ public class IndustreonJEIPlugin implements IModPlugin {
             List<RecipeHolder<BasicCokingRecipe>> basicCokingRecipes = manager.getAllRecipesFor(IndustreonRecipeTypes.BASIC_COKING_TYPE.get());
             List<RecipeHolder<CokingRecipe>> cokingRecipes = manager.getAllRecipesFor(IndustreonRecipeTypes.COKING_TYPE.get());
             List<RecipeHolder<SteelmakingRecipe>> steelmakingRecipes = manager.getAllRecipesFor(IndustreonRecipeTypes.STEELMAKING_TYPE.get());
+            List<RecipeHolder<BilletForgingRecipe>> billetForgingRecipes = manager.getAllRecipesFor(IndustreonRecipeTypes.BILLET_FORGING_TYPE.get());
+            List<RecipeHolder<AlloyingRecipe>> alloyingRecipes = manager.getAllRecipesFor(IndustreonRecipeTypes.ALLOYING_TYPE.get());
 
             registration.addRecipes(BasicCokingCategory.RECIPE_TYPE, basicCokingRecipes);
             registration.addRecipes(CokingCategory.RECIPE_TYPE, cokingRecipes);
             registration.addRecipes(SteelmakingCategory.RECIPE_TYPE, steelmakingRecipes);
+            registration.addRecipes(BilletForgingCategory.RECIPE_TYPE, billetForgingRecipes);
+            registration.addRecipes(AlloyingCategory.RECIPE_TYPE, alloyingRecipes);
         }
         registration.addRecipes(MultiblockCategory.RECIPE_TYPE, getMultiblockRegistry());
 
@@ -133,6 +138,8 @@ public class IndustreonJEIPlugin implements IModPlugin {
         registration.addRecipeCatalyst(new ItemStack(IndustreonBlocks.BASIC_COKING_OVEN.get()), BasicCokingCategory.RECIPE_TYPE);
         registration.addRecipeCatalyst(new ItemStack(IndustreonBlocks.COKING_OVEN_CONTROLLER.get()), CokingCategory.RECIPE_TYPE);
         registration.addRecipeCatalyst(new ItemStack(IndustreonBlocks.BLAST_FURNACE_CONTROLLER.get()), SteelmakingCategory.RECIPE_TYPE);
+        registration.addRecipeCatalyst(new ItemStack(IndustreonBlocks.BILLET_FORGE.get()), BilletForgingCategory.RECIPE_TYPE);
+        registration.addRecipeCatalyst(new ItemStack(IndustreonBlocks.ALLOYER.get()), AlloyingCategory.RECIPE_TYPE);
 
         registration.addRecipeCatalyst(new ItemStack(IndustreonBlocks.BURNER_FURNACE.get()), RecipeTypes.SMELTING);
         registration.addRecipeCatalyst(new ItemStack(IndustreonBlocks.BURNER.get()), RecipeTypes.FUELING);

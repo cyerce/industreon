@@ -65,6 +65,7 @@ public class AlloyerBlockEntity extends BlockEntity implements MenuProvider {
         @Override
         public boolean isItemValid(int slot, ItemStack stack) {
             if (slot == OUTPUT_SLOT) return false;
+            if (slot == INPUT_SLOT_1 || slot == INPUT_SLOT_2 || slot == INPUT_SLOT_3) return true;
             return slot == FUEL_SLOT && stack.getBurnTime(null) > 0;
         }
     };

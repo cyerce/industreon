@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_bronze_hoe_head"
+  },
+  "result": {
+    "id": "industreon:bronze_hoe_head"
+  }
+}

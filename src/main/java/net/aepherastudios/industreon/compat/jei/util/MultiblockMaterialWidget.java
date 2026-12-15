@@ -76,7 +76,7 @@ public class MultiblockMaterialWidget implements ISlottedRecipeWidget {
             int x = MATERIAL_SLOT_X + column * MATERIAL_SLOT_SPACING - 4;
             int y = MATERIAL_SLOT_Y + 20;
 
-            GUITextures.ICON_MEDIUM.render(graphics, x, y);
+            JEITextures.ICON_MEDIUM.render(graphics, x, y);
 
             graphics.drawCenteredString(
                     Minecraft.getInstance().font,

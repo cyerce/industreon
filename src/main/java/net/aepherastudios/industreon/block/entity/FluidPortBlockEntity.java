@@ -1,14 +1,13 @@
 package net.aepherastudios.industreon.block.entity;
 
 import com.mojang.serialization.Codec;
-import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
 import net.aepherastudios.industreon.block.custom.FluidPipeBlock;
 import net.aepherastudios.industreon.block.util.FluidPipeInteractable;
 import net.aepherastudios.industreon.block.util.FluidPipeNetwork;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkManager;
-import net.aepherastudios.industreon.util.IHaveController;
-import net.aepherastudios.industreon.util.IHaveTank;
+import net.aepherastudios.industreon.multiblock.IHaveController;
+import net.aepherastudios.industreon.multiblock.IHaveTank;
 import net.aepherastudios.industreon.util.NamedFluidTank;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;

@@ -11,7 +11,7 @@ import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlocks;
-import net.aepherastudios.industreon.compat.jei.util.GUITextures;
+import net.aepherastudios.industreon.compat.jei.util.JEITextures;
 import net.aepherastudios.industreon.recipe.type.BasicCokingRecipe;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
@@ -65,17 +65,17 @@ public class BasicCokingCategory implements IRecipeCategory<RecipeHolder<BasicCo
 
         builder.addSlot(RecipeIngredientRole.INPUT, 26, 22)
                 .addIngredients(recipe.getIngredient())
-                .setBackground(GUITextures.SLOT.getDrawable(guiHelper), -4, -4);
+                .setBackground(JEITextures.SLOT.getDrawable(guiHelper), -4, -4);
 
         builder.addSlot(RecipeIngredientRole.OUTPUT, 126, 22)
                 .addItemStack(recipe.getResult())
-                .setBackground(GUITextures.SLOT.getDrawable(guiHelper), -4, -4);
+                .setBackground(JEITextures.SLOT.getDrawable(guiHelper), -4, -4);
     }
 
     @Override
     public void draw(RecipeHolder<BasicCokingRecipe> holder, IRecipeSlotsView recipeSlotsView,
                      GuiGraphics graphics, double mouseX, double mouseY) {
-        GUITextures.PROCESSING_ARROW.render(graphics, 69, 22);
+        JEITextures.PROCESSING_ARROW.render(graphics, 69, 22);
     }
 
 }

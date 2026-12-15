@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_bronze_axe_head"
+  },
+  "result": {
+    "id": "industreon:unsharpened_bronze_axe_head"
+  }
+}

@@ -6,5 +6,6 @@
   "result": {
     "id": "industreon:heated_golden_sword_blade"
   },
-  "bonks": 15
+  "bonks": 10,
+  "pitch": 2.0
 }

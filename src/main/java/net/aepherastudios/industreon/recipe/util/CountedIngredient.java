@@ -10,6 +10,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 
 public class CountedIngredient {
+    public static final CountedIngredient EMPTY = new CountedIngredient(Ingredient.EMPTY, 0);
     private final Ingredient ingredient;
     private final int count;
 
@@ -28,7 +29,7 @@ public class CountedIngredient {
     }
 
     public boolean matches(ItemStack stack) {
-        return stack.getCount() >= count && ingredient.test(stack);
+        return count > 0 && stack.getCount() >= count && ingredient.test(stack);
     }
 
     public static final MapCodec<CountedIngredient> CODEC =

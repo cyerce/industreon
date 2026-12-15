@@ -19,7 +19,8 @@ public class ForgingRecipeSerializer implements RecipeSerializer<ForgingRecipe> 
             instance.group(
                     Ingredient.CODEC.fieldOf("ingredient").forGetter(ForgingRecipe::getIngredient),
                     ItemStack.CODEC.fieldOf("result").forGetter(ForgingRecipe::getResult),
-                    Codec.INT.fieldOf("bonks").forGetter(ForgingRecipe::getBonks)
+                    Codec.INT.fieldOf("bonks").forGetter(ForgingRecipe::getBonks),
+                    Codec.FLOAT.fieldOf("pitch").forGetter(ForgingRecipe::getPitch)
             ).apply(instance, ForgingRecipe::new)
     );
 
@@ -28,6 +29,7 @@ public class ForgingRecipeSerializer implements RecipeSerializer<ForgingRecipe> 
                     Ingredient.CONTENTS_STREAM_CODEC, ForgingRecipe::getIngredient,
                     ItemStack.STREAM_CODEC, ForgingRecipe::getResult,
                     ByteBufCodecs.INT, ForgingRecipe::getBonks,
+                    ByteBufCodecs.FLOAT, ForgingRecipe::getPitch,
                     ForgingRecipe::new
             );
 

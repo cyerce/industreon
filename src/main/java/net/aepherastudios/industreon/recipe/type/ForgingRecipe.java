@@ -11,11 +11,13 @@ public class ForgingRecipe implements Recipe<SingleRecipeInput> {
     private final Ingredient ingredient;
     private final ItemStack result;
     private final int bonks;
+    private final float pitch;
 
-    public ForgingRecipe(Ingredient ingredient, ItemStack result, int bonks) {
+    public ForgingRecipe(Ingredient ingredient, ItemStack result, int bonks, float pitch) {
         this.ingredient = ingredient;
         this.result = result;
         this.bonks = bonks;
+        this.pitch = pitch;
     }
 
     public Ingredient getIngredient() {
@@ -28,6 +30,10 @@ public class ForgingRecipe implements Recipe<SingleRecipeInput> {
 
     public int getBonks() {
         return bonks;
+    }
+
+    public float getPitch() {
+        return pitch;
     }
 
     @Override

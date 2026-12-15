@@ -1,0 +1,9 @@
+{
+  "type": "industreon:quenching",
+  "ingredient": {
+    "item": "industreon:heated_golden_sword_blade"
+  },
+  "result": {
+    "id": "industreon:unsharpened_golden_sword_blade"
+  }
+}

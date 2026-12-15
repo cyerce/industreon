@@ -3,7 +3,7 @@ package net.aepherastudios.industreon.block.entity;
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
 import net.aepherastudios.industreon.block.custom.BlastFurnaceControllerBlock;
 import net.aepherastudios.industreon.menu.custom.BlastFurnaceControllerMenu;
-import net.aepherastudios.industreon.multiblock.MultiblockValidator;
+import net.aepherastudios.industreon.multiblock.*;
 import net.aepherastudios.industreon.recipe.IndustreonRecipeTypes;
 import net.aepherastudios.industreon.recipe.type.SteelmakingRecipe;
 import net.aepherastudios.industreon.recipe.util.CountedIngredient;
@@ -35,7 +35,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.capability.IFluidHandler;
-import net.neoforged.neoforge.fluids.capability.templates.FluidTank;
 import net.neoforged.neoforge.items.ItemStackHandler;
 import org.jetbrains.annotations.Nullable;
 
