@@ -4,6 +4,7 @@ import com.mojang.serialization.MapCodec;
 import net.aepherastudios.industreon.block.entity.QuenchingBarrelBlockEntity;
 import net.aepherastudios.industreon.item.custom.TongsInteractableItem;
 import net.aepherastudios.industreon.item.custom.TongsItem;
+import net.aepherastudios.industreon.util.PipeConnectable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.ItemInteractionResult;
@@ -22,7 +23,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import net.neoforged.neoforge.fluids.FluidUtil;
 import org.jetbrains.annotations.Nullable;
 
-public class QuenchingBarrelBlock extends BaseCubeEntityBlock{
+public class QuenchingBarrelBlock extends BaseCubeEntityBlock implements PipeConnectable {
 
     private final MapCodec<QuenchingBarrelBlock> CODEC = simpleCodec(QuenchingBarrelBlock::new);
 

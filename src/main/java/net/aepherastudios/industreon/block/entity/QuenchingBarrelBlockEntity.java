@@ -8,6 +8,7 @@ import net.aepherastudios.industreon.recipe.type.QuenchingRecipe;
 import net.aepherastudios.industreon.util.IndustreonTags;
 import net.aepherastudios.industreon.util.NamedFluidTank;
 import net.aepherastudios.industreon.util.NamedFluidTankHolder;
+import net.aepherastudios.industreon.util.PipeConnectable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.particles.ParticleTypes;
@@ -31,7 +32,7 @@ import net.neoforged.neoforge.fluids.capability.IFluidHandler;
 import java.util.ArrayList;
 import java.util.Optional;
 
-public class QuenchingBarrelBlockEntity extends BlockEntity implements FluidPipeInteractable {
+public class QuenchingBarrelBlockEntity extends BlockEntity implements FluidPipeInteractable, PipeConnectable {
 
     private final NamedFluidTank fluidTank = new NamedFluidTank(1000, "tank") {
         @Override

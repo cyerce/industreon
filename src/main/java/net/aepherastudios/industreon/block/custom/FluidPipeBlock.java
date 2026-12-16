@@ -31,7 +31,7 @@ import org.jetbrains.annotations.Nullable;
 import java.util.HashSet;
 import java.util.Set;
 
-public class FluidPipeBlock extends BaseCubeEntityBlock implements PipeConnectable{
+public class FluidPipeBlock extends BaseCubeEntityBlock implements PipeConnectable {
 
     public final VoxelShape SHAPE = Block.box(4,4,4,12, 12, 12);
 
@@ -79,6 +79,8 @@ public class FluidPipeBlock extends BaseCubeEntityBlock implements PipeConnectab
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> pBuilder) {
         pBuilder.add(new Property[]{NORTH, SOUTH, EAST, WEST, UP, DOWN});
     }
+
+
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext pContext) {
