@@ -38,6 +38,6 @@ public class ChimneyBlock extends BaseCubeEntityBlock {
         }
 
         return createTickerHelper(pBlockEntityType, IndustreonBlockEntities.CHIMNEY_BE.get(),
-                (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.serverTick(pLevel1, pPos, pState1, pBlockEntity));
+                (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.tick(pLevel1, pPos, pState1, pBlockEntity));
     }
 }

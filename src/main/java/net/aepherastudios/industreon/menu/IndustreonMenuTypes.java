@@ -45,6 +45,9 @@ public class IndustreonMenuTypes {
     public static final Supplier<MenuType<FluidTankControllerMenu>> FLUID_TANK_CONTROLLER_MENU =
             MENU_TYPES.register("fluid_tank_controller_menu", () -> IMenuTypeExtension.create(FluidTankControllerMenu::new));
 
+    public static final Supplier<MenuType<ReverberatoryFurnaceControllerMenu>> REVERBERATORY_FURNACE_CONTROLLER_MENU =
+            MENU_TYPES.register("reverberatory_furnace_controller_menu", () -> IMenuTypeExtension.create(ReverberatoryFurnaceControllerMenu::new));
+
     public static void register(IEventBus modEventBus){
         MENU_TYPES.register(modEventBus);
     }

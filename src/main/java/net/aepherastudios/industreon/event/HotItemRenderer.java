@@ -29,6 +29,7 @@ public class HotItemRenderer {
                 IndustreonItems.SMALL_STEEL_BILLET.get(),
                 IndustreonItems.MEDIUM_STEEL_BILLET.get(),
                 IndustreonItems.LARGE_STEEL_BILLET.get(),
+                IndustreonItems.IRON_BLOOM.get(),
 
                 IndustreonItems.HEATED_COPPER_SWORD_BLADE.get(),
                 IndustreonItems.HEATED_COPPER_SWORD_GUARD.get(),

@@ -1,12 +1,30 @@
 {
   "replace": false,
   "values": [
+    "industreon:puddling_rabble",
+    "industreon:copper_sword",
+    "industreon:copper_pickaxe",
+    "industreon:copper_axe",
+    "industreon:copper_shovel",
+    "industreon:copper_hoe",
+    "industreon:copper_hammer",
+    "industreon:bronze_sword",
+    "industreon:bronze_pickaxe",
+    "industreon:bronze_axe",
+    "industreon:bronze_shovel",
+    "industreon:bronze_hoe",
+    "industreon:bronze_hammer",
+    "industreon:steel_sword",
+    "industreon:steel_pickaxe",
+    "industreon:steel_axe",
+    "industreon:steel_shovel",
+    "industreon:steel_hoe",
+    "industreon:steel_hammer",
     "industreon:wooden_hammer",
     "industreon:stone_hammer",
     "industreon:iron_hammer",
     "industreon:golden_hammer",
     "industreon:diamond_hammer",
-    "industreon:steel_hammer",
     "industreon:netherite_hammer"
   ]
 }

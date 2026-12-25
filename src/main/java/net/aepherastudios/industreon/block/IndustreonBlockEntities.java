@@ -57,6 +57,10 @@ public class IndustreonBlockEntities {
             BLOCK_ENTITIES.register("fluid_tank_controller_be", () -> BlockEntityType.Builder.of(
                     FluidTankControllerBlockEntity::new, IndustreonBlocks.FLUID_TANK_CONTROLLER.get()).build(null));
 
+    public static final Supplier<BlockEntityType<ReverberatoryFurnaceControllerBlockEntity>> REVERBERATORY_FURNACE_CONTROLLER_BE =
+            BLOCK_ENTITIES.register("reverberatory_furnace_controller_be", () -> BlockEntityType.Builder.of(
+                    ReverberatoryFurnaceControllerBlockEntity::new, IndustreonBlocks.REVERBERATORY_FURNACE_CONTROLLER.get()).build(null));
+
     public static final Supplier<BlockEntityType<HeatDuctBlockEntity>> HEAT_DUCT_BLOCK_ENTITY_BE =
             BLOCK_ENTITIES.register("heat_duct_be", () -> BlockEntityType.Builder.of(
                     HeatDuctBlockEntity::new, IndustreonBlocks.HEAT_DUCT.get()).build(null));

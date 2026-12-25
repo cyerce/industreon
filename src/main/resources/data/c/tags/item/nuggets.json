@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:aluminum_nugget",
+    "industreon:tin_nugget",
+    "industreon:nickel_nugget",
+    "industreon:chromium_nugget",
+    "industreon:lithium_nugget",
+    "industreon:tungsten_nugget",
+    "industreon:pig_iron_nugget",
+    "industreon:slag_nugget",
+    "industreon:bronze_nugget",
+    "industreon:steel_nugget"
+  ]
+}

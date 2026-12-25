@@ -6,11 +6,28 @@
   "item.industreon.chromium_ingot": "Chromium Ingot",
   "item.industreon.tungsten_ingot": "Nether Tungsten Ingot",
   "item.industreon.pig_iron_ingot": "Pig Iron Ingot",
-  "item.industreon.slag_ingot": "Slag Ingot Ingot",
+  "item.industreon.slag_ingot": "Slag Ingot",
   "item.industreon.bronze_ingot": "Bronze Ingot",
   "item.industreon.steel_ingot": "Steel Ingot",
   "item.industreon.stainless_steel_ingot": "Stainless Steel Ingot",
   "item.industreon.sidereal_ingot": "Sidereal Ingot",
+
+  "item.industreon.copper_sheet": "Copper Sheet",
+  "item.industreon.iron_sheet": "Iron Sheet",
+  "item.industreon.gold_sheet": "Gold Sheet",
+  "item.industreon.bronze_sheet": "Bronze Sheet",
+  "item.industreon.steel_sheet": "Steel Sheet",
+
+  "item.industreon.aluminum_nugget": "Aluminum Nugget",
+  "item.industreon.tin_nugget": "Tin Nugget",
+  "item.industreon.nickel_nugget": "Nickel Nugget",
+  "item.industreon.lithium_nugget": "Lithium Nugget",
+  "item.industreon.chromium_nugget": "Chromium Nugget",
+  "item.industreon.tungsten_nugget": "Nether Tungsten Nugget",
+  "item.industreon.pig_iron_nugget": "Pig Iron Nugget",
+  "item.industreon.slag_nugget": "Slag Nugget",
+  "item.industreon.bronze_nugget": "Bronze Nugget",
+  "item.industreon.steel_nugget": "Steel Nugget",
 
   "item.industreon.coal_coke": "Coal Coke",
   "item.industreon.graphite_brick": "Graphite Brick",
@@ -47,6 +64,7 @@
   "item.industreon.bronze_hoe": "Bronze Hoe",
 
   "item.industreon.tongs": "Metalworking Tongs",
+  "item.industreon.puddling_rabble": "Puddling Rabble",
   "item.industreon.wooden_hammer": "Wooden Hammer",
   "item.industreon.stone_hammer": "Stone Hammer",
   "item.industreon.copper_hammer": "Copper Hammer",
@@ -76,6 +94,7 @@
   "item.industreon.small_steel_billet": "Small Steel Billet",
   "item.industreon.medium_steel_billet": "Medium Steel Billet",
   "item.industreon.large_steel_billet": "Large Steel Billet",
+  "item.industreon.iron_bloom": "Iron Bloom",
 
   "item.industreon.heated_copper_sword_blade": "Heated Copper Sword Blade",
   "item.industreon.heated_copper_sword_guard": "Heated Copper Sword Guard",
@@ -206,6 +225,7 @@
   "block.industreon.blast_furnace_vent": "Blast Furnace Vent",
   "block.industreon.blast_furnace_controller": "Blast Furnace Controller",
   "block.industreon.fluid_tank_controller": "Fluid Tank Controller",
+  "block.industreon.reverberatory_furnace_controller": "Reverberatory Furnace Controller",
   "block.industreon.heat_duct": "Heat Duct",
   "block.industreon.iron_plating": "Iron Plating",
   "block.industreon.iron_plating_stairs": "Iron Plating Stairs",
@@ -369,6 +389,7 @@
   "multiblock.industreon.coking_oven": "Coking Oven",
   "multiblock.industreon.blast_furnace": "Blast Furnace",
   "multiblock.industreon.fluid_tank": "Fluid Tank",
+  "multiblock.industreon.reverberatory_furnace": "Reverberatory Furnace",
 
 
 

@@ -7,7 +7,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
-import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
@@ -59,9 +58,9 @@ public class BilletForgeBlock extends BaseRotatableLightableCubeEntityBlock{
         if (!pLevel.isClientSide()) {
             BlockEntity entity = pLevel.getBlockEntity(pPos);
             if(entity instanceof BilletForgeBlockEntity billetForgeBlockEntity) {
-                ((ServerPlayer) pPlayer).openMenu(new SimpleMenuProvider(billetForgeBlockEntity, Component.translatable("block.industreon.billet_forge")), pPos);
+                pPlayer.openMenu(new SimpleMenuProvider(billetForgeBlockEntity, Component.translatable("block.industreon.billet_forge")), pPos);
             } else {
-                throw new IllegalStateException("WHO IN THE FLIPPEN WORLD TOOK OUR FRIGIN CONTAINER PROVIDER, LIKE WHO DOES THAT!!>=<> (also mentiy was here)");
+                throw new IllegalStateException("Container Provider Missing for Billet Forge Block");
             }
         }
 
@@ -76,7 +75,7 @@ public class BilletForgeBlock extends BaseRotatableLightableCubeEntityBlock{
         }
 
         return createTickerHelper(pBlockEntityType, IndustreonBlockEntities.BILLET_FORGE_BE.get(),
-                (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.serverTick(pLevel1, pPos, pState1, pBlockEntity));
+                (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.tick(pLevel1, pPos, pState1, pBlockEntity));
     }
 
     public void animateTick(BlockState pState, Level pLevel, BlockPos pPos, RandomSource pRandom) {

@@ -19,17 +19,6 @@ public class ForgeAnvilScreen extends AbstractContainerScreen<ForgeAnvilMenu> {
     private static final ResourceLocation BG_LOCATION =
             ResourceLocation.fromNamespaceAndPath(Industreon.MOD_ID, "textures/gui/container/forge_anvil.png");
 
-    private static final int SCROLLER_WIDTH = 12;
-    private static final int SCROLLER_HEIGHT = 15;
-
-    private static final int RECIPES_COLUMNS = 4;
-    private static final int RECIPES_ROWS = 3;
-
-    private static final int RECIPES_IMAGE_SIZE_WIDTH = 16;
-    private static final int RECIPES_IMAGE_SIZE_HEIGHT = 18;
-
-    private static final int SCROLLER_FULL_HEIGHT = 54;
-
     private static final int RECIPES_X = 52;
     private static final int RECIPES_Y = 14;
 

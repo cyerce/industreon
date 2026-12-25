@@ -8,7 +8,7 @@
       "item": "minecraft:smooth_stone"
     },
     "$": {
-      "item": "minecraft:blast_furnace"
+      "item": "minecraft:furnace"
     }
   },
   "pattern": [

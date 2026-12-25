@@ -21,6 +21,7 @@ public enum JEITextures {
     MEDIUM_BILLET("medium_billet", 18, 18),
     LARGE_BILLET("large_billet", 18, 18),
     BILLET_SELECTOR("billet_selector", 20, 20),
+    FORGING("forging", 32, 32),
 
     ;
 

@@ -5,7 +5,6 @@ import net.aepherastudios.industreon.block.IndustreonBlockEntities;
 import net.aepherastudios.industreon.block.entity.BurnerBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
-import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.SimpleMenuProvider;
@@ -33,9 +32,9 @@ public class BurnerBlock extends BaseRotatableLightableCubeEntityBlock{
         if (!pLevel.isClientSide()) {
             BlockEntity entity = pLevel.getBlockEntity(pPos);
             if(entity instanceof BurnerBlockEntity burnerBlockEntity) {
-                ((ServerPlayer) pPlayer).openMenu(new SimpleMenuProvider(burnerBlockEntity, Component.translatable("block.industreon.burner")), pPos);
+                pPlayer.openMenu(new SimpleMenuProvider(burnerBlockEntity, Component.translatable("block.industreon.burner")), pPos);
             } else {
-                throw new IllegalStateException("WHO IN THE FLIPPEN WORLD TOOK OUR FRIGIN CONTAINER PROVIDER, LIKE WHO DOES THAT!!>=<> (also mentiy was here)");
+                throw new IllegalStateException("Container Provider Missing for Burner Block");
             }
         }
 
@@ -54,6 +53,6 @@ public class BurnerBlock extends BaseRotatableLightableCubeEntityBlock{
 
     @Override
     public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
-        return level.isClientSide ? null : createTickerHelper(type, IndustreonBlockEntities.BURNER_BE.get(), BurnerBlockEntity::serverTick);
+        return level.isClientSide ? null : createTickerHelper(type, IndustreonBlockEntities.BURNER_BE.get(), BurnerBlockEntity::tick);
     }
 }

@@ -21,6 +21,7 @@ import net.minecraft.world.Containers;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.SimpleContainer;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
@@ -73,7 +74,7 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
         forging = false;
     }
 
-    public void bonk(BlockPos pos, Level level) {
+    public void bonk(BlockPos pos, Level level, int amount) {
 
         if (currentRecipe == null) return;
         if (itemStackHandler.getStackInSlot(INPUT_SLOT).isEmpty()) return;
@@ -84,12 +85,12 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
         level.playSound(null, pos, SoundEvents.ANVIL_LAND, SoundSource.BLOCKS, 1.0f, pitch);
 
         if (bonks >= bonkTotal) {
-            process(currentRecipe);
+            process(currentRecipe, pos);
             bonks = 0;
             forging = false;
             level.playSound(null, pos, SoundEvents.BELL_RESONATE, SoundSource.BLOCKS);
         } else {
-            bonks++;
+            bonks += amount;
         }
         int rand = level.random.nextInt(4, 10);
 
@@ -106,7 +107,7 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
         }
     }
 
-    public void process(ForgingRecipe recipe) {
+    public void process(ForgingRecipe recipe, BlockPos pos) {
         itemStackHandler.extractItem(INPUT_SLOT, 1, false);
 
         ItemStack outputSlot = itemStackHandler.getStackInSlot(OUTPUT_SLOT);
@@ -114,6 +115,12 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
             itemStackHandler.setStackInSlot(OUTPUT_SLOT, recipe.getResult().copy());
         } else {
             outputSlot.grow(recipe.getResult().copy().getCount());
+        }
+
+        ItemStack byproduct = recipe.getByproduct().orElse(ItemStack.EMPTY);
+
+        if (!byproduct.isEmpty()) {
+            level.addFreshEntity(new ItemEntity(level, pos.getX(), pos.getY(), pos.getZ(), byproduct));
         }
 
         currentRecipe = null;
@@ -171,7 +178,6 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
             if (level.isClientSide) return InteractionResult.SUCCESS;
             ItemStack extracted = itemStackHandler.extractItem(OUTPUT_SLOT, 1, false);
             TongsItem.setHeldItem(tongsItem, extracted);
-            itemStackHandler.getStackInSlot(OUTPUT_SLOT).shrink(1);
             return InteractionResult.SUCCESS;
         } else if (tongsState == null && itemStackHandler.getStackInSlot(INPUT_SLOT).getItem() instanceof TongsInteractableItem){
             if (level.isClientSide) return InteractionResult.SUCCESS;

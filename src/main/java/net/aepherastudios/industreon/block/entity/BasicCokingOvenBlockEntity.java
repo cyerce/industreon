@@ -87,7 +87,7 @@ public class BasicCokingOvenBlockEntity extends BlockEntity implements MenuProvi
         };
     }
 
-    public void serverTick(Level level, BlockPos pos, BlockState state, BasicCokingOvenBlockEntity be){
+    public void tick(Level level, BlockPos pos, BlockState state, BasicCokingOvenBlockEntity be){
         HeatLevel heat = getHeatLevelBelow(level, pos);
         int progressAdd = 1;
 

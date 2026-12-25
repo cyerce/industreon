@@ -38,7 +38,7 @@ public class ChimneyBlockEntity extends BlockEntity implements IHaveController {
         return controllerPos;
     }
 
-    public void serverTick(Level level, BlockPos pos, BlockState state, ChimneyBlockEntity be) {
+    public void tick(Level level, BlockPos pos, BlockState state, ChimneyBlockEntity be) {
         boolean airAbove = (level.getBlockState(pos.above()).isAir());
         if (controllerPos != null && (level.getBlockEntity(controllerPos) instanceof IHaveChimney iHaveChimney)) {
             if (iHaveChimney.isActive()) {

@@ -49,6 +49,7 @@ public class ForgeAnvilMenu extends AbstractContainerMenu {
         super(IndustreonMenuTypes.FORGE_ANVIL_MENU.get(), containerId);
 
         this.blockEntity = blockEntity;
+        this.input = blockEntity.getItemStackHandler().getStackInSlot(INPUT_SLOT).copy();
         this.level = playerInventory.player.level();
         this.access = ContainerLevelAccess.create(level, blockEntity.getBlockPos());
 
@@ -96,6 +97,7 @@ public class ForgeAnvilMenu extends AbstractContainerMenu {
         }
 
         this.addDataSlot(this.selectedRecipeIndex);
+        setupRecipeList(this.input);
     }
 
     public void refreshRecipes() {
@@ -161,7 +163,19 @@ public class ForgeAnvilMenu extends AbstractContainerMenu {
                     createRecipeInput(),
                     level
             );
+
+            ForgingRecipe currentRecipe = blockEntity.getCurrentRecipe();
+
+            if (currentRecipe != null) {
+                for (int i = 0; i < recipes.size(); i++) {
+                    if (recipes.get(i).value() == currentRecipe) {
+                        selectedRecipeIndex.set(i);
+                        break;
+                    }
+                }
+            }
         }
+
         this.slotUpdateListener.run();
     }
 

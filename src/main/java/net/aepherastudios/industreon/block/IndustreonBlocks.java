@@ -167,6 +167,8 @@ public class IndustreonBlocks {
             () -> new BlastFurnaceControllerBlock(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.STONE).strength(2.0f, 6.0f)));
     public static final DeferredBlock<Block> FLUID_TANK_CONTROLLER = registerBlock("fluid_tank_controller",
             () -> new FluidTankControllerBlock(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.STONE).strength(2.0f, 6.0f)));
+    public static final DeferredBlock<Block> REVERBERATORY_FURNACE_CONTROLLER = registerBlock("reverberatory_furnace_controller",
+            () -> new ReverberatoryFurnaceControllerBlock(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.STONE).strength(2.0f, 6.0f)));
 
     public static final DeferredBlock<LiquidBlock> CREOSOTE_OIL = BLOCKS.register("creosote_oil",
             () -> new OilBlock(IndustreonFluids.SOURCE_CREOSOTE_OIL, BlockBehaviour.Properties.of().replaceable().pushReaction(PushReaction.DESTROY)));

@@ -1,0 +1,11 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:small_bronze_billet"
+  },
+  "result": {
+    "id": "industreon:bronze_sheet"
+  },
+  "bonks": 5,
+  "pitch": 1.75
+}

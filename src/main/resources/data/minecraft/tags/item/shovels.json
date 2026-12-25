@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:copper_shovel",
+    "industreon:bronze_shovel",
+    "industreon:steel_shovel"
+  ]
+}

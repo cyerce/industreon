@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:copper_sword",
+    "industreon:copper_axe",
+    "industreon:bronze_sword",
+    "industreon:bronze_axe",
+    "industreon:steel_sword",
+    "industreon:steel_axe"
+  ]
+}

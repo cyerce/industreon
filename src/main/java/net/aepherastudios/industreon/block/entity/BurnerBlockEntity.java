@@ -75,7 +75,7 @@ public class BurnerBlockEntity extends BlockEntity implements MenuProvider, IHea
         heatLevel = HeatLevel.UNHEATED;
     }
 
-    public static void serverTick(Level level, BlockPos pos, BlockState state, BurnerBlockEntity be) {
+    public static void tick(Level level, BlockPos pos, BlockState state, BurnerBlockEntity be) {
         boolean wasLit = be.litTime > 0;
         boolean litChanged = false;
 

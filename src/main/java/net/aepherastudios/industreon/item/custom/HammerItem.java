@@ -5,12 +5,15 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.Holder;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
@@ -21,6 +24,9 @@ import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraft.world.item.enchantment.EnchantmentHelper;
+import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -50,11 +56,22 @@ public class HammerItem extends DiggerItem {
         BlockEntity blockEntity = level.getBlockEntity(pos);
         ItemStack heldItem = context.getItemInHand();
 
+        Holder<Enchantment> efficiency = level.registryAccess()
+                .lookupOrThrow(Registries.ENCHANTMENT)
+                .getOrThrow(Enchantments.EFFICIENCY);
+        Holder<Enchantment> fortune = level.registryAccess()
+                .lookupOrThrow(Registries.ENCHANTMENT)
+                .getOrThrow(Enchantments.FORTUNE);
+
+        int efficiencyLevel = EnchantmentHelper.getItemEnchantmentLevel(efficiency, heldItem);
+        int fortuneLevel = EnchantmentHelper.getItemEnchantmentLevel(fortune, heldItem);
+
         if (blockEntity instanceof ForgeAnvilBlockEntity forgeAnvilBlockEntity) {
             if (forgeAnvilBlockEntity.getCurrentRecipe() != null) {
                 if (forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).isEmpty()) {
-                    forgeAnvilBlockEntity.bonk(pos, level);
-                    context.getPlayer().getCooldowns().addCooldown(heldItem.getItem(), bonkCooldown);
+                    forgeAnvilBlockEntity.bonk(pos, level, fortuneLevel + 1);
+                    context.getPlayer().getCooldowns().addCooldown(heldItem.getItem(), bonkCooldown - efficiencyLevel);
+                    heldItem.hurtAndBreak(2, context.getPlayer(), EquipmentSlot.MAINHAND);
                     return InteractionResult.SUCCESS;
                 } else {
                     return InteractionResult.PASS;

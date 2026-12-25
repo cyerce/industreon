@@ -48,7 +48,7 @@ public class FluidTankControllerBlock extends BaseRotatableCubeEntityBlock{
         }
 
         return createTickerHelper(pBlockEntityType, IndustreonBlockEntities.FLUID_TANK_CONTROLLER_BE.get(),
-                (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.serverTick(pLevel1, pPos, pState1, pBlockEntity));
+                (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.tick(pLevel1, pPos, pState1, pBlockEntity));
     }
 
     @Override
@@ -57,7 +57,7 @@ public class FluidTankControllerBlock extends BaseRotatableCubeEntityBlock{
             BlockEntity entity = pLevel.getBlockEntity(pPos);
             if(entity instanceof FluidTankControllerBlockEntity fluidTankControllerBlockEntity) {
                 if (fluidTankControllerBlockEntity.isAssembled()) {
-                    ((ServerPlayer) pPlayer).openMenu(new SimpleMenuProvider(fluidTankControllerBlockEntity, Component.translatable("multiblock.industreon.fluid_tank")), pPos);
+                    pPlayer.openMenu(new SimpleMenuProvider(fluidTankControllerBlockEntity, Component.translatable("multiblock.industreon.fluid_tank")), pPos);
                 } else {
                     pLevel.playSound(null, pPos, SoundEvents.NOTE_BLOCK_BASS.value(), SoundSource.BLOCKS, 1.0f, 1.0f);
                 }

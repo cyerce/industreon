@@ -6,18 +6,22 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.Level;
 
+import java.util.Optional;
+
 public class ForgingRecipe implements Recipe<SingleRecipeInput> {
 
     private final Ingredient ingredient;
     private final ItemStack result;
     private final int bonks;
     private final float pitch;
+    private final Optional<ItemStack> byproduct;
 
-    public ForgingRecipe(Ingredient ingredient, ItemStack result, int bonks, float pitch) {
+    public ForgingRecipe(Ingredient ingredient, ItemStack result, int bonks, float pitch, Optional<ItemStack> byproduct) {
         this.ingredient = ingredient;
         this.result = result;
         this.bonks = bonks;
         this.pitch = pitch;
+        this.byproduct = byproduct;
     }
 
     public Ingredient getIngredient() {
@@ -34,6 +38,10 @@ public class ForgingRecipe implements Recipe<SingleRecipeInput> {
 
     public float getPitch() {
         return pitch;
+    }
+
+    public Optional<ItemStack> getByproduct() {
+        return byproduct;
     }
 
     @Override

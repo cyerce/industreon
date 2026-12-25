@@ -44,7 +44,7 @@ public class BlastFurnaceControllerBlock extends BaseRotatableLightableCubeEntit
             BlockEntity entity = pLevel.getBlockEntity(pPos);
             if(entity instanceof BlastFurnaceControllerBlockEntity blastFurnaceControllerBlockEntity) {
                 if (blastFurnaceControllerBlockEntity.isAssembled()) {
-                    ((ServerPlayer) pPlayer).openMenu(new SimpleMenuProvider(blastFurnaceControllerBlockEntity, Component.translatable("multiblock.industreon.blast_furnace")), pPos);
+                    pPlayer.openMenu(new SimpleMenuProvider(blastFurnaceControllerBlockEntity, Component.translatable("multiblock.industreon.blast_furnace")), pPos);
                 } else {
                     pLevel.playSound(null, pPos, SoundEvents.NOTE_BLOCK_BASS.value(), SoundSource.BLOCKS, 1.0f, 1.0f);
                 }
@@ -61,7 +61,7 @@ public class BlastFurnaceControllerBlock extends BaseRotatableLightableCubeEntit
         return new BlastFurnaceControllerBlockEntity(blockPos, blockState);
     }
 
-    @javax.annotation.Nullable
+    @Nullable
     @Override
     public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> blockEntityType) {
         if(level.isClientSide()) {

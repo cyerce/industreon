@@ -57,7 +57,7 @@ public class BasicCokingOvenBlock extends BaseRotatableLightableCubeEntityBlock 
             if(entity instanceof BasicCokingOvenBlockEntity cokingOvenBlockEntity) {
                 ((ServerPlayer) pPlayer).openMenu(new SimpleMenuProvider(cokingOvenBlockEntity, Component.translatable("block.industreon.basic_coking_oven")), pPos);
             } else {
-                throw new IllegalStateException("WHO IN THE FLIPPEN WORLD TOOK OUR FRIGIN CONTAINER PROVIDER, LIKE WHO DOES THAT!!>=<> (also mentiy was here)");
+                throw new IllegalStateException("Container Provider Missing for Basic Coking Oven Block)");
             }
         }
 
@@ -66,7 +66,6 @@ public class BasicCokingOvenBlock extends BaseRotatableLightableCubeEntityBlock 
 
     @Override
     public BlockEntity newBlockEntity(BlockPos blockPos, BlockState blockState) {
-
         return new BasicCokingOvenBlockEntity(blockPos, blockState);
     }
 
@@ -78,7 +77,7 @@ public class BasicCokingOvenBlock extends BaseRotatableLightableCubeEntityBlock 
         }
 
         return createTickerHelper(pBlockEntityType, IndustreonBlockEntities.BASIC_COKING_OVEN_BE.get(),
-                (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.serverTick(pLevel1, pPos, pState1, pBlockEntity));
+                (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.tick(pLevel1, pPos, pState1, pBlockEntity));
     }
 
     public void animateTick(BlockState pState, Level pLevel, BlockPos pPos, RandomSource pRandom) {

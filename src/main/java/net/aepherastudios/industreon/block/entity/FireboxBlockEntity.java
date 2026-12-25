@@ -75,7 +75,7 @@ public class FireboxBlockEntity extends BlockEntity implements MenuProvider, IHe
         heatLevel = HeatLevel.UNHEATED;
     }
 
-    public static void serverTick(Level level, BlockPos pos, BlockState state, FireboxBlockEntity be) {
+    public static void tick(Level level, BlockPos pos, BlockState state, FireboxBlockEntity be) {
         boolean wasLit = be.litTime > 0;
         boolean litChanged = false;
 

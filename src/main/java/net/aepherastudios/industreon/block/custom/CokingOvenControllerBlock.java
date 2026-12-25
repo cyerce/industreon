@@ -45,7 +45,7 @@ public class CokingOvenControllerBlock extends BaseRotatableLightableCubeEntityB
             BlockEntity entity = pLevel.getBlockEntity(pPos);
             if(entity instanceof CokingOvenControllerBlockEntity cokingOvenControllerBlockEntity) {
                 if (cokingOvenControllerBlockEntity.isAssembled()) {
-                    ((ServerPlayer) pPlayer).openMenu(new SimpleMenuProvider(cokingOvenControllerBlockEntity, Component.translatable("multiblock.industreon.coking_oven")), pPos);
+                    pPlayer.openMenu(new SimpleMenuProvider(cokingOvenControllerBlockEntity, Component.translatable("multiblock.industreon.coking_oven")), pPos);
                 } else {
                     pLevel.playSound(null, pPos, SoundEvents.NOTE_BLOCK_BASS.value(), SoundSource.BLOCKS, 1.0f, 1.0f);
                 }

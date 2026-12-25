@@ -124,7 +124,7 @@ public class FluidTankControllerBlockEntity extends BlockEntity implements MenuP
         return tank;
     }
 
-    public void serverTick(Level level, BlockPos pos, BlockState state, FluidTankControllerBlockEntity fluidTankControllerBlockEntity) {
+    public void tick(Level level, BlockPos pos, BlockState state, FluidTankControllerBlockEntity fluidTankControllerBlockEntity) {
         if (assembledDirection == null) {
             if (level.getBlockState(pos).getBlock() instanceof FluidTankControllerBlock) {
                 assembledDirection = level.getBlockState(pos).getValue(BlockStateProperties.FACING);

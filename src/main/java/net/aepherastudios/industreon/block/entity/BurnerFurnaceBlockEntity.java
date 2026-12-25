@@ -78,7 +78,7 @@ public class BurnerFurnaceBlockEntity extends BlockEntity implements MenuProvide
         super(IndustreonBlockEntities.BURNER_FURNACE_BE.get(), pos, blockState);
     }
 
-    public static void serverTick(Level level, BlockPos pos, BlockState state, BurnerFurnaceBlockEntity be) {
+    public static void tick(Level level, BlockPos pos, BlockState state, BurnerFurnaceBlockEntity be) {
         HeatLevel heat = getHeatLevelBelow(level, pos);
         ItemStack input = be.itemHandler.getStackInSlot(SLOT_INPUT);
 

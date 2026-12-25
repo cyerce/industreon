@@ -95,6 +95,7 @@ public class Industreon {
             event.register(IndustreonMenuTypes.COKING_OVEN_CONTROLLER_MENU.get(), CokingOvenControllerScreen::new);
             event.register(IndustreonMenuTypes.BLAST_FURNACE_CONTROLLER_MENU.get(), BlastFurnaceControllerScreen::new);
             event.register(IndustreonMenuTypes.FLUID_TANK_CONTROLLER_MENU.get(), FluidTankControllerScreen::new);
+            event.register(IndustreonMenuTypes.REVERBERATORY_FURNACE_CONTROLLER_MENU.get(), ReverberatoryFurnaceControllerScreen::new);
         }
     }
 

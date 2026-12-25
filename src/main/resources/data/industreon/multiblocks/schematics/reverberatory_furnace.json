@@ -1,0 +1,101 @@
+{
+  "key": {
+    "A": {
+      "block": "industreon:refractory_bricks"
+    },
+    "B": {
+      "block": "industreon:refractory_brick_stairs",
+      "properties": {
+        "half": "top",
+        "facing": "east"
+      }
+    },
+    "C": {
+      "block": "industreon:refractory_brick_stairs",
+      "properties": {
+        "half": "top",
+        "facing": "west"
+      }
+    },
+    "D": {
+      "block": "industreon:refractory_brick_stairs",
+      "properties": {
+        "half": "bottom",
+        "facing": "east"
+      }
+    },
+    "E": {
+      "block": "industreon:refractory_brick_stairs",
+      "properties": {
+        "half": "bottom",
+        "facing": "west"
+      }
+    },
+    "F": {
+      "block": "industreon:refractory_brick_slab",
+      "properties": {
+        "type": "bottom"
+      }
+    },
+    "G": {
+      "block": "industreon:refractory_brick_slab",
+      "properties": {
+        "type": "top"
+      }
+    },
+    "H": {
+      "block": "industreon:refractory_brick_wall",
+      "properties": {
+        "north": "tall",
+        "south": "tall",
+        "east": "none",
+        "west": "none",
+        "up": "false"
+      }
+    },
+    "I": {
+      "block": "industreon:item_port"
+    },
+    "J": {
+      "block": "industreon:fluid_port",
+      "tank": "molten_pig_iron",
+      "state": "acceptor"
+    },
+    "K": {
+      "block": "industreon:chimney"
+    },
+    "L": {
+      "block": "minecraft:air"
+    },
+    "M": {
+      "block": "industreon:reverberatory_furnace_controller"
+    }
+  },
+  "patterns": [
+    ["BAC",
+    "AFA",
+    "AFA",
+    "AFA",
+    "BIC"],
+    ["AMA",
+      "HLH",
+      "HLH",
+      "HLH",
+      "AJA"],
+    ["DAE",
+      "DGE",
+      "DGE",
+      "DGE",
+      "DAE"],
+    ["LLL",
+      "LLL",
+      "LLL",
+      "LKL",
+      "LLL"]
+  ],
+  "size": [3, 4, 5],
+  "origin": [1, 1, 0],
+  "translation_key": "multiblocks.industreon.reverberatory_furnace",
+  "name": "Reverberatory Furnace",
+  "catalyst": "industreon:reverberatory_furnace_controller"
+}

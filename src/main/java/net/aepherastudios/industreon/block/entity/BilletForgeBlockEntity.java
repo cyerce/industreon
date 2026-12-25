@@ -22,7 +22,6 @@ import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeHolder;
-import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
@@ -195,7 +194,7 @@ public class BilletForgeBlockEntity extends BlockEntity implements MenuProvider,
         setChanged();
     }
 
-    public void serverTick(Level level, BlockPos pos, BlockState state, BilletForgeBlockEntity be) {
+    public void tick(Level level, BlockPos pos, BlockState state, BilletForgeBlockEntity be) {
         boolean wasLit = litTime > 0;
         boolean litChanged = false;
 

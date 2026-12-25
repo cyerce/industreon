@@ -1,0 +1,15 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:iron_bloom"
+  },
+  "result": {
+    "id": "minecraft:iron_ingot"
+  },
+  "bonks": 15,
+  "byproduct": {
+    "id": "industreon:slag_nugget",
+    "count": 9
+  },
+  "pitch": 1.75
+}

@@ -134,6 +134,7 @@ public class IndustreonItems {
     public static final DeferredItem<Item> SMALL_BRONZE_BILLET = ITEMS.register("small_bronze_billet", () -> new HotBilletItem(new Item.Properties()));
     public static final DeferredItem<Item> MEDIUM_BRONZE_BILLET = ITEMS.register("medium_bronze_billet", () -> new HotBilletItem(new Item.Properties()));
     public static final DeferredItem<Item> LARGE_BRONZE_BILLET = ITEMS.register("large_bronze_billet", () -> new HotBilletItem(new Item.Properties()));
+    public static final DeferredItem<Item> IRON_BLOOM = ITEMS.register("iron_bloom", () -> new HotBilletItem(new Item.Properties()));
 
     public static final DeferredItem<Item> ALUMINUM_INGOT = ITEMS.register("aluminum_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> TIN_INGOT = ITEMS.register("tin_ingot", () -> new Item(new Item.Properties()));
@@ -146,6 +147,24 @@ public class IndustreonItems {
     public static final DeferredItem<Item> PIG_IRON_INGOT = ITEMS.register("pig_iron_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> SLAG_INGOT = ITEMS.register("slag_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> STAINLESS_STEEL_INGOT = ITEMS.register("stainless_steel_ingot", () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<Item> COPPER_SHEET = ITEMS.register("copper_sheet", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> IRON_SHEET = ITEMS.register("iron_sheet", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> BRONZE_SHEET = ITEMS.register("bronze_sheet", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> GOLD_SHEET = ITEMS.register("gold_sheet", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> STEEL_SHEET = ITEMS.register("steel_sheet", () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<Item> ALUMINUM_NUGGET = ITEMS.register("aluminum_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> TIN_NUGGET = ITEMS.register("tin_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> NICKEL_NUGGET = ITEMS.register("nickel_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> LITHIUM_NUGGET = ITEMS.register("lithium_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> CHROMIUM_NUGGET = ITEMS.register("chromium_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> TUNGSTEN_NUGGET = ITEMS.register("tungsten_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> BRONZE_NUGGET = ITEMS.register("bronze_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> STEEL_NUGGET = ITEMS.register("steel_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> PIG_IRON_NUGGET = ITEMS.register("pig_iron_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> SLAG_NUGGET = ITEMS.register("slag_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> STAINLESS_STEEL_NUGGET = ITEMS.register("stainless_steel_nugget", () -> new Item(new Item.Properties()));
 
     public static final DeferredItem<Item> RAW_ALUMINUM = ITEMS.register("raw_aluminum", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> RAW_TIN = ITEMS.register("raw_tin", () -> new Item(new Item.Properties()));
@@ -163,6 +182,7 @@ public class IndustreonItems {
     public static final DeferredItem<Item> SIDEREAL_UPGRADE_SMITHING_TEMPLATE = ITEMS.register("sidereal_upgrade_smithing_template", () -> new SiderealUpgradeItem(new Item.Properties()));
 
     public static final DeferredItem<Item> TONGS = ITEMS.register("tongs", () -> new TongsItem(new Item.Properties().component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)));
+    public static final DeferredItem<Item> PUDDLING_RABBLE = ITEMS.register("puddling_rabble", () -> new RabbleItem(new Item.Properties().stacksTo(1).durability(250)));
 
     public static final DeferredItem<Item> WOODEN_HAMMER = ITEMS.register("wooden_hammer",
             () -> new HammerItem(Tiers.STONE, new Item.Properties().attributes(HammerItem.createAttributes(Tiers.WOOD, 6, -3.2f)), 40));

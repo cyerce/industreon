@@ -1,0 +1,10 @@
+{
+  "type": "industreon:puddling",
+  "ingredient": {
+    "fluid": "industreon:molten_pig_iron",
+    "amount": 180
+  },
+  "result": {
+    "id": "industreon:iron_bloom"
+  }
+}

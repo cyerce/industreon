@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "industreon:copper_sword",
+    "industreon:bronze_sword",
+    "industreon:steel_sword"
+  ]
+}

@@ -1,13 +1,11 @@
 package net.aepherastudios.industreon.block.custom;
 
 import com.mojang.serialization.MapCodec;
-import net.aepherastudios.industreon.block.entity.AlloyerBlockEntity;
 import net.aepherastudios.industreon.block.entity.ForgeAnvilBlockEntity;
 import net.aepherastudios.industreon.util.HotItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
-import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.SimpleMenuProvider;
@@ -17,10 +15,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.AnvilBlock;
 import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
@@ -63,11 +59,14 @@ public class ForgeAnvilBlock extends BaseRotatableCubeEntityBlock{
             BlockEntity entity = pLevel.getBlockEntity(pPos);
             if(entity instanceof ForgeAnvilBlockEntity forgeAnvilBlockEntity) {
                 if ((forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).isEmpty())) {
-                    ((ServerPlayer) pPlayer).openMenu(new SimpleMenuProvider(forgeAnvilBlockEntity, Component.translatable("block.industreon.forge_anvil")), pPos);
+                    pPlayer.openMenu(new SimpleMenuProvider(forgeAnvilBlockEntity, Component.translatable("block.industreon.forge_anvil")), pPos);
                 } else if (!(forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).getItem() instanceof HotItem)) {
-                    pLevel.addFreshEntity(new ItemEntity(pLevel, pPos.getX(), pPos.getY(), pPos.getZ(), forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1)));
+                    pLevel.addFreshEntity(new ItemEntity(pLevel, pPos.getX(), pPos.getY(), pPos.getZ(), forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).copy()));
+                    forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).shrink(1);
+                    forgeAnvilBlockEntity.setChanged();
+                    if (!pLevel.isClientSide) pLevel.sendBlockUpdated(pPos, pState, pState, 3);
                 } else {
-                    ((ServerPlayer) pPlayer).openMenu(new SimpleMenuProvider(forgeAnvilBlockEntity, Component.translatable("block.industreon.forge_anvil")), pPos);
+                    pPlayer.openMenu(new SimpleMenuProvider(forgeAnvilBlockEntity, Component.translatable("block.industreon.forge_anvil")), pPos);
                 }
             } else {
                 throw new IllegalStateException("Container Provider Missing for Forge Anvil Block");
