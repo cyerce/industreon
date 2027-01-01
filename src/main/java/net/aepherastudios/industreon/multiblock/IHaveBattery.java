@@ -1,7 +1,7 @@
 package net.aepherastudios.industreon.multiblock;
 
-import net.neoforged.neoforge.energy.EnergyStorage;
+import net.aepherastudios.industreon.block.util.Battery;
 
 public interface IHaveBattery {
-    EnergyStorage getBattery(int id);
+    Battery getBattery(String name);
 }

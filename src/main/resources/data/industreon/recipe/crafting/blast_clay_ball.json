@@ -4,11 +4,11 @@
     "@": {
       "item": "industreon:refractory_clay_ball"
     },
-    "#": {
-      "item": "minecraft:netherrack"
-    },
     "$": {
-      "item": "minecraft:soul_sand"
+      "tag": "c:powders/silica"
+    },
+    "#": {
+      "tag": "c:powders/carbon"
     }
   },
   "pattern": [

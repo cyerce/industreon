@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.4,
+  "ingredient": {
+    "item": "industreon:powdered_silica"
+  },
+  "result": {
+    "id": "industreon:frosted_glass"
+  }
+}

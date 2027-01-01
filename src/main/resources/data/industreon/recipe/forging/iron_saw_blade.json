@@ -1,0 +1,12 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:medium_iron_billet"
+  },
+  "result": {
+    "id": "industreon:iron_saw_blade"
+  },
+  "bonks": 15,
+  "pitch": 1.55,
+  "experience": 2
+}

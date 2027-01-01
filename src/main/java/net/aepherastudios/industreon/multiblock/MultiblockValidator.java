@@ -1,5 +1,6 @@
 package net.aepherastudios.industreon.multiblock;
 
+import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.entity.FluidPortBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -26,7 +27,7 @@ public class MultiblockValidator {
         Direction finalFace;
 
         if (multiblock == null) {
-            System.out.println("Multiblock Null");
+            Industreon.LOGGER.info("Multiblock Null");
             return false;
         }
 
@@ -46,7 +47,7 @@ public class MultiblockValidator {
                     char character = row.charAt(x);
                     BlockRequirement requirement = multiblock.key.get(character);
                     if (requirement == null) {
-                        System.out.println("Requirement Null");
+                        Industreon.LOGGER.info("Requirement Null");
                         return false;
                     }
                     Vec3i blueprintPos = new Vec3i(x, y, z);
@@ -101,8 +102,10 @@ public class MultiblockValidator {
 
                         if (requirement.getFluidPortState().isPresent()) {
                             fluidPortBlockEntity.setFluidPortState(requirement.getFluidPortState().get());
+                            fluidPortBlockEntity.setState(requirement.getFluidPortState().get());
                         } else {
                             fluidPortBlockEntity.setFluidPortState(FluidPortBlockEntity.FluidPortState.NONE);
+                            fluidPortBlockEntity.setState(FluidPortBlockEntity.FluidPortState.NONE);
                         }
 
                         fluidPortBlockEntity.refreshNetworkMembership();

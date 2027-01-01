@@ -71,7 +71,7 @@ public class HammerItem extends DiggerItem {
                 if (forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).isEmpty()) {
                     forgeAnvilBlockEntity.bonk(pos, level, fortuneLevel + 1);
                     context.getPlayer().getCooldowns().addCooldown(heldItem.getItem(), bonkCooldown - efficiencyLevel);
-                    heldItem.hurtAndBreak(2, context.getPlayer(), EquipmentSlot.MAINHAND);
+                    heldItem.hurtAndBreak(1, context.getPlayer(), EquipmentSlot.MAINHAND);
                     return InteractionResult.SUCCESS;
                 } else {
                     return InteractionResult.PASS;

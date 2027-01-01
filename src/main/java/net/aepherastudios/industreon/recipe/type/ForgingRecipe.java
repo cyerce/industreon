@@ -14,13 +14,15 @@ public class ForgingRecipe implements Recipe<SingleRecipeInput> {
     private final ItemStack result;
     private final int bonks;
     private final float pitch;
+    private final Optional<Integer> experience;
     private final Optional<ItemStack> byproduct;
 
-    public ForgingRecipe(Ingredient ingredient, ItemStack result, int bonks, float pitch, Optional<ItemStack> byproduct) {
+    public ForgingRecipe(Ingredient ingredient, ItemStack result, int bonks, float pitch, Optional<Integer> experience, Optional<ItemStack> byproduct) {
         this.ingredient = ingredient;
         this.result = result;
         this.bonks = bonks;
         this.pitch = pitch;
+        this.experience = experience;
         this.byproduct = byproduct;
     }
 
@@ -42,6 +44,10 @@ public class ForgingRecipe implements Recipe<SingleRecipeInput> {
 
     public Optional<ItemStack> getByproduct() {
         return byproduct;
+    }
+
+    public Optional<Integer> getExperience() {
+        return experience;
     }
 
     @Override

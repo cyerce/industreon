@@ -19,6 +19,7 @@ public class ForgingRecipeSerializer implements RecipeSerializer<ForgingRecipe> 
                     ItemStack.CODEC.fieldOf("result").forGetter(ForgingRecipe::getResult),
                     Codec.INT.fieldOf("bonks").forGetter(ForgingRecipe::getBonks),
                     Codec.FLOAT.fieldOf("pitch").forGetter(ForgingRecipe::getPitch),
+                    Codec.INT.optionalFieldOf("experience").forGetter(ForgingRecipe::getExperience),
                     ItemStack.CODEC.optionalFieldOf("byproduct").forGetter(ForgingRecipe::getByproduct)
                     ).apply(instance, ForgingRecipe::new)
     );
@@ -29,6 +30,7 @@ public class ForgingRecipeSerializer implements RecipeSerializer<ForgingRecipe> 
                     ItemStack.STREAM_CODEC, ForgingRecipe::getResult,
                     ByteBufCodecs.INT.cast(), ForgingRecipe::getBonks,
                     ByteBufCodecs.FLOAT.cast(), ForgingRecipe::getPitch,
+                    ByteBufCodecs.optional(ByteBufCodecs.INT.cast()), ForgingRecipe::getExperience,
                     ByteBufCodecs.optional(ItemStack.OPTIONAL_STREAM_CODEC), ForgingRecipe::getByproduct,
                     ForgingRecipe::new
             );

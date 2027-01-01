@@ -1,5 +1,6 @@
 package net.aepherastudios.industreon.menu.client;
 
+import com.llamalad7.mixinextras.sugar.Local;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.menu.custom.FluidTankControllerMenu;
@@ -16,7 +17,9 @@ import net.minecraft.world.entity.player.Inventory;
 import net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions;
 import net.neoforged.neoforge.fluids.FluidStack;
 
+import java.text.NumberFormat;
 import java.util.List;
+import java.util.Locale;
 
 public class FluidTankControllerScreen extends AbstractContainerScreen<FluidTankControllerMenu> {
     private static final ResourceLocation TEXTURE =
@@ -116,11 +119,19 @@ public class FluidTankControllerScreen extends AbstractContainerScreen<FluidTank
             if (!fluidStack.isEmpty()) {
                 int amount = fluidStack.getAmount();
                 int capacity = menu.blockEntity.getTankCapacity();
+                NumberFormat format = NumberFormat.getNumberInstance(Locale.US);
+                String formattedCapacity = format.format(capacity);
+                String formattedAmount = format.format(amount);
+                String formattedBucketCapacity = format.format(capacity / 1000);
+                String formattedBucketAmount = format.format(amount / 1000);
                 List<Component> tooltip = List.of(
                         fluidStack.getHoverName(),
-                        Component.literal(amount + " / " + capacity + " mB")
-                                .withStyle(ChatFormatting.GRAY)
+                        Component.literal(formattedAmount + " / " + formattedCapacity + " mB")
+                                .withStyle(ChatFormatting.GRAY),
+                        Component.literal(formattedBucketAmount + " / " + formattedBucketCapacity + " Buckets")
+                                .withStyle(ChatFormatting.BLUE)
                 );
+
                 guiGraphics.renderComponentTooltip(font, tooltip, mouseX, mouseY);
             } else {
                 guiGraphics.renderTooltip(font,

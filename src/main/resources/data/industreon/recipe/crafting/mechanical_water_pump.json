@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "tag": "c:ingots/copper"
+    },
+    "#": {
+      "tag": "c:sheets/copper"
+    },
+    "$": {
+      "item": "industreon:copper_gear"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "industreon:mechanical_water_pump"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "minecraft:clay_ball"
+    },
+    "$": {
+      "tag": "c:raw_materials/aluminum"
+    }
+  },
+  "pattern": [
+    "@$",
+    "$@"
+  ],
+  "result": {
+    "id": "industreon:refractory_clay_ball",
+    "count": 4
+  }
+}

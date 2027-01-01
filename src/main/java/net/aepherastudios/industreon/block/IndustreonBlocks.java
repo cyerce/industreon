@@ -120,6 +120,8 @@ public class IndustreonBlocks {
             () -> new ChimneyBlock(BlockBehaviour.Properties.of().strength(1.0f).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> FLUID_PIPE = registerBlock("fluid_pipe",
             () -> new FluidPipeBlock(BlockBehaviour.Properties.of().strength(0.5f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<Block> MECHANICAL_WATER_PUMP = registerBlock("mechanical_water_pump",
+            () -> new MechanicalWaterPumpBlock(BlockBehaviour.Properties.of().strength(0.5f).requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<Block> REFRACTORY_CLAY = registerBlock("refractory_clay",
             () -> new Block(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.GRAVEL)));
@@ -156,6 +158,8 @@ public class IndustreonBlocks {
             () -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(BLAST_TILES.get())));
     public static final DeferredBlock<Block> BLAST_TILE_WALL = registerBlock("blast_tile_wall",
             () -> new WallBlock(BlockBehaviour.Properties.ofFullCopy(BLAST_TILES.get())));
+    public static final DeferredBlock<Block> FROSTED_GLASS = registerBlock("frosted_glass",
+            () -> new HalfTransparentBlock(BlockBehaviour.Properties.of().strength(0.5f).noOcclusion().mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.GLASS)));
 
     public static final DeferredBlock<Block> REFRACTORY_VENT = registerBlock("refractory_vent",
             () -> new Block(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.STONE).strength(2.0f, 6.0f)));
@@ -167,6 +171,8 @@ public class IndustreonBlocks {
             () -> new BlastFurnaceControllerBlock(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.STONE).strength(2.0f, 6.0f)));
     public static final DeferredBlock<Block> FLUID_TANK_CONTROLLER = registerBlock("fluid_tank_controller",
             () -> new FluidTankControllerBlock(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.STONE).strength(2.0f, 6.0f)));
+    public static final DeferredBlock<Block> LARGE_FLUID_TANK_CONTROLLER = registerBlock("large_fluid_tank_controller",
+            () -> new LargeFluidTankControllerBlock(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.STONE).strength(2.0f, 6.0f)));
     public static final DeferredBlock<Block> REVERBERATORY_FURNACE_CONTROLLER = registerBlock("reverberatory_furnace_controller",
             () -> new ReverberatoryFurnaceControllerBlock(BlockBehaviour.Properties.of().strength(1.0f).mapColor(MapColor.TERRACOTTA_WHITE).sound(SoundType.STONE).strength(2.0f, 6.0f)));
 

@@ -36,6 +36,9 @@ public class IndustreonMenuTypes {
     public static final Supplier<MenuType<ForgeAnvilMenu>> FORGE_ANVIL_MENU =
             MENU_TYPES.register("forge_anvil_menu", () -> IMenuTypeExtension.create(ForgeAnvilMenu::new));
 
+    public static final Supplier<MenuType<FluidPortMenu>> FLUID_PORT_MENU =
+            MENU_TYPES.register("fluid_port_menu", () -> IMenuTypeExtension.create(FluidPortMenu::new));
+
     public static final Supplier<MenuType<CokingOvenControllerMenu>> COKING_OVEN_CONTROLLER_MENU =
             MENU_TYPES.register("coking_oven_controller_menu", () -> IMenuTypeExtension.create(CokingOvenControllerMenu::new));
 
@@ -44,6 +47,9 @@ public class IndustreonMenuTypes {
 
     public static final Supplier<MenuType<FluidTankControllerMenu>> FLUID_TANK_CONTROLLER_MENU =
             MENU_TYPES.register("fluid_tank_controller_menu", () -> IMenuTypeExtension.create(FluidTankControllerMenu::new));
+
+    public static final Supplier<MenuType<LargeFluidTankControllerMenu>> LARGE_FLUID_TANK_CONTROLLER_MENU =
+            MENU_TYPES.register("large_fluid_tank_controller_menu", () -> IMenuTypeExtension.create(LargeFluidTankControllerMenu::new));
 
     public static final Supplier<MenuType<ReverberatoryFurnaceControllerMenu>> REVERBERATORY_FURNACE_CONTROLLER_MENU =
             MENU_TYPES.register("reverberatory_furnace_controller_menu", () -> IMenuTypeExtension.create(ReverberatoryFurnaceControllerMenu::new));

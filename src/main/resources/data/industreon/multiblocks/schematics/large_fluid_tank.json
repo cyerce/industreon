@@ -1,0 +1,99 @@
+{
+  "key": {
+    "A": {
+      "block": "minecraft:light_gray_concrete"
+    },
+    "B": {
+      "block": "industreon:iron_plating"
+    },
+    "C": {
+      "block": "industreon:iron_plating_stairs",
+      "properties": {
+        "facing": "north"
+      }
+    },
+    "D": {
+      "block": "industreon:iron_plating_stairs",
+      "properties": {
+        "facing": "east"
+      }
+    },
+    "E": {
+      "block": "industreon:iron_plating_stairs",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    "F": {
+      "block": "industreon:iron_plating_stairs",
+      "properties": {
+        "facing": "west"
+      }
+    },
+    "G": {
+      "block": "industreon:large_fluid_tank_controller"
+    },
+    "H": {
+      "block": "industreon:fluid_port",
+      "tank": "tank",
+      "state": "provider"
+    },
+    "I": {
+      "block": "industreon:fluid_port",
+      "tank": "tank",
+      "state": "acceptor"
+    },
+    "J": {
+      "block": "minecraft:air"
+    },
+    "K": {
+      "block": "industreon:iron_plating_slab"
+    },
+    "L": {
+      "block": "minecraft:air"
+    }
+  },
+  "patterns": [
+    ["LAAAL",
+      "AAAAA",
+      "AAAAA",
+      "AAAAA",
+      "LAAAL"],
+    ["LBGBL",
+      "BLLLB",
+      "BLLLB",
+      "BLLLB",
+      "LBBBL"],
+    ["LBHBL",
+      "BLLLB",
+      "HLLLH",
+      "BLLLB",
+      "LBHBL"],
+    ["LBBBL",
+      "BLLLB",
+      "BLLLB",
+      "BLLLB",
+      "LBBBL"],
+    ["LBIBL",
+      "BLLLB",
+      "ILLLI",
+      "BLLLB",
+      "LBIBL"],
+    ["LBBBL",
+      "BLLLB",
+      "BLLLB",
+      "BLLLB",
+      "LBBBL"],
+    ["LKEKL",
+      "KBBBK",
+      "DBBBF",
+      "KBBBK",
+      "LKCKL"]
+  ],
+  "size": [5, 7, 5],
+  "origin": [2, 1, 0],
+  "translation_key": "multiblocks.industreon.large_fluid_tank",
+  "name": "Large Fluid Tank",
+  "catalyst": "industreon:large_fluid_tank_controller"
+
+}

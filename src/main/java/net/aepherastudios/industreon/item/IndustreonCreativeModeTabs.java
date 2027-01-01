@@ -30,12 +30,14 @@ public class IndustreonCreativeModeTabs {
             IndustreonBlocks.FORGE_ANVIL,
             IndustreonBlocks.QUENCHING_BARREL,
             IndustreonBlocks.FLUID_PIPE,
+            IndustreonBlocks.MECHANICAL_WATER_PUMP,
 
             IndustreonBlocks.COKING_OVEN_CONTROLLER,
             IndustreonBlocks.REFRACTORY_VENT,
             IndustreonBlocks.BLAST_FURNACE_CONTROLLER,
             IndustreonBlocks.BLAST_FURNACE_VENT,
             IndustreonBlocks.FLUID_TANK_CONTROLLER,
+            IndustreonBlocks.LARGE_FLUID_TANK_CONTROLLER,
             IndustreonBlocks.REVERBERATORY_FURNACE_CONTROLLER,
             IndustreonBlocks.ITEM_PORT,
             IndustreonBlocks.FLUID_PORT,
@@ -64,7 +66,8 @@ public class IndustreonCreativeModeTabs {
             IndustreonBlocks.BLAST_TILE_WALL,
             IndustreonBlocks.IRON_PLATING,
             IndustreonBlocks.IRON_PLATING_STAIRS,
-            IndustreonBlocks.IRON_PLATING_SLAB
+            IndustreonBlocks.IRON_PLATING_SLAB,
+            IndustreonBlocks.FROSTED_GLASS
     );
 
     public static final List<Supplier<? extends ItemLike>> FORGING_ITEMS = List.of(
@@ -193,6 +196,7 @@ public class IndustreonCreativeModeTabs {
             IndustreonItems.RAW_ALUMINUM,
             IndustreonBlocks.RAW_ALUMINUM_BLOCK,
             IndustreonItems.COPPER_SHEET,
+            IndustreonItems.COPPER_GEAR,
             IndustreonItems.IRON_SHEET,
             IndustreonItems.GOLD_SHEET,
             IndustreonItems.TIN_INGOT,
@@ -255,12 +259,18 @@ public class IndustreonCreativeModeTabs {
             IndustreonBlocks.REFRACTORY_CLAY,
             IndustreonItems.BLAST_CLAY_BALL,
             IndustreonItems.BLAST_BRICK,
+            IndustreonItems.POWDERED_SILICA,
+            IndustreonItems.POWDERED_CARBON,
             IndustreonItems.CREOSOTE_OIL_BUCKET
     );
 
     public static final List<Supplier<? extends ItemLike>> EQUIPMENT_ITEMS = List.of(
             IndustreonItems.TONGS,
             IndustreonItems.PUDDLING_RABBLE,
+            IndustreonItems.COPPER_SAW_BLADE,
+            IndustreonItems.BRONZE_SAW_BLADE,
+            IndustreonItems.IRON_SAW_BLADE,
+            IndustreonItems.STEEL_SAW_BLADE,
             IndustreonItems.COPPER_SWORD,
             IndustreonItems.COPPER_PICKAXE,
             IndustreonItems.COPPER_AXE,

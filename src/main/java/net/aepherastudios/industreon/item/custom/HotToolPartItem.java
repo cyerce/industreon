@@ -1,6 +1,6 @@
 package net.aepherastudios.industreon.item.custom;
 
-import net.aepherastudios.industreon.util.HotItem;
+import net.aepherastudios.industreon.util.IHotItem;
 import net.aepherastudios.industreon.util.VecTr;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
@@ -10,7 +10,7 @@ import org.joml.Vector3f;
 
 import java.util.List;
 
-public class HotToolPartItem extends TongsInteractableItem implements HotItem {
+public class HotToolPartItem extends TongsInteractableItem implements IHotItem {
     public HotToolPartItem(Properties properties, Vector3f position, Vector3f rotation, Vector3f scale) {
         super(properties, TongsItem.TongsState.HOT_TOOL_PART, position, rotation, scale);
     }

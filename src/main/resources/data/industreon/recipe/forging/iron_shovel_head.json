@@ -7,5 +7,6 @@
     "id": "industreon:heated_iron_shovel_head"
   },
   "bonks": 15,
-  "pitch": 1.55
+  "pitch": 1.55,
+  "experience": 1
 }

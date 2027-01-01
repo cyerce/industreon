@@ -1,6 +1,7 @@
 package net.aepherastudios.industreon.block;
 
 import net.aepherastudios.industreon.Industreon;
+import net.aepherastudios.industreon.block.custom.LargeFluidTankControllerBlock;
 import net.aepherastudios.industreon.block.entity.*;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -8,6 +9,8 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
+
+// oh yeah? could claude do this? *does cool as fuck kickflip*
 
 public class IndustreonBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
@@ -57,6 +60,10 @@ public class IndustreonBlockEntities {
             BLOCK_ENTITIES.register("fluid_tank_controller_be", () -> BlockEntityType.Builder.of(
                     FluidTankControllerBlockEntity::new, IndustreonBlocks.FLUID_TANK_CONTROLLER.get()).build(null));
 
+    public static final Supplier<BlockEntityType<LargeFluidTankControllerBlockEntity>> LARGE_FLUID_TANK_CONTROLLER_BE =
+            BLOCK_ENTITIES.register("large_fluid_tank_controller_be", () -> BlockEntityType.Builder.of(
+                    LargeFluidTankControllerBlockEntity::new, IndustreonBlocks.LARGE_FLUID_TANK_CONTROLLER.get()).build(null));
+
     public static final Supplier<BlockEntityType<ReverberatoryFurnaceControllerBlockEntity>> REVERBERATORY_FURNACE_CONTROLLER_BE =
             BLOCK_ENTITIES.register("reverberatory_furnace_controller_be", () -> BlockEntityType.Builder.of(
                     ReverberatoryFurnaceControllerBlockEntity::new, IndustreonBlocks.REVERBERATORY_FURNACE_CONTROLLER.get()).build(null));
@@ -81,9 +88,9 @@ public class IndustreonBlockEntities {
             BLOCK_ENTITIES.register("chimney_be", () -> BlockEntityType.Builder.of(
                     ChimneyBlockEntity::new, IndustreonBlocks.CHIMNEY.get()).build(null));
 
-    public static final Supplier<BlockEntityType<FluidPipeBlockEntity>> PIPE_BE =
-            BLOCK_ENTITIES.register("pipe_be", () -> BlockEntityType.Builder.of(
-                    FluidPipeBlockEntity::new, IndustreonBlocks.FLUID_PIPE.get()).build(null));
+    public static final Supplier<BlockEntityType<MechanicalWaterPumpBlockEntity>> MECHANICAL_WATER_PUMP_BE =
+            BLOCK_ENTITIES.register("mechanical_water_pump_be", () -> BlockEntityType.Builder.of(
+                    MechanicalWaterPumpBlockEntity::new, IndustreonBlocks.MECHANICAL_WATER_PUMP.get()).build(null));
 
 
 

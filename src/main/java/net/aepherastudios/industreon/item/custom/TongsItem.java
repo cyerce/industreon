@@ -1,10 +1,8 @@
 package net.aepherastudios.industreon.item.custom;
 
-import net.aepherastudios.industreon.util.TongsInteractable;
-import net.minecraft.core.BlockPos;
+import net.aepherastudios.industreon.util.ITongsInteractable;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.InteractionResult;
-import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ClickAction;
 import net.minecraft.world.inventory.Slot;
@@ -12,7 +10,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.ItemContainerContents;
 import net.minecraft.world.item.context.UseOnContext;
-import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 
 import java.util.List;
@@ -96,7 +93,7 @@ public class TongsItem extends Item {
         BlockEntity blockEntity = context.getLevel().getBlockEntity(context.getClickedPos());
         ItemStack tongsItem = context.getItemInHand();
 
-        if (blockEntity instanceof TongsInteractable tongsInteractable) {
+        if (blockEntity instanceof ITongsInteractable tongsInteractable) {
             ItemStack tongsHeldItem = TongsItem.getHeldItem(tongsItem);
             if (tongsHeldItem.getItem() instanceof TongsInteractableItem tongsInteractableItem) {
                 return tongsInteractable.interactWithTongs(tongsInteractableItem.getTongsState(), tongsItem);

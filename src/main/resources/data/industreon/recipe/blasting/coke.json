@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.4,
+  "ingredient": {
+    "item": "industreon:coal_coke"
+  },
+  "result": {
+    "id": "industreon:powdered_carbon"
+  }
+}

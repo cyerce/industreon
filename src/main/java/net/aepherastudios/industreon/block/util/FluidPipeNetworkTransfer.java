@@ -1,7 +1,6 @@
 package net.aepherastudios.industreon.block.util;
 
 
-import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.entity.FluidPortBlockEntity;
 import net.aepherastudios.industreon.util.NamedFluidTank;
 import net.minecraft.core.BlockPos;
@@ -25,7 +24,7 @@ public class FluidPipeNetworkTransfer {
 
             BlockEntity blockEntity = level.getBlockEntity(pos);
 
-            if (!(blockEntity instanceof FluidPipeInteractable interactable)) {
+            if (!(blockEntity instanceof IFluidPipeInteractable interactable)) {
                 continue;
             }
 

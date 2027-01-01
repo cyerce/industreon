@@ -7,5 +7,6 @@
     "id": "industreon:heated_copper_sword_blade"
   },
   "bonks": 10,
-  "pitch": 1.85
+  "pitch": 1.85,
+  "experience": 2
 }

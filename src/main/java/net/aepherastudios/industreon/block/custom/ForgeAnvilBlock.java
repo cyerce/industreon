@@ -2,7 +2,7 @@ package net.aepherastudios.industreon.block.custom;
 
 import com.mojang.serialization.MapCodec;
 import net.aepherastudios.industreon.block.entity.ForgeAnvilBlockEntity;
-import net.aepherastudios.industreon.util.HotItem;
+import net.aepherastudios.industreon.util.IHotItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
@@ -60,7 +60,7 @@ public class ForgeAnvilBlock extends BaseRotatableCubeEntityBlock{
             if(entity instanceof ForgeAnvilBlockEntity forgeAnvilBlockEntity) {
                 if ((forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).isEmpty())) {
                     pPlayer.openMenu(new SimpleMenuProvider(forgeAnvilBlockEntity, Component.translatable("block.industreon.forge_anvil")), pPos);
-                } else if (!(forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).getItem() instanceof HotItem)) {
+                } else if (!(forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).getItem() instanceof IHotItem)) {
                     pLevel.addFreshEntity(new ItemEntity(pLevel, pPos.getX(), pPos.getY(), pPos.getZ(), forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).copy()));
                     forgeAnvilBlockEntity.getItemStackHandler().getStackInSlot(1).shrink(1);
                     forgeAnvilBlockEntity.setChanged();

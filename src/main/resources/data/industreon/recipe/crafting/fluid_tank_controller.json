@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "tag": "c:ingots/iron"
+    },
+    "#": {
+      "tag": "c:sheets/iron"
+    },
+    "$": {
+      "tag": "c:glass_blocks"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "industreon:fluid_tank_controller"
+  }
+}

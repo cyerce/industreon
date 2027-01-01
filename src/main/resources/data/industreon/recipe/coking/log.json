@@ -4,7 +4,8 @@
     "tag": "minecraft:logs_that_burn"
   },
   "result": {
-    "id": "minecraft:charcoal"
+    "id": "minecraft:charcoal",
+    "count": 2
   },
   "cookTime": 400,
   "fluid_result": {

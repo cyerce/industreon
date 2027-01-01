@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "tag": "c:ingots/copper"
+    },
+    "#": {
+      "tag": "c:sheets/copper"
+    },
+    "$": {
+      "item": "industreon:fluid_tank_controller"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "industreon:large_fluid_tank_controller"
+  }
+}

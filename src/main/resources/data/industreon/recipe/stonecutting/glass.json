@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "industreon:frosted_glass"
+  },
+  "result": {
+    "id": "minecraft:glass"
+  }
+}

@@ -101,6 +101,11 @@ public class IndustreonItems {
     public static final DeferredItem<Item> NETHERITE_HOE_HEAD = ITEMS.register("netherite_hoe_head", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> NETHERITE_HAMMER_HEAD = ITEMS.register("netherite_hammer_head", () -> new Item(new Item.Properties()));
 
+    public static final DeferredItem<Item> COPPER_SAW_BLADE = ITEMS.register("copper_saw_blade", () -> new SawBladeItem(new Item.Properties().durability(200)));
+    public static final DeferredItem<Item> BRONZE_SAW_BLADE = ITEMS.register("bronze_saw_blade", () -> new SawBladeItem(new Item.Properties().durability(250)));
+    public static final DeferredItem<Item> IRON_SAW_BLADE = ITEMS.register("iron_saw_blade", () -> new SawBladeItem(new Item.Properties().durability(250)));
+    public static final DeferredItem<Item> STEEL_SAW_BLADE = ITEMS.register("steel_saw_blade", () -> new SawBladeItem(new Item.Properties().durability(1800)));
+
     public static final DeferredItem<Item> UNSHARPENED_COPPER_SWORD_BLADE = ITEMS.register("unsharpened_copper_sword_blade", () -> new UnsharpenedToolPartItem(new Item.Properties().component(IndustreonDataComponents.MAX_SHARPENING, 100).component(IndustreonDataComponents.SHARPENING_PROGRESS, 0), COPPER_SWORD_BLADE));
     public static final DeferredItem<Item> UNSHARPENED_COPPER_AXE_HEAD = ITEMS.register("unsharpened_copper_axe_head", () -> new UnsharpenedToolPartItem(new Item.Properties().component(IndustreonDataComponents.MAX_SHARPENING, 100).component(IndustreonDataComponents.SHARPENING_PROGRESS, 0), COPPER_AXE_HEAD));
     public static final DeferredItem<Item> UNSHARPENED_IRON_SWORD_BLADE = ITEMS.register("unsharpened_iron_sword_blade", () -> new UnsharpenedToolPartItem(new Item.Properties().component(IndustreonDataComponents.MAX_SHARPENING, 100).component(IndustreonDataComponents.SHARPENING_PROGRESS, 0), IRON_SWORD_BLADE));
@@ -118,6 +123,8 @@ public class IndustreonItems {
     public static final DeferredItem<Item> BLAST_BRICK = ITEMS.register("blast_brick", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> GRAPHITE_BRICK = ITEMS.register("graphite_brick", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> COAL_COKE = ITEMS.register("coal_coke", () -> new BurnableItem(new Item.Properties(), 3200));
+    public static final DeferredItem<Item> POWDERED_SILICA = ITEMS.register("powdered_silica", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> POWDERED_CARBON = ITEMS.register("powdered_carbon", () -> new Item(new Item.Properties()));
 
     public static final DeferredItem<Item> SMALL_COPPER_BILLET = ITEMS.register("small_copper_billet", () -> new HotBilletItem(new Item.Properties()));
     public static final DeferredItem<Item> MEDIUM_COPPER_BILLET = ITEMS.register("medium_copper_billet", () -> new HotBilletItem(new Item.Properties()));
@@ -153,6 +160,8 @@ public class IndustreonItems {
     public static final DeferredItem<Item> BRONZE_SHEET = ITEMS.register("bronze_sheet", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> GOLD_SHEET = ITEMS.register("gold_sheet", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> STEEL_SHEET = ITEMS.register("steel_sheet", () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<Item> COPPER_GEAR = ITEMS.register("copper_gear", () -> new Item(new Item.Properties()));
 
     public static final DeferredItem<Item> ALUMINUM_NUGGET = ITEMS.register("aluminum_nugget", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> TIN_NUGGET = ITEMS.register("tin_nugget", () -> new Item(new Item.Properties()));

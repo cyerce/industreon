@@ -1,0 +1,12 @@
+{
+  "type": "industreon:forging",
+  "ingredient": {
+    "item": "industreon:medium_copper_billet"
+  },
+  "result": {
+    "id": "industreon:copper_gear"
+  },
+  "bonks": 10,
+  "pitch": 1.85,
+  "experience": 2
+}

@@ -18,6 +18,8 @@
   "item.industreon.bronze_sheet": "Bronze Sheet",
   "item.industreon.steel_sheet": "Steel Sheet",
 
+  "item.industreon.copper_gear": "Copper Gear",
+
   "item.industreon.aluminum_nugget": "Aluminum Nugget",
   "item.industreon.tin_nugget": "Tin Nugget",
   "item.industreon.nickel_nugget": "Nickel Nugget",
@@ -35,6 +37,8 @@
   "item.industreon.refractory_brick": "Refractory Brick",
   "item.industreon.blast_clay_ball": "Blast Clay Ball",
   "item.industreon.blast_brick": "Blast Brick",
+  "item.industreon.powdered_silica": "Powdered Silica",
+  "item.industreon.powdered_carbon": "Powdered Carbon",
 
   "item.industreon.raw_aluminum": "Raw Aluminum",
   "item.industreon.raw_tin": "Raw Tin",
@@ -193,6 +197,13 @@
   "item.industreon.netherite_hoe_head": "Netherite Hoe Head",
   "item.industreon.netherite_hammer_head": "Netherite Hammer Head",
 
+  "item.industreon.copper_saw_blade": "Copper Saw Blade",
+  "item.industreon.bronze_saw_blade": "Bronze Saw Blade",
+  "item.industreon.iron_saw_blade": "Iron Saw Blade",
+  "item.industreon.steel_saw_blade": "Steel Saw Blade",
+
+
+
   "block.industreon.refractory_clay": "Refractory Clay",
 
   "block.industreon.refractory_bricks": "Refractory Bricks",
@@ -211,6 +222,7 @@
   "block.industreon.blast_tile_stairs": "Blast Tile Stairs",
   "block.industreon.blast_tile_slab": "Blast Tile Slab",
   "block.industreon.blast_tile_wall": "Blast Tile Wall",
+  "block.industreon.frosted_glass": "Frosted Glass",
 
   "block.industreon.burner": "Burner",
   "block.industreon.firebox": "Firebox",
@@ -225,6 +237,7 @@
   "block.industreon.blast_furnace_vent": "Blast Furnace Vent",
   "block.industreon.blast_furnace_controller": "Blast Furnace Controller",
   "block.industreon.fluid_tank_controller": "Fluid Tank Controller",
+  "block.industreon.large_fluid_tank_controller": "Large Fluid Tank Controller",
   "block.industreon.reverberatory_furnace_controller": "Reverberatory Furnace Controller",
   "block.industreon.heat_duct": "Heat Duct",
   "block.industreon.iron_plating": "Iron Plating",
@@ -235,6 +248,7 @@
   "block.industreon.energy_port": "Energy IO Port",
   "block.industreon.chimney": "Chimney",
   "block.industreon.fluid_pipe": "Fluid Pipe",
+  "block.industreon.mechanical_water_pump": "Mechanical Water Pump",
 
   "block.industreon.raw_aluminum_block": "Block of Raw Aluminum",
   "block.industreon.raw_tin_block": "Block of Raw Tin",
@@ -386,9 +400,15 @@
 
 
 
+  "death.attack.electrocution": "%1$s was hit with a shocking revelation",
+  "death.attack.electric_explosion": "%1$s experienced an OSHA violation",
+
+
+
   "multiblock.industreon.coking_oven": "Coking Oven",
   "multiblock.industreon.blast_furnace": "Blast Furnace",
   "multiblock.industreon.fluid_tank": "Fluid Tank",
+  "multiblock.industreon.large_fluid_tank": "Large Fluid Tank",
   "multiblock.industreon.reverberatory_furnace": "Reverberatory Furnace",
 
 

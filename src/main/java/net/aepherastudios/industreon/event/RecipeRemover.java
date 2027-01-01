@@ -7,6 +7,7 @@ import net.minecraft.server.packs.resources.SimplePreparableReloadListener;
 import net.minecraft.util.profiling.ProfilerFiller;
 import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.item.crafting.RecipeManager;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.AddReloadListenerEvent;
@@ -38,7 +39,9 @@ public class RecipeRemover {
             ResourceLocation.withDefaultNamespace("iron_ingot_from_smelting_deepslate_iron_ore"),
             ResourceLocation.withDefaultNamespace("iron_ingot_from_blasting_raw_iron"),
             ResourceLocation.withDefaultNamespace("iron_ingot_from_blasting_iron_ore"),
-            ResourceLocation.withDefaultNamespace("iron_ingot_from_blasting_deepslate_iron_ore")
+            ResourceLocation.withDefaultNamespace("iron_ingot_from_blasting_deepslate_iron_ore"),
+            ResourceLocation.withDefaultNamespace("glass"),
+            ResourceLocation.withDefaultNamespace("stonecutter")
     );
 
     @SubscribeEvent

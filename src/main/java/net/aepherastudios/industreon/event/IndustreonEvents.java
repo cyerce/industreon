@@ -7,7 +7,7 @@ import net.aepherastudios.industreon.block.client.QuenchingBarrelRenderer;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkManager;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkTransfer;
 import net.aepherastudios.industreon.item.custom.HammerItem;
-import net.aepherastudios.industreon.util.HotItem;
+import net.aepherastudios.industreon.util.IHotItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -79,14 +79,14 @@ public class IndustreonEvents {
         );
 
         event.registerBlockEntity(
-                Capabilities.EnergyStorage.BLOCK,
-                IndustreonBlockEntities.ENERGY_PORT_BE.get(),
-                (be, side) -> be.getBattery()
+                Capabilities.FluidHandler.BLOCK,
+                IndustreonBlockEntities.QUENCHING_BARREL_BE.get(),
+                (be, side) -> be.getFluidTank()
         );
 
         event.registerBlockEntity(
                 Capabilities.FluidHandler.BLOCK,
-                IndustreonBlockEntities.QUENCHING_BARREL_BE.get(),
+                IndustreonBlockEntities.MECHANICAL_WATER_PUMP_BE.get(),
                 (be, side) -> be.getFluidTank()
         );
     }
@@ -109,7 +109,7 @@ public class IndustreonEvents {
 
         if (!player.isCreative() && !player.isSpectator()) {
             for (ItemStack stack : player.getInventory().items) {
-                if (stack.getItem() instanceof HotItem) {
+                if (stack.getItem() instanceof IHotItem) {
                     player.hurt(
                             player.damageSources().hotFloor(),
                             1.0F

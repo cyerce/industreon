@@ -5,7 +5,7 @@ import net.aepherastudios.industreon.item.custom.TongsInteractableItem;
 import net.aepherastudios.industreon.item.custom.TongsItem;
 import net.aepherastudios.industreon.menu.custom.ForgeAnvilMenu;
 import net.aepherastudios.industreon.recipe.type.ForgingRecipe;
-import net.aepherastudios.industreon.util.TongsInteractable;
+import net.aepherastudios.industreon.util.ITongsInteractable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.particles.ParticleTypes;
@@ -17,10 +17,12 @@ import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.Containers;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.SimpleContainer;
+import net.minecraft.world.entity.ExperienceOrb;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -32,9 +34,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.items.ItemStackHandler;
 import org.jetbrains.annotations.Nullable;
 
-import java.util.Random;
-
-public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, TongsInteractable {
+public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, ITongsInteractable {
 
     public final int INPUT_SLOT = 0;
     public final int OUTPUT_SLOT = 1;
@@ -129,6 +129,27 @@ public class ForgeAnvilBlockEntity extends BlockEntity implements MenuProvider, 
             level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
         }
 
+        RandomSource random = level.getRandom();
+        int amount = recipe.getExperience().orElse(0);
+        if (amount > 0) {
+            for (int i = 0; i < amount; i++) {
+                ExperienceOrb orb = new ExperienceOrb(
+                        level,
+                        pos.getX() + 0.5,
+                        pos.getY() + 1,
+                        pos.getZ() + 0.5,
+                        1
+                );
+
+                orb.setDeltaMovement(
+                        (random.nextDouble() - 0.5) * 0.3,
+                        random.nextDouble() * 0.3 + 0.1,
+                        (random.nextDouble() - 0.5) * 0.3
+                );
+
+                level.addFreshEntity(orb);
+            }
+        }
         setChanged();
     }
 

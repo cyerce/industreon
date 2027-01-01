@@ -1,18 +1,24 @@
 package net.aepherastudios.industreon.event;
 
+import com.mojang.brigadier.arguments.ArgumentType;
 import com.mojang.brigadier.arguments.BoolArgumentType;
+import com.mojang.brigadier.arguments.IntegerArgumentType;
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.guide.GuidePages;
 import net.aepherastudios.industreon.guide.GuideScreen;
+import net.aepherastudios.industreon.util.ElectricalExplosion;
 import net.aepherastudios.industreon.util.IndustreonClientConfig;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.commands.Commands;
+import net.minecraft.commands.arguments.coordinates.BlockPosArgument;
+import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.RegisterClientCommandsEvent;
+import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
 @EventBusSubscriber(modid = Industreon.MOD_ID)
 public class IndustreonCommands {
@@ -81,6 +87,31 @@ public class IndustreonCommands {
                                     return 1;
                                 })
 
+                        )
+        );
+    }
+
+    @SubscribeEvent
+    public static void registerCommands(RegisterCommandsEvent event) {
+        event.getDispatcher().register(
+                Commands.literal("industreon")
+                        .then(Commands.literal("electrical_explode")
+                                .then(Commands.argument("pos", BlockPosArgument.blockPos())
+                                        .then(Commands.argument("intensity", IntegerArgumentType.integer(1, 6))
+                                                .executes(context -> {
+                                                    BlockPos pos = BlockPosArgument.getLoadedBlockPos(context, "pos");
+                                                    int intensity = IntegerArgumentType.getInteger(context, "intensity");
+
+                                                    ElectricalExplosion.electricExplode(
+                                                            context.getSource().getLevel(),
+                                                            pos,
+                                                            intensity,
+                                                            ElectricalExplosion.ElectricalExplosionCalculationType.INTENSITY
+                                                    );
+                                                    return 1;
+                                                })
+                                        )
+                                )
                         )
         );
     }

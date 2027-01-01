@@ -1,13 +1,11 @@
 package net.aepherastudios.industreon.block.custom;
 
-import com.mojang.serialization.MapCodec;
 import net.aepherastudios.industreon.Industreon;
-import net.aepherastudios.industreon.block.entity.FluidPipeBlockEntity;
 import net.aepherastudios.industreon.block.entity.FluidPortBlockEntity;
-import net.aepherastudios.industreon.block.util.FluidPipeInteractable;
+import net.aepherastudios.industreon.block.util.IFluidPipeInteractable;
 import net.aepherastudios.industreon.block.util.FluidPipeNetwork;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkManager;
-import net.aepherastudios.industreon.util.PipeConnectable;
+import net.aepherastudios.industreon.block.util.IPipeConnectable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -15,7 +13,6 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -26,12 +23,11 @@ import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import org.jetbrains.annotations.Nullable;
 
 import java.util.HashSet;
 import java.util.Set;
 
-public class FluidPipeBlock extends BaseCubeEntityBlock implements PipeConnectable {
+public class FluidPipeBlock extends Block implements IPipeConnectable {
 
     public final VoxelShape SHAPE = Block.box(4,4,4,12, 12, 12);
 
@@ -42,8 +38,6 @@ public class FluidPipeBlock extends BaseCubeEntityBlock implements PipeConnectab
     public static final BooleanProperty UP = BlockStateProperties.UP;
     public static final BooleanProperty DOWN = BlockStateProperties.DOWN;
 
-    private MapCodec<FluidPipeBlock> CODEC = simpleCodec(FluidPipeBlock::new);
-    
     public FluidPipeBlock(Properties properties) {
         super(properties);
         this.registerDefaultState(((this.stateDefinition.any())
@@ -54,16 +48,6 @@ public class FluidPipeBlock extends BaseCubeEntityBlock implements PipeConnectab
                 .setValue(UP, false)
                 .setValue(DOWN, false)
         ));
-    }
-
-    @Override
-    protected MapCodec<? extends BaseEntityBlock> codec() {
-        return CODEC;
-    }
-
-    @Override
-    public @Nullable BlockEntity newBlockEntity(BlockPos blockPos, BlockState blockState) {
-        return new FluidPipeBlockEntity(blockPos, blockState);
     }
 
     @Override
@@ -88,23 +72,23 @@ public class FluidPipeBlock extends BaseCubeEntityBlock implements PipeConnectab
         Level level = pContext.getLevel();
 
         return this.defaultBlockState()
-                .setValue(NORTH, level.getBlockState(pos.north()).getBlock() instanceof PipeConnectable)
-                .setValue(EAST, level.getBlockState(pos.east()).getBlock() instanceof PipeConnectable)
-                .setValue(SOUTH, level.getBlockState(pos.south()).getBlock() instanceof PipeConnectable)
-                .setValue(WEST, level.getBlockState(pos.west()).getBlock() instanceof PipeConnectable)
-                .setValue(UP, level.getBlockState(pos.above()).getBlock() instanceof PipeConnectable)
-                .setValue(DOWN, level.getBlockState(pos.below()).getBlock() instanceof PipeConnectable);
+                .setValue(NORTH, level.getBlockState(pos.north()).getBlock() instanceof IPipeConnectable)
+                .setValue(EAST, level.getBlockState(pos.east()).getBlock() instanceof IPipeConnectable)
+                .setValue(SOUTH, level.getBlockState(pos.south()).getBlock() instanceof IPipeConnectable)
+                .setValue(WEST, level.getBlockState(pos.west()).getBlock() instanceof IPipeConnectable)
+                .setValue(UP, level.getBlockState(pos.above()).getBlock() instanceof IPipeConnectable)
+                .setValue(DOWN, level.getBlockState(pos.below()).getBlock() instanceof IPipeConnectable);
     }
 
     @Override
     protected BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
         return state
-                .setValue(NORTH, level.getBlockState(pos.north()).getBlock() instanceof PipeConnectable)
-                .setValue(EAST, level.getBlockState(pos.east()).getBlock() instanceof PipeConnectable)
-                .setValue(SOUTH, level.getBlockState(pos.south()).getBlock() instanceof PipeConnectable)
-                .setValue(WEST, level.getBlockState(pos.west()).getBlock() instanceof PipeConnectable)
-                .setValue(UP, level.getBlockState(pos.above()).getBlock() instanceof PipeConnectable)
-                .setValue(DOWN, level.getBlockState(pos.below()).getBlock() instanceof PipeConnectable);
+                .setValue(NORTH, level.getBlockState(pos.north()).getBlock() instanceof IPipeConnectable)
+                .setValue(EAST, level.getBlockState(pos.east()).getBlock() instanceof IPipeConnectable)
+                .setValue(SOUTH, level.getBlockState(pos.south()).getBlock() instanceof IPipeConnectable)
+                .setValue(WEST, level.getBlockState(pos.west()).getBlock() instanceof IPipeConnectable)
+                .setValue(UP, level.getBlockState(pos.above()).getBlock() instanceof IPipeConnectable)
+                .setValue(DOWN, level.getBlockState(pos.below()).getBlock() instanceof IPipeConnectable);
     }
 
     public static boolean isConnected(LevelAccessor level, BlockPos pos, Direction direction) {
@@ -191,7 +175,7 @@ public class FluidPipeBlock extends BaseCubeEntityBlock implements PipeConnectab
             BlockPos neighborPos = pos.relative(direction);
             BlockEntity blockEntity = level.getBlockEntity(neighborPos);
 
-            if (!(blockEntity instanceof FluidPipeInteractable interactable)) continue;
+            if (!(blockEntity instanceof IFluidPipeInteractable interactable)) continue;
             if (interactable.getFluidPortState() == FluidPortBlockEntity.FluidPortState.NONE) continue;
             if (interactable.getFluidTank() == null) continue;
 

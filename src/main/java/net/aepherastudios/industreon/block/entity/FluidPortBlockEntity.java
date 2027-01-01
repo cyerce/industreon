@@ -1,11 +1,15 @@
 package net.aepherastudios.industreon.block.entity;
 
 import com.mojang.serialization.Codec;
+import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
 import net.aepherastudios.industreon.block.custom.FluidPipeBlock;
-import net.aepherastudios.industreon.block.util.FluidPipeInteractable;
+import net.aepherastudios.industreon.block.custom.FluidPortBlock;
+import net.aepherastudios.industreon.block.util.IFluidPipeInteractable;
 import net.aepherastudios.industreon.block.util.FluidPipeNetwork;
 import net.aepherastudios.industreon.block.util.FluidPipeNetworkManager;
+import net.aepherastudios.industreon.menu.custom.FluidPortMenu;
+import net.aepherastudios.industreon.menu.custom.FluidTankControllerMenu;
 import net.aepherastudios.industreon.multiblock.IHaveController;
 import net.aepherastudios.industreon.multiblock.IHaveTank;
 import net.aepherastudios.industreon.util.NamedFluidTank;
@@ -13,12 +17,21 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.protocol.Packet;
+import net.minecraft.network.protocol.game.ClientGamePacketListener;
+import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.StringRepresentable;
+import net.minecraft.world.MenuProvider;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+import org.jetbrains.annotations.Nullable;
 
-public class FluidPortBlockEntity extends BlockEntity implements IHaveController, FluidPipeInteractable {
+public class FluidPortBlockEntity extends BlockEntity implements MenuProvider, IHaveController, IFluidPipeInteractable {
 
     private BlockPos controllerPos;
     private String tankName;
@@ -40,6 +53,8 @@ public class FluidPortBlockEntity extends BlockEntity implements IHaveController
         this.tankName = null;
         this.fluidPortState = FluidPortState.NONE;
 
+        setState(FluidPortState.NONE);
+
         refreshNetworkMembership();
         invalidateCapabilities();
     }
@@ -50,18 +65,19 @@ public class FluidPortBlockEntity extends BlockEntity implements IHaveController
     }
 
     public NamedFluidTank getTank() {
+
         if (controllerPos == null || level == null || tankName == null) {
             return null;
-        } else {
-            BlockEntity be = level.getBlockEntity(controllerPos);
-            if (be == null) {
-                return null;
-            } else if (be instanceof IHaveTank iHaveTank) {
-                return iHaveTank.getFluidTank(tankName);
-            } else {
-                return null;
-            }
         }
+
+        BlockEntity be = level.getBlockEntity(controllerPos);
+
+        if (be instanceof IHaveTank iHaveTank) {
+            NamedFluidTank tank = iHaveTank.getFluidTank(tankName);
+            return tank;
+        }
+
+        return null;
     }
 
     public void setTankName(String tankName) {
@@ -108,6 +124,16 @@ public class FluidPortBlockEntity extends BlockEntity implements IHaveController
         return fluidPortState;
     }
 
+    @Override
+    public Component getDisplayName() {
+        return Component.translatable("block.industreon.fluid_port");
+    }
+
+    @Override
+    public @Nullable AbstractContainerMenu createMenu(int i, Inventory inventory, Player player) {
+        return new FluidPortMenu(i, inventory, this, null);
+    }
+
     public enum FluidPortState implements StringRepresentable {
         NONE("none"),
         ACCEPTOR("acceptor"),
@@ -147,6 +173,7 @@ public class FluidPortBlockEntity extends BlockEntity implements IHaveController
 
     public void setFluidPortState(FluidPortState fluidPortState) {
         this.fluidPortState = fluidPortState;
+        setState(fluidPortState);
     }
 
     public void refreshNetworkMembership() {
@@ -177,5 +204,33 @@ public class FluidPortBlockEntity extends BlockEntity implements IHaveController
                 return;
             }
         }
+
+        setState(fluidPortState);
+    }
+
+    public void setState(FluidPortState fluidPortState) {
+        level.setBlock(
+                this.getBlockPos(),
+                level.getBlockState(this.getBlockPos())
+                        .setValue(FluidPortBlock.PORT_STATE, fluidPortState),
+                3
+        );
+    }
+
+    @Override
+    public Packet<ClientGamePacketListener> getUpdatePacket() {
+        return ClientboundBlockEntityDataPacket.create(this);
+    }
+
+    @Override
+    public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+        CompoundTag tag = new CompoundTag();
+        saveAdditional(tag, registries);
+        return tag;
+    }
+
+    @Override
+    public void handleUpdateTag(CompoundTag tag, HolderLookup.Provider registries) {
+        loadAdditional(tag, registries);
     }
 }

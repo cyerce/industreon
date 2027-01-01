@@ -92,9 +92,11 @@ public class Industreon {
             event.register(IndustreonMenuTypes.ALLOYER_MENU.get(), AlloyerScreen::new);
             event.register(IndustreonMenuTypes.BILLET_FORGE_MENU.get(), BilletForgeScreen::new);
             event.register(IndustreonMenuTypes.FORGE_ANVIL_MENU.get(), ForgeAnvilScreen::new);
+            event.register(IndustreonMenuTypes.FLUID_PORT_MENU.get(), FluidPortScreen::new);
             event.register(IndustreonMenuTypes.COKING_OVEN_CONTROLLER_MENU.get(), CokingOvenControllerScreen::new);
             event.register(IndustreonMenuTypes.BLAST_FURNACE_CONTROLLER_MENU.get(), BlastFurnaceControllerScreen::new);
             event.register(IndustreonMenuTypes.FLUID_TANK_CONTROLLER_MENU.get(), FluidTankControllerScreen::new);
+            event.register(IndustreonMenuTypes.LARGE_FLUID_TANK_CONTROLLER_MENU.get(), LargeFluidTankControllerScreen::new);
             event.register(IndustreonMenuTypes.REVERBERATORY_FURNACE_CONTROLLER_MENU.get(), ReverberatoryFurnaceControllerScreen::new);
         }
     }

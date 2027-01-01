@@ -7,7 +7,7 @@ import net.aepherastudios.industreon.menu.custom.BilletForgeMenu;
 import net.aepherastudios.industreon.recipe.IndustreonRecipeTypes;
 import net.aepherastudios.industreon.recipe.type.BilletForgingRecipe;
 import net.aepherastudios.industreon.util.IndustreonItemHandler;
-import net.aepherastudios.industreon.util.TongsInteractable;
+import net.aepherastudios.industreon.util.ITongsInteractable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
@@ -30,7 +30,7 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.Set;
 
-public class BilletForgeBlockEntity extends BlockEntity implements MenuProvider, TongsInteractable {
+public class BilletForgeBlockEntity extends BlockEntity implements MenuProvider, ITongsInteractable {
 
     private static final int INPUT_SLOT = 0;
     private static final int OUTPUT_SLOT = 1;

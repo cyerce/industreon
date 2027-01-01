@@ -1,6 +1,12 @@
 {
   "variants": {
-    "": {
+    "port_state=acceptor": {
+      "model": "industreon:block/fluid_port_input"
+    },
+    "port_state=provider": {
+      "model": "industreon:block/fluid_port_output"
+    },
+    "port_state=none": {
       "model": "industreon:block/fluid_port"
     }
   }

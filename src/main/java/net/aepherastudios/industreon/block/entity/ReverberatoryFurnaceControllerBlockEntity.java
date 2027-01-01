@@ -4,7 +4,6 @@ import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.block.IndustreonBlockEntities;
 import net.aepherastudios.industreon.block.custom.ReverberatoryFurnaceControllerBlock;
 import net.aepherastudios.industreon.item.custom.TongsItem;
-import net.aepherastudios.industreon.menu.custom.BilletForgeMenu;
 import net.aepherastudios.industreon.menu.custom.ReverberatoryFurnaceControllerMenu;
 import net.aepherastudios.industreon.multiblock.*;
 import net.aepherastudios.industreon.recipe.IndustreonRecipeTypes;
@@ -13,7 +12,7 @@ import net.aepherastudios.industreon.recipe.util.FluidRecipeInput;
 import net.aepherastudios.industreon.util.IndustreonItemHandler;
 import net.aepherastudios.industreon.util.NamedFluidTank;
 import net.aepherastudios.industreon.util.NamedFluidTankHolder;
-import net.aepherastudios.industreon.util.TongsInteractable;
+import net.aepherastudios.industreon.util.ITongsInteractable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
@@ -43,7 +42,7 @@ import org.jetbrains.annotations.Nullable;
 import java.util.ArrayList;
 import java.util.Set;
 
-public class ReverberatoryFurnaceControllerBlockEntity extends BlockEntity implements MenuProvider, IHaveMultiblock, IHaveTank, IHaveInventory, IHaveChimney, TongsInteractable {
+public class ReverberatoryFurnaceControllerBlockEntity extends BlockEntity implements MenuProvider, IHaveMultiblock, IHaveTank, IHaveInventory, IHaveChimney, ITongsInteractable {
 
     public static final int OUTPUT_SLOT = 0;
     public static final int TOTAL_STIRS = 10;

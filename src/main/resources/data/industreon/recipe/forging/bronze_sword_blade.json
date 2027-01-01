@@ -7,5 +7,6 @@
     "id": "industreon:heated_bronze_sword_blade"
   },
   "bonks": 15,
-  "pitch": 1.75
+  "pitch": 1.75,
+  "experience": 2
 }

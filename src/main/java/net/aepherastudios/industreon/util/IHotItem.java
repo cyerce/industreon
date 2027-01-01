@@ -1,4 +1,4 @@
 package net.aepherastudios.industreon.util;
 
-public interface PipeConnectable {
+public interface IHotItem {
 }

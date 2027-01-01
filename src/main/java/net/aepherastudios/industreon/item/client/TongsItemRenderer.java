@@ -5,7 +5,7 @@ import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
 import net.aepherastudios.industreon.Industreon;
 import net.aepherastudios.industreon.item.custom.TongsItem;
-import net.aepherastudios.industreon.util.HotItem;
+import net.aepherastudios.industreon.util.IHotItem;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
 import net.minecraft.client.renderer.LightTexture;
@@ -53,7 +53,7 @@ public class TongsItemRenderer extends BlockEntityWithoutLevelRenderer {
             itemRenderer.renderStatic(
                     heldItem,
                     ItemDisplayContext.FIXED,
-                    heldItem.getItem() instanceof HotItem
+                    heldItem.getItem() instanceof IHotItem
                             ? LightTexture.FULL_BRIGHT
                             : packedLight,
                     packedOverlay,
